@@ -91,6 +91,17 @@ footer{background:var(--green);color:#cfc6ab;padding:40px 0;margin-top:60px;font
 footer h3{color:#f6efdc;margin:0 0 8px}
 footer a{color:var(--gold)}
 .fine{font:14px/1.5 system-ui;color:var(--mut)}
+
+.axw{width:100%;height:auto;touch-action:none;user-select:none}
+.simtab{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.simtab div{background:#f6f0e0;border-radius:10px;padding:10px 12px;font:14px/1.3 system-ui}
+.simtab b{display:block;font-size:24px;color:var(--green)}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin:18px 0}
+.cl .c{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--g);border-radius:12px;padding:14px 16px}
+.cl .c h4{margin:0 0 2px;font:700 16px system-ui}
+.cl .c .sm{font:13px/1.4 system-ui;color:var(--mut);margin-bottom:6px}
+.cl .c .chip{font-size:12.5px;padding:2px 8px}
+.pl li{margin:6px 0;font:15px/1.4 system-ui}.pl{padding-left:20px;margin:6px 0}
 </style>
 </head>
 <body>
@@ -104,8 +115,20 @@ footer a{color:var(--gold)}
 </header>
 
 <section><div class="wrap narrow">
-<h2><small>Ideen</small>Oppskrifter som fingeravtrykk</h2>
-<p class="lead">Vi har samlet <b>761 juleoppskrifter fra 82 land</b>, derav 63 norske. Så har vi gjort noe enkelt: vi ser bort fra navnet, landet og fremgangsmåten, og ser bare på <b>hvilke ingredienser</b> som er med.</p>
+<h2><small>Metoden på ett minutt</small>Likhet er bare retning</h2>
+<p class="lead">Glem 761 oppskrifter og 290 ingredienser et øyeblikk. Tenk deg at det bare fantes <b>to</b> ingredienser: <b>ingefær</b> og <b>mandler</b>.</p>
+<p>Da kan hver oppskrift tegnes som en pil på et vanlig rutenett. Jo mer ingefær, jo lenger til høyre. Jo mer mandel, jo høyere opp. Pepperkaker peker mot høyre, kransekake peker oppover. <b>To oppskrifter er like hvis pilene peker omtrent samme vei.</b> Peker de rett fra hverandre (ingen felles ingrediens), er likheten 0 %.</p>
+<div class="fig">
+<h3>Prøv selv: dra i den grønne prikken</h3>
+<p class="cap">Tallene er forenklet og oppdiktet for å vise prinsippet. Legg merke til at <i>lengden</i> på pilen ikke spiller noen rolle – bare retningen. En dobbel porsjon av alt er fortsatt samme oppskrift.</p>
+<svg id="ax" class="axw" viewBox="0 0 560 440"></svg>
+<div class="simtab" id="simtab"></div>
+</div>
+<p>Det er hele ideen. Den «ekte» modellen gjør nøyaktig det samme, bare med <b>290 ingredienser i stedet for to</b>. Da blir hver oppskrift en pil i et rom med 290 retninger. Det kan vi ikke tegne, men regnestykket for «peker de samme vei?» er likt. Til slutt klapper vi det sammen til et flatt kart, så vi kan se det.</p>
+</div></section>
+<section><div class="wrap narrow">
+<h2><small>Ideen i praksis</small>Fra to ingredienser til hundrevis</h2>
+<p class="lead">Vi har samlet <b>761 juleoppskrifter fra 82 land</b>, derav 63 norske. Så har vi gjort som i eksempelet over: vi ser bort fra navnet, landet og fremgangsmåten, og ser bare på <b>hvilke ingredienser</b> som er med.</p>
 <div class="steps">
 <div class="step"><div class="no">1</div><p><b>Ingredienslisten er et fingeravtrykk.</b> Pepperkaker har smør, sirup, ingefær og nellik. Kransekake har mandler, melis og eggehvite.</p></div>
 <div class="step"><div class="no">2</div><p><b>Mange felles ingredienser = like fingeravtrykk.</b> Datamaskinen teller hvor mye to lister overlapper, og gir en <b>likhetsprosent</b>.</p></div>
@@ -168,6 +191,27 @@ footer a{color:var(--gold)}
 </div>
 </div></section>
 
+<section><div class="wrap">
+<div class="narrow">
+<h2><small>Norge innad</small>Ett julekjøkken – eller flere?</h2>
+<p>Til nå har vi sammenlignet Norge med resten av verden. Hva om vi bare ser på de 63 norske oppskriftene og spør: hvor like er de hverandre?</p>
+</div>
+<div class="tiles" id="innTiles"></div>
+<div class="narrow"><p>Svaret er at norsk jul er <b>mange små kjøkken</b> som ligger ved siden av hverandre. Kakene ligner hverandre, og kjøttretter ligner hverandre, men det er lite som binder kake og kjøttmiddag sammen. Bare <b id="p50"></b> av alle par av norske oppskrifter har mer enn halvparten felles.</p></div>
+<div class="fig"><h3>Det norske kartet</h3><p class="cap">Bare de 63 norske oppskriftene, tegnet på nytt slik at like oppskrifter ligger nær hverandre. Fargen viser gruppen datamaskinen fant (forklart under). Hold musepekeren over en prikk for navn.</p>
+<div id="mapwrap2" style="position:relative"><svg id="map2" viewBox="0 0 900 600" style="width:100%;height:auto;display:block"></svg><div class="tip" id="tip2"></div></div></div>
+<div class="narrow"><h3 class="sans" style="color:var(--green);margin:24px 0 4px">Sju grupper</h3>
+<p>Vi lot datamaskinen dele oppskriftene i grupper ut fra ingrediensene alene, uten å fortelle den noe om kaker eller middag. Gruppenavnene er mine.</p></div>
+<div class="cl" id="clusters"></div>
+<div class="narrow"><p>Gruppene danner tre «verdener»: <b>søte bakverk og desserter</b> (27 oppskrifter), <b>kjøtt og tilbehør</b> (17) og <b>samlekassen</b> (19) med fisk, syltet mat, sauser og noen kaker som ikke passer inn andre steder. Samlekassen er i praksis «resten»: oppskriftene der har lite til felles utover sukker, eddik og fløte.</p></div>
+<div class="fig"><h3>Hvem ligner hvem? Alle mot alle</h3><p class="cap">Hver rute er et par av oppskrifter. Mørkere grønn = mer like, nesten hvitt = lite til felles. Oppskriftene er sortert slik at gruppene ligger som mørke kvadrater langs diagonalen. Hold musepekeren over en rute.</p>
+<div id="hmwrap" style="position:relative;max-width:640px;margin:0 auto"><svg id="heat" viewBox="0 0 640 640" style="width:100%;height:auto;display:block"></svg><div class="tip" id="tip3"></div></div></div>
+<div class="two">
+<div class="fig"><h3>Norges tydeligste tvillinger</h3><ul class="pl" id="pairs"></ul><p class="fine">Pinnekjøtt og smalahove har identisk ingrediensliste i samlingen: samme kjøtt, ulik del av dyret. Ingredienser kan ikke skille dem.</p></div>
+<div class="fig"><h3>De mest ensomme</h3><p class="cap">Oppskriftene som ligner minst på noe annet norsk</p><ul class="pl" id="lonely"></ul></div>
+</div>
+</div></section>
+
 <nav class="picks" id="pnav"><div class="wrap" id="pnavin"></div></nav>
 <section style="padding-top:20px"><div class="wrap">
 <div class="narrow">
@@ -210,6 +254,67 @@ const COL={no:'#b3261e',nord:'#c9973a',ver:'#a9b3b0'};
  const col=(name,sub,ings,other)=>`<div><h4>${name}</h4><small>${sub}</small><div class="chips">${ings.map(i=>`<span class="chip ${other.has(i)?'hit':''}">${i}</span>`).join('')}</div></div>`;
  $('#demo').innerHTML=col('Pepperkaker','Norge',a.ings,sb)+col('Ginger snaps','USA',b.ings,sa)+
  `<div style="grid-column:1/-1;font:15px system-ui;color:#4a443a">Felles: <b>${[...sa].filter(x=>sb.has(x)).length} ingredienser</b>. Norske pepperkaker bruker lys sirup, amerikanske melasse – og det regner datamaskinen som to ulike ting. Derfor blir likheten <b>${b.sim} %</b>, ikke 100.</div>`;
+})();
+
+
+// ---------- 2D-forklaring
+(function(){
+ const W=560,H=440,ox=60,oy=400,sc=72;const A=$('#ax');
+ const X=v=>ox+v*sc,Y=v=>oy-v*sc;
+ for(let i=0;i<=5;i++){A.appendChild(svg('line',{x1:X(i),y1:oy,x2:X(i),y2:Y(5),stroke:'#e8e0cc'}));A.appendChild(svg('line',{x1:ox,y1:Y(i),x2:X(5),y2:Y(i),stroke:'#e8e0cc'}))}
+ A.appendChild(svg('line',{x1:ox,y1:oy,x2:X(5.2),y2:oy,stroke:'#24231f','stroke-width':2}));A.appendChild(svg('line',{x1:ox,y1:oy,x2:ox,y2:Y(5.2),stroke:'#24231f','stroke-width':2}));
+ const tx=(x,y,s,a={})=>{const e=svg('text',Object.assign({x,y,'font-family':'system-ui','font-size':14,fill:'#24231f'},a));e.textContent=s;A.appendChild(e);return e};
+ tx(X(5.15),oy+26,'mer ingefær →',{'text-anchor':'end','font-weight':700});tx(ox-14,Y(5.15),'mer mandler →',{'font-weight':700,transform:`rotate(-90 ${ox-14} ${Y(5.15)})`,'text-anchor':'end'});
+ const defs=svg('defs',{});['b3261e','c9973a','2f6f9f','2a8c4a'].forEach(c=>{const m=svg('marker',{id:'ah'+c,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'});m.appendChild(svg('path',{d:'M0 0L10 5L0 10z',fill:'#'+c}));defs.appendChild(m)});A.appendChild(defs);
+ const R=[{n:'Pepperkaker',v:[4,1],c:'b3261e'},{n:'Krydderkake',v:[3,1.6],c:'c9973a'},{n:'Kransekake',v:[0.6,4],c:'2f6f9f'}];
+ R.forEach(r=>{r.l=svg('line',{x1:ox,y1:oy,'stroke-width':3.5,stroke:'#'+r.c,'marker-end':`url(#ah${r.c})`});A.appendChild(r.l);r.t=tx(0,0,r.n,{fill:'#'+r.c,'font-weight':700})});
+ const me={n:'Din oppskrift',v:[2,2],c:'2a8c4a'};
+ me.l=svg('line',{x1:ox,y1:oy,'stroke-width':3.5,stroke:'#2a8c4a','stroke-dasharray':'7 4','marker-end':'url(#ah2a8c4a)'});A.appendChild(me.l);
+ me.h=svg('circle',{r:15,fill:'#2a8c4a','fill-opacity':.2,stroke:'#2a8c4a','stroke-width':2,cursor:'grab'});A.appendChild(me.h);me.t=tx(0,0,'Din oppskrift',{fill:'#2a8c4a','font-weight':700});
+ const cos=(a,b)=>(a[0]*b[0]+a[1]*b[1])/(Math.hypot(...a)*Math.hypot(...b));
+ function draw(){[...R,me].forEach(r=>{r.l.setAttribute('x2',X(r.v[0]));r.l.setAttribute('y2',Y(r.v[1]));r.t.setAttribute('x',X(r.v[0])+(r.v[0]>3.4?-6:8));r.t.setAttribute('y',Y(r.v[1])-10);r.t.setAttribute('text-anchor',r.v[0]>3.4?'end':'start')});
+  me.h.setAttribute('cx',X(me.v[0]));me.h.setAttribute('cy',Y(me.v[1]));
+  const rows=[['Pepperkaker mot Krydderkake',cos(R[0].v,R[1].v)],['Pepperkaker mot Kransekake',cos(R[0].v,R[2].v)],...R.map(r=>['Din mot '+r.n,cos(me.v,r.v)])];
+  $('#simtab').innerHTML=rows.map(r=>`<div><b>${Math.round(r[1]*100)} %</b>${r[0]}</div>`).join('')}
+ let drag=false;const pos=e=>{const r=A.getBoundingClientRect();const x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H;me.v=[Math.min(5,Math.max(.1,(x-ox)/sc)),Math.min(5,Math.max(.1,(oy-y)/sc))];draw()};
+ me.h.addEventListener('pointerdown',e=>{drag=true;me.h.setPointerCapture(e.pointerId);me.h.setAttribute('cursor','grabbing')});
+ me.h.addEventListener('pointermove',e=>{if(drag)pos(e)});me.h.addEventListener('pointerup',()=>{drag=false;me.h.setAttribute('cursor','grab')});
+ A.addEventListener('pointerdown',e=>{if(e.target===me.h)return;pos(e)});
+ draw();
+})();
+
+// ---------- Norge innad
+(function(){
+ const N=D.inn;const n=N.names.length;
+ const CL=[{n:'Potet og rot',d:'Tilbehøret og kjøttet som serveres med potet og kålrot.',c:'#8a6d3b'},{n:'Svin og pålegg',d:'Krydret svinekjøtt og lam, ofte kokt og presset: pepper, allehånde, nellik.',c:'#b3261e'},{n:'Kål',d:'Kålgryter og surkål.',c:'#4f8f4a'},{n:'Samlekassen',d:'19 ulike oppskrifter: fisk, syltet og sur mat, sauser og noen søtsaker. Svak fellesnevner.',c:'#7d8a86'},{n:'Pepperkakefamilien',d:'Sirup, ingefær, nellik og natron.',c:'#c9973a'},{n:'Smør, mel og kardemomme',d:'Julebakst: kaker, boller og kjeks.',c:'#2f6f9f'},{n:'Fløte, vanilje og mandel',d:'Desserter og søtsaker med melk og fløte.',c:'#8e4f9e'}];
+ $('#innTiles').innerHTML=[[N.mean_no+' %','snitt-likhet mellom to tilfeldige norske oppskrifter (mot '+N.mean_world+' % for to tilfeldige fra hele verden)'],[N.same_type+' %','likhet når to norske oppskrifter er samme type (kaker mot kaker, kjøtt mot kjøtt). Ulik type: '+N.diff_type+' %'],['7','grupper fant datamaskinen i norsk jul, uten å få vite noe om rett-type']].map(x=>`<div class="tile"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+ $('#p50').textContent=String(N.share50).replace('.',',')+' %';
+ // kart
+ const m=$('#map2');const W=900,H=600,P=40;const sx=i=>P+N.x[i]*(W-2*P),sy=i=>P+N.y[i]*(H-2*P);
+ const placed=[];const hit=(a,b)=>!(a.x2<b.x1||a.x1>b.x2||a.y2<b.y1||a.y1>b.y2);
+ for(let i=0;i<n;i++)placed.push({x1:sx(i)-7,x2:sx(i)+7,y1:sy(i)-7,y2:sy(i)+7});
+ const circ=[];
+ for(let i=0;i<n;i++){const c=svg('circle',{cx:sx(i),cy:sy(i),r:7,fill:CL[N.cl[i]].c,'fill-opacity':.9,stroke:'#fff','stroke-width':1.5});c.dataset.i=i;m.appendChild(c)}
+ const lbls=[];
+ for(let i=0;i<n;i++){const name=N.names[i];const w=name.length*6.2+4,h=14;const x=sx(i),y=sy(i);
+  const cand=[[9,-4,'start'],[9,12,'start'],[-9,-4,'end'],[-9,12,'end'],[0,-12,'middle'],[0,22,'middle'],[9,-16,'start'],[-9,-16,'end']];
+  let best=null;for(const [dx,dy,a] of cand){const x1=a==='start'?x+dx:a==='end'?x+dx-w:x+dx-w/2;const bb={x1,x2:x1+w,y1:y+dy-h+3,y2:y+dy+3};if(bb.x1<0||bb.x2>W||bb.y1<0||bb.y2>H)continue;if(!placed.some(p=>hit(p,bb))){best={dx,dy,a,bb};break}}
+  if(!best)continue;placed.push(best.bb);const t=svg('text',{x:x+best.dx,y:y+best.dy,'text-anchor':best.a,'font-size':11.5,'font-family':'system-ui',fill:'#24231f','paint-order':'stroke',stroke:'#fffdf8','stroke-width':3});t.textContent=name;m.appendChild(t)}
+ const tip=$('#tip2'),w2=$('#mapwrap2');m.addEventListener('mousemove',e=>{const c=e.target;if(c.dataset&&c.dataset.i!==undefined){const i=+c.dataset.i;const r=w2.getBoundingClientRect();tip.innerHTML=`<b>${N.names[i]}</b> · ${CL[N.cl[i]].n}`;tip.style.display='block';tip.style.left=Math.min(e.clientX-r.left+12,r.width-tip.offsetWidth-4)+'px';tip.style.top=(e.clientY-r.top-34)+'px'}else tip.style.display='none'});
+ m.addEventListener('mouseleave',()=>tip.style.display='none');
+ // klynger
+ $('#clusters').innerHTML=N.clusters.map((c,k)=>`<div class="c" style="--g:${CL[k].c}"><h4>${CL[k].n} <span style="font-weight:400;color:var(--mut)">· ${c.members.length}</span></h4><div class="sm">${CL[k].d}<br>Typiske ingredienser: ${c.top.slice(0,4).join(', ')}</div><div class="chips">${c.members.map(i=>`<span class="chip">${N.names[i]}</span>`).join('')}</div></div>`).join('');
+ // heatmap
+ const h=$('#heat');const o=N.order,cs=640/n;
+ const col=v=>{const t=Math.min(1,v/80);const a=[250,245,234],b=[20,56,47];return `rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*Math.sqrt(t))).join(',')})`};
+ const cells=[];
+ for(let a=0;a<n;a++)for(let b=0;b<n;b++){const v=N.S[o[a]][o[b]];const r=svg('rect',{x:b*cs,y:a*cs,width:cs+.4,height:cs+.4,fill:col(a===b?0:v)});r.dataset.a=a;r.dataset.b=b;h.appendChild(r)}
+ let st=0;N.clusters.length&&(()=>{let pos=0;const counts=[];let last=null;o.forEach(i=>{if(N.cl[i]!==last){counts.push(0);last=N.cl[i]}counts[counts.length-1]++});counts.forEach(c=>{const x=pos*cs,w=c*cs;h.appendChild(svg('rect',{x,y:x,width:w,height:w,fill:'none',stroke:CL[N.cl[o[pos]]].c,'stroke-width':2.5}));pos+=c})})();
+ const t3=$('#tip3'),w3=$('#hmwrap');h.addEventListener('mousemove',e=>{const c=e.target;if(c.dataset&&c.dataset.a!==undefined){const a=o[+c.dataset.a],b=o[+c.dataset.b];const r=w3.getBoundingClientRect();t3.innerHTML=a===b?`<b>${N.names[a]}</b>`:`<b>${N.names[a]}</b> og <b>${N.names[b]}</b>: ${N.S[a][b]} %`;t3.style.display='block';t3.style.left=Math.min(e.clientX-r.left+12,r.width-t3.offsetWidth-4)+'px';t3.style.top=(e.clientY-r.top-34)+'px'}else t3.style.display='none'});
+ h.addEventListener('mouseleave',()=>t3.style.display='none');
+ // lister
+ $('#pairs').innerHTML=N.pairs.slice(0,6).map(p=>`<li><b>${N.names[p.a]}</b> og <b>${N.names[p.b]}</b> – ${p.s} %</li>`).join('');
+ $('#lonely').innerHTML=N.lonely.map(l=>`<li><b>${N.names[l.i]}</b> – nærmeste norske er ${N.names[l.mate]} (${l.best} %)</li>`).join('');
 })();
 
 // tiles
