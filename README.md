@@ -101,3 +101,10 @@ alt samtidig → 85,4 % identisk ingrediensmengde. Rapport over fuzzy-treff og a
 ## Ideer videre
 Mengder → gram; ekte korpus (Wikibooks/Cookpad-lignende åpne kilder) for å validere funnene; ingrediens-embedding fra tekst-LLM som alternativ til samforekomst;
 «juleoppskrift-generator» via interpolasjon mellom to punkter; tidsakse (historiske oppskrifter); kart over lands-sentroider.
+
+
+## Populærvitenskapelig side om norsk jul
+
+`site/norge.html` er en selvstendig nettside (norsk, for ikke-tekniske lesere) som ser på 63 norske oppskrifter i verdensperspektiv:
+kart, slektskap til land og verdensdeler, hva som skiller norske ingredienser, og ti utvalgte oppskrifter med nærmeste slektninger.
+Bygges med `uv run python scripts/50_norge_data.py && uv run python scripts/51_norge_build.py`.

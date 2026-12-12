@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norsk jul på verdenskartet – oppskrifter som er slektninger</title>
+<meta name="claude:search" content="Illustrated Norwegian-language explainer about Christmas recipes. It compares 63 Norwegian recipes with about 700 from around the world by their ingredients, shown as a map, bar charts and ten recipe profiles (pepperkaker, kransekake, ribbe, lutefisk, bacalao and more) with their closest relatives abroad. Scroll-through infographic story for a general audience.">
+<style>
+:root{--bg:#faf5ea;--ink:#24231f;--mut:#6d675b;--green:#14382f;--green2:#1f5446;--red:#b3261e;--gold:#c9973a;--blue:#2f6f9f;--line:#e5dcc8;--card:#fffdf8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Georgia,'Iowan Old Style','Times New Roman',serif}
+h1,h2,h3,.sans,button,.chip,nav{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.narrow{max-width:700px}
+header.hero{background:var(--green);color:#f6efdc;padding:70px 0 60px;position:relative;overflow:hidden}
+header.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+header.hero p{font-size:clamp(18px,2.4vw,22px);max-width:640px;margin:0;color:#dfd6bd}
+header.hero .kick{font:600 13px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.flakes{position:absolute;inset:0;pointer-events:none;opacity:.5}
+section{padding:54px 0 20px}
+section h2{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:0 0 14px;color:var(--green);letter-spacing:-.01em}
+section h2 small{display:block;font:600 12px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+p{margin:0 0 16px}
+.lead{font-size:20px}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:26px 0}
+.fig h3{margin:0 0 4px;font-size:17px}
+.fig .cap{font:14px/1.45 system-ui;color:var(--mut);margin:0 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:26px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.tile b{display:block;font:700 40px/1 system-ui;color:var(--red);letter-spacing:-.02em;margin-bottom:6px}
+.tile span{font:14px/1.4 system-ui;color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .no{width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:700 15px system-ui;margin-bottom:10px}
+.step p{font-size:16px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{font-size:13px;padding:3px 10px;border-radius:99px;background:#efe7d3;color:#4a443a;border:1px solid transparent}
+.chip.hit{background:var(--green2);color:#fff}
+.chip.mine{background:#f7dcd8;color:#7a1b15}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font:14px system-ui;color:var(--mut);margin-top:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:640px){.demo{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+.demo h4{margin:0;font:600 15px system-ui}
+.demo small{font:13px system-ui;color:var(--mut)}
+#mapwrap{position:relative}
+#map{width:100%;height:auto;display:block;touch-action:manipulation}
+.tip{position:absolute;pointer-events:none;background:#24231f;color:#fff;font:13px/1.3 system-ui;padding:6px 9px;border-radius:7px;display:none;white-space:nowrap;z-index:5}
+.toggles{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+button.tg{font:600 13px system-ui;padding:6px 12px;border-radius:99px;border:1.5px solid var(--green);background:#fff;color:var(--green);cursor:pointer}
+button.tg.on{background:var(--green);color:#fff}
+.bars .row{display:grid;grid-template-columns:150px 1fr 44px;align-items:center;gap:10px;margin:7px 0;font:15px system-ui}
+.bars .row .tr{height:16px;background:#efe7d3;border-radius:8px;overflow:hidden}
+.bars .row .tr i{display:block;height:100%;border-radius:8px;background:var(--green2)}
+.bars .row .v{text-align:right;font-weight:700;color:var(--green)}
+@media(max-width:560px){.bars .row{grid-template-columns:105px 1fr 38px;font-size:14px}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.dumb .row{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:11px 0;font:15px system-ui}
+.dumb .ax{position:relative;height:22px}
+.dumb .ax:before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:#e2d8c0}
+.dumb .ax i{position:absolute;top:2px;width:18px;height:18px;border-radius:50%;transform:translateX(-50%)}
+.dumb .ax u{position:absolute;top:10px;height:2px;background:#9a917c}
+.dumb .ax em{position:absolute;top:-3px;font:600 12px system-ui;font-style:normal;transform:translateX(-50%)}
+nav.picks{position:sticky;top:0;z-index:10;background:rgba(250,245,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:9px 0;margin-top:20px}
+nav.picks .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.picks a{white-space:nowrap;font:600 13px system-ui;color:var(--green);text-decoration:none;padding:6px 12px;border-radius:99px;border:1.5px solid var(--line);background:#fff}
+nav.picks a.on{background:var(--green);color:#fff;border-color:var(--green)}
+article.card{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:30px 0;overflow:hidden;scroll-margin-top:70px}
+article.card .top{background:var(--green);color:#f6efdc;padding:22px 26px}
+article.card .top h3{margin:0;font-size:30px;letter-spacing:-.01em}
+article.card .top p{margin:4px 0 0;font:15px/1.4 system-ui;color:#cfc6ab}
+article.card .body{padding:22px 26px;display:grid;grid-template-columns:1fr 330px;gap:26px}
+@media(max-width:820px){article.card .body{grid-template-columns:1fr}}
+.nb{margin:10px 0}
+.nb .l{display:flex;justify-content:space-between;font:600 15px system-ui;margin-bottom:3px}
+.nb .l span:last-child{color:var(--green)}
+.nb .t{height:12px;background:#efe7d3;border-radius:6px;overflow:hidden}
+.nb .t i{display:block;height:100%;border-radius:6px;background:var(--green2)}
+.nb.far .t i{background:var(--gold)}
+.nb .s{font:13px/1.4 system-ui;color:var(--mut);margin-top:3px}
+.sub{font:700 12px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:20px 0 4px}
+.callout{background:#f3ead2;border-left:4px solid var(--gold);padding:12px 16px;border-radius:0 10px 10px 0;font-size:16px;margin:14px 0}
+.mini{width:100%;height:auto;border-radius:12px;background:#f6f0e0}
+.mini + .cap{font:12.5px/1.4 system-ui;color:var(--mut);margin-top:6px}
+.take{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:20px 0}
+.take div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:16px}
+.take b{display:block;font:700 17px system-ui;color:var(--green);margin-bottom:6px}
+footer{background:var(--green);color:#cfc6ab;padding:40px 0;margin-top:60px;font:15px/1.6 system-ui}
+footer h3{color:#f6efdc;margin:0 0 8px}
+footer a{color:var(--gold)}
+.fine{font:14px/1.5 system-ui;color:var(--mut)}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg class="flakes" id="flakes" width="100%" height="100%"></svg>
+<div class="wrap" style="position:relative">
+<div class="kick">Et dataeksperiment om mat</div>
+<h1>Norsk jul på verdenskartet</h1>
+<p>Hva om vi sorterte juleoppskrifter etter hva som faktisk er i dem? Da dukker det opp slektskap vi ikke visste om – mellom pepperkaker og piparkakut, bacalao og Mexico, eggetoddy og amerikansk eggnog.</p>
+</div>
+</header>
+
+<section><div class="wrap narrow">
+<h2><small>Ideen</small>Oppskrifter som fingeravtrykk</h2>
+<p class="lead">Vi har samlet <b>761 juleoppskrifter fra 82 land</b>, derav 63 norske. Så har vi gjort noe enkelt: vi ser bort fra navnet, landet og fremgangsmåten, og ser bare på <b>hvilke ingredienser</b> som er med.</p>
+<div class="steps">
+<div class="step"><div class="no">1</div><p><b>Ingredienslisten er et fingeravtrykk.</b> Pepperkaker har smør, sirup, ingefær og nellik. Kransekake har mandler, melis og eggehvite.</p></div>
+<div class="step"><div class="no">2</div><p><b>Mange felles ingredienser = like fingeravtrykk.</b> Datamaskinen teller hvor mye to lister overlapper, og gir en <b>likhetsprosent</b>.</p></div>
+<div class="step"><div class="no">3</div><p><b>Like oppskrifter havner nær hverandre på et kart.</b> Da ser vi slektskap på tvers av språk, land og kulturer.</p></div>
+</div>
+<div class="fig">
+<h3>Eksempel: to oppskrifter som ikke ser like ut</h3>
+<p class="cap">Grønt = ingrediensen finnes i begge. Norske pepperkaker mot amerikanske «ginger snaps».</p>
+<div class="demo" id="demo"></div>
+</div>
+<p class="fine"><b>Hvordan leser jeg prosenten?</b> 100 % betyr at oppskriftene har akkurat de samme ingrediensene. Rundt 70–90 % er tydelig slektskap. Under 40 % er det stort sett bare felles basisvarer som sukker og smør.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="narrow"><h2><small>Norge i tall</small>Et enkelt og søtt julekjøkken</h2></div>
+<div class="tiles" id="tiles"></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="narrow">
+<h2><small>Kartet</small>Hele julemat-universet på én flate</h2>
+<p>Hver prikk er en oppskrift. Jo nærmere to prikker ligger, jo mer like ingredienser har de. Kartet er tegnet av en algoritme som ikke vet noe om land eller kultur – likevel har prikkene fra samme land en tendens til å samle seg.</p>
+</div>
+<div class="fig">
+<div class="toggles" id="tg">
+<button class="tg on" data-k="all">Alle</button><button class="tg" data-k="no">Bare Norge</button><button class="tg" data-k="nord">Norge + Norden</button>
+</div>
+<div id="mapwrap"><svg id="map" viewBox="0 0 900 640"></svg><div class="tip" id="tip"></div></div>
+<div class="legend"><span><i style="background:var(--red)"></i>Norge</span><span><i style="background:var(--gold)"></i>Resten av Norden</span><span><i style="background:#a9b3b0"></i>Resten av verden</span><span class="fine">Hold musepekeren over en prikk. De ti utvalgte oppskriftene er merket.</span></div>
+</div>
+<div class="narrow">
+<p>To ting å legge merke til: de røde prikkene ligger <b>spredt</b> utover kartet, fordi norsk jul er mange ulike retter – kaker, kjøtt, fisk, grøt. Men de ligger ofte <b>sammen med de gule</b>. Det er det nordiske felleskapet: <b>6 av 10</b> av de fem nærmeste slektningene til en norsk oppskrift kommer fra Norden.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="narrow">
+<h2><small>Norge og verden</small>Hvem er vi i slekt med?</h2>
+<p>For hver norske oppskrift har vi lett etter den mest like oppskriften i andre land, og tatt snittet. Tallet sier altså: <i>hvor lett finner norsk julemat en nær slektning her?</i></p>
+</div>
+<div class="two">
+<div class="fig bars"><h3>Verdensdeler</h3><p class="cap">Gjennomsnittlig likhet til nærmeste slektning, i prosent</p><div id="regbars"></div></div>
+<div class="fig bars"><h3>Land – de nærmeste og de fjerneste</h3><p class="cap">Kun land med minst 4 oppskrifter</p><div id="landbars"></div></div>
+</div>
+<div class="narrow">
+<p><b>Nordisk fellesskap</b> troner øverst, ikke overraskende: Danmark og Sverige ligger på hver sin side av 50 %. Deretter kommer Mellom-Europa (julebakst som Tyskland og Nederland er kjent for), og Nord-Amerika, hvor julen i stor grad er en blanding av tradisjoner fra Europa.</p>
+<p>Lengst unna står øst- og sørasiatiske, karibiske og vestafrikanske oppskrifter, med kokosmelk, chili, ris og tropisk frukt. Det er ikke rart: skal du feire jul på Cuba, bruker du ikke tørrfisk og kålrot.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="narrow">
+<h2><small>Smaken av Norge</small>Hva skiller norsk jul?</h2>
+<p>Hvilke ingredienser dukker oftere opp hos oss enn i resten av datasettet?</p>
+</div>
+<div class="fig dumb"><h3>Andel av oppskriftene som bruker ingrediensen</h3><p class="cap"><span style="color:var(--red)">●</span> Norge &nbsp; <span style="color:#7d8a86">●</span> resten av verden</p><div id="dumb"></div></div>
+<div class="narrow">
+<p><b>Fløte, kardemomme, lys sirup og lam</b> er langt vanligere i norske oppskrifter enn ellers. Hjortetakksalt – en gammeldags hevemiddel til flatbakst og pepperkaker – finnes nesten bare her. Lite av dette er eksotisk. Det er ikke ingrediensene som gjør norsk jul spesiell, men <i>kombinasjonene</i>.</p>
+<p>Og så er det kanel: den er med i en av tre oppskrifter i verden, men bare i en av fem norske. Vi har lite løk og hvitløk, fordi mye av de norske oppskriftene er søte.</p>
+</div>
+</div></section>
+
+<nav class="picks" id="pnav"><div class="wrap" id="pnavin"></div></nav>
+<section style="padding-top:20px"><div class="wrap">
+<div class="narrow">
+<h2><small>Ti oppskrifter</small>Møt slektningene</h2>
+<p>Her er ti norske klassikere, og hvem de egentlig er i familie med. Søylene viser likhetsprosenten. <span style="color:var(--gold)">Gul</span> søyle er den nærmeste slektningen utenfor Europa.</p>
+</div>
+<div id="cards"></div>
+</div></section>
+
+<section><div class="wrap narrow">
+<h2><small>Oppsummert</small>Tre ting vi lærte</h2>
+<div class="take" style="grid-template-columns:1fr">
+<div><b>1. Norsk jul er nordisk jul.</b>Pepperkaker, risgrøt, julebrød og julesild har tvillinger i Sverige, Danmark og Finland, med 90–100 % like ingredienser. Mellom nabolandene er forskjellene mest navn og språk.</div>
+<div><b>2. Noe av «vår» julemat er egentlig reiste retter.</b>Bacalao er nesten identisk med mexicansk, portugisisk og amerikansk torskegryte. Kransekake har en slektning i spansk marsipan. Eggetoddy er søskenbarn til eggnog og rompope.</div>
+<div><b>3. Noen retter er skikkelige særlinger.</b>Fårikål, pinnekjøtt og lutefisk har ingen slektning over 50 % utenfor Norden. De er enkle, og de bygger på råvarer vi har rundt oss – lam, kål, kålrot og fisk.</div>
+</div>
+</div></section>
+
+<footer><div class="wrap narrow">
+<h3>Om eksperimentet – og hva det ikke er</h3>
+<p>Oppskriftssamlingen er laget av en KI (Claude) ut fra generell kunnskap om julematen i hvert land, ikke hentet fra en forskningsdatabase. Den er <b>ikke et representativt utvalg</b>: det er flere europeiske enn afrikanske oppskrifter, og de 63 norske er ment som et bredt utvalg, ikke en offisiell liste. Tallene sier noe om <i>hvilke ingredienser</i> som er med, ikke om mengder, fremgangsmåte eller smak. Et tall som «71 %» er et uttrykk for likhet i ingredienslisten, ikke et vitenskapelig bevis på at to retter har felles opprinnelse.</p>
+<p>Noen få oppskrifter står flere ganger på ulike språk, noe som blåser opp likheten innen Norden litt. Alle tall og kart er laget av koden i prosjektet <i>julembedding</i>. Se teknisk rapport og interaktiv utforsker i samme prosjekt.</p>
+</div></footer>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s);
+const el=(t,a={},h='')=>{const e=document.createElementNS(t==='svg'||a._svg?'http://www.w3.org/2000/svg':'http://www.w3.org/1999/xhtml',t);return e};
+const NS='http://www.w3.org/2000/svg';
+function svg(tag,attrs){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e}
+const COL={no:'#b3261e',nord:'#c9973a',ver:'#a9b3b0'};
+
+// snøfnugg i hero
+(function(){const s=$('#flakes');for(let i=0;i<70;i++){const c=svg('circle',{cx:(Math.random()*100)+'%',cy:(Math.random()*100)+'%',r:(Math.random()*2.2+.6).toFixed(1),fill:'#fff','fill-opacity':(Math.random()*.5+.15).toFixed(2)});s.appendChild(c)}})();
+
+// demo
+(function(){
+ const a=D.picks[0], b=a.fjern; const sa=new Set(a.ings), sb=new Set(b.ings);
+ const col=(name,sub,ings,other)=>`<div><h4>${name}</h4><small>${sub}</small><div class="chips">${ings.map(i=>`<span class="chip ${other.has(i)?'hit':''}">${i}</span>`).join('')}</div></div>`;
+ $('#demo').innerHTML=col('Pepperkaker','Norge',a.ings,sb)+col('Ginger snaps','USA',b.ings,sa)+
+ `<div style="grid-column:1/-1;font:15px system-ui;color:#4a443a">Felles: <b>${[...sa].filter(x=>sb.has(x)).length} ingredienser</b>. Norske pepperkaker bruker lys sirup, amerikanske melasse – og det regner datamaskinen som to ulike ting. Derfor blir likheten <b>${b.sim} %</b>, ikke 100.</div>`;
+})();
+
+// tiles
+(function(){const s=D.stats;const T=[[s.nno,'norske oppskrifter, av '+s.n+' i alt'],[s.land,'land i samlingen'],[String(s.ing_no).replace('.',','),'ingredienser per norsk oppskrift – mot '+String(s.ing_verden).replace('.',',')+' i resten av verden'],[s.nord_naboer+' %','av nærmeste slektninger til norske retter er nordiske']];
+ $('#tiles').innerHTML=T.map(t=>`<div class="tile"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('')})();
+
+// kart
+const W=900,H=640,P=26;
+const X=p=>P+p.x*(W-2*P), Y=p=>P+p.y*(H-2*P);
+const pickIds=new Set(D.picks.map(p=>p.id));
+(function(){
+ const g=svg('g',{});const map=$('#map');map.appendChild(g);
+ const order=['ver','nord','no'];const circles=[];
+ order.forEach(k=>D.pts.forEach((p,i)=>{if(p.k!==k)return;const c=svg('circle',{cx:X(p).toFixed(1),cy:Y(p).toFixed(1),r:k==='no'?6.5:4.6,fill:COL[k],'fill-opacity':k==='ver'?.55:.85,stroke:pickIds.has(i)?'#24231f':'#fff','stroke-width':pickIds.has(i)?2:.6});c.dataset.i=i;c.dataset.k=k;g.appendChild(c);circles.push(c)}));
+ D.picks.forEach(pk=>{const p=D.pts[pk.id];const t=svg('text',{x:X(p)+9,y:Y(p)-8,'font-size':14,'font-family':'system-ui','font-weight':700,fill:'#24231f','paint-order':'stroke',stroke:'#fffdf8','stroke-width':4,'stroke-linejoin':'round'});t.textContent=pk.navn;t.dataset.k='lab';g.appendChild(t)});
+ const tip=$('#tip'),wrap=$('#mapwrap');
+ g.addEventListener('mousemove',e=>{const c=e.target;if(!c.dataset||c.dataset.i===undefined){tip.style.display='none';return}const p=D.pts[+c.dataset.i];const r=wrap.getBoundingClientRect();tip.innerHTML=`<b>${p.n}</b> · ${p.c}`;tip.style.display='block';tip.style.left=Math.min(e.clientX-r.left+12,r.width-tip.offsetWidth-4)+'px';tip.style.top=(e.clientY-r.top-34)+'px'});
+ g.addEventListener('mouseleave',()=>tip.style.display='none');
+ g.addEventListener('click',e=>{const c=e.target;if(c.dataset&&c.dataset.i!==undefined){const p=D.pts[+c.dataset.i];tip.innerHTML=`<b>${p.n}</b> · ${p.c}`;tip.style.display='block'}});
+ document.querySelectorAll('#tg .tg').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tg .tg').forEach(x=>x.classList.toggle('on',x===b));const k=b.dataset.k;
+  circles.forEach(c=>{const kk=c.dataset.k;const show=k==='all'||(k==='no'&&kk==='no')||(k==='nord'&&kk!=='ver');c.style.display=show?'':'none'})});
+})();
+
+// søyler
+function bars(id,rows,max,cls){ $(id).innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><div class="tr"><i style="width:${r[1]/max*100}%;${cls&&cls(r)?'background:'+cls(r):''}"></i></div><span class="v">${r[1]}</span></div>`).join('')}
+bars('#regbars',D.region,70,r=>r[0]==='Norden'?'#c9973a':null);
+(function(){const top=D.land.slice(0,8),bot=D.land.slice(-5);
+ bars('#landbars',top,70,r=>['Danmark','Sverige','Finland','Island'].includes(r[0])?'#c9973a':null);
+ $('#landbars').insertAdjacentHTML('beforeend','<div class="fine" style="text-align:center;margin:8px 0">· · ·</div>');
+ $('#landbars').insertAdjacentHTML('beforeend',bot.map(r=>`<div class="row"><span>${r[0]}</span><div class="tr"><i style="width:${r[1]/70*100}%;background:#8aa0b3"></i></div><span class="v">${r[1]}</span></div>`).join(''))})();
+
+// dumbbell
+(function(){const I=D.ingred;const seen=new Set();const rows=[...I.mer,...I.mindre].filter(r=>!seen.has(r.i)&&seen.add(r.i));
+ const mx=40;
+ $('#dumb').innerHTML=rows.map(r=>{const a=r.no/mx*100,b=r.verden/mx*100;const lo=Math.min(a,b),hi=Math.max(a,b);
+  return `<div class="row"><span>${r.i}</span><div class="ax"><u style="left:${lo}%;width:${hi-lo}%"></u><i style="left:${b}%;background:#7d8a86"></i><i style="left:${a}%;background:var(--red)"></i><em style="left:${a}%;color:var(--red);${a<b?'':'top:-3px'}"></em></div></div>`}).join('')+
+  `<div class="fine" style="margin-top:10px">Skalaen går fra 0 til ${mx} % av oppskriftene. ${rows.map(r=>r.i+': '+r.no+' % mot '+r.verden+' %').join(' · ')}.</div>`})();
+
+// oppskrifter
+const STORY={
+'Pepperkaker':{sub:'Kake · det mest nordiske vi har',
+ t:`<p>Pepperkaker er det nærmeste vi kommer en felles nordisk oppskrift. Den finske piparkakut er <b>97 % lik</b> – nesten samme liste, ingrediens for ingrediens. Også Island og Sverige har varianter på 81–84 %.</p><p>Utenfor Norden blir slektskapet svakere, men det er der: amerikanske «ginger snaps» og «gingerbread cookies» bruker de samme krydderne – ingefær, nellik og kanel – og natron til å heve. Forskjellen er sirupen: vi bruker lys sirup, amerikanerne melasse. For datamaskinen er det to ulike ingredienser; for ganen er det ganske lite.</p>`,
+ k:'Krydderfirkløveret ingefær–nellik–kanel–sirup går igjen over hele den kalde delen av verden.'},
+'Kransekake':{sub:'Kake · fem ingredienser, spansk slektning',
+ t:`<p>Kransekake er en av de enkleste oppskriftene i hele samlingen: mandler, melis, eggehvite, sukker og sitron. Likevel har den en klar slektning – spanske <b>Mazapán de Toledo</b> (86 %), og også turrón fra Alicante og Jijona (67–68 %).</p><p>Det henger sammen: alle er varianter av <i>marsipan</i>, en søt deig som trolig reiste fra Middelhavsområdet til Nord-Europa. Danskene har en nær fetter i hjemmelaget marsipan (66 %). Kransekaken er altså marsipan formet som ringer – av mandler som aldri har vokst i Norge.</p>`,
+ k:'Fra mandeltrær i Spania til ringer av marsipan i norske bryllup og nyttårsfester: mandler, sukker og eggehvite.'},
+'Ribbe':{sub:'Hovedrett · ensomheten ved å være enkel',
+ t:`<p>Ribbe er enkel – svin, salt, pepper og nellik. Det betyr at den ligner sterkt på <b>danske flæskesteg (81 %)</b>, men lite på noe annet. Lengst unna finner vi en quebecsk julegryte med grisebein, <i>ragoût de pattes de cochon</i> (53 %), som deler både svin og nellik. Mexicanske «pierna de cerdo al horno» har også en finger med i spillet (41 %), men med chili, ananas og appelsin.</p>`,
+ k:'Svinestek med nellik og pepper kjenner ingen landegrenser – det som skiller er hva man legger til.'},
+'Pinnekjøtt':{sub:'Hovedrett · en av de mest ensomme',
+ t:`<p>Pinnekjøtt har ingen nær slektning i datasettet. Det nærmeste er islandsk <b>hangikjöt</b> (50 %) – lam som røykes og kokes. Deretter kommer skotsk haggis med «neeps and tatties» (47 %), hovedsakelig fordi begge serveres med <b>kålrot</b>.</p><p>Merk: vår oppskrift har bare fire ingredienser (lam, vann, kålrot, potet), og da blir det få punkter å sammenligne på. Mye av det som gjør pinnekjøtt unikt – saltingen, tørkingen, bjørkeveden – står ikke i ingredienslisten.</p>`,
+ k:'Verktøyet ser bare hva som ligger i gryta, ikke hva som skjedde med råvaren før den kom dit.'},
+'Lutefisk':{sub:'Hovedrett · fisken som ble til geléaktig delikatesse',
+ t:`<p>Lutefisk har bare én nær slektning: svensk <b>lutfisk (69 %)</b>. Resten ligger under 40 %. Det eneste utenlandske som deler ingrediensen <i>lut</i> er – litt overraskende – en kinesisk måneskinnskake (27 %), der alkalisk vann gir kaken sin blanke, gyldne skorpe.</p><p>Tilbehøret er mer verdensborger: ertestuing og bacon har slektninger i Latvia (gråerter med bacon) og Storbritannia.</p>`,
+ k:'Lut brukes i to helt ulike kulturer, til å forvandle både fisk og deig. Ingen andre har gjort det til julemat.'},
+'Risengrynsgrøt':{sub:'Dessert · verdens mest utbredte trøstemat',
+ t:`<p>Her er det snakk om mer enn slektskap: svensk risgrynsgröt, svensk julgröt og finsk riisipuuro har <b>akkurat de samme ingrediensene</b> (100 %) – ris, melk, kanel og mandel. Mandelen er den som gjemmer seg i grøten og gir marsipangris til heldig finner. <i>Merk: i vår samling er dette i praksis samme grunnoppskrift under tre navn, så 100 % bekrefter først og fremst at nabolandene lager grøten på samme måte.</i></p><p>Gå videre, og nettverket blir overraskende globalt: portugisisk <i>arroz doce</i> (61 %) og colombiansk <i>manjar blanco</i> (50 %). Ris, melk og kanel er en kombinasjon mange kulturer har funnet på hver for seg.</p>`,
+ k:'Ris + melk + kanel = trøst. Oppskriften ble oppfunnet mange steder, uavhengig av hverandre.'},
+'Bacalao':{sub:'Hovedrett · den norske retten som egentlig er spansk-portugisisk',
+ t:`<p>Bacalao er det tydeligste eksempelet på en rett som har reist. Norsk bacalao er <b>83 % lik</b> meksikansk <i>bacalao a la vizcaína</i> og <b>79 %</b> lik portugisisk <i>bacalhau à Gomes de Sá</i>. Også den amerikansk-italienske julaftens-torsken «Feast of Seven Fishes» ligger på 69 %.</p><p>Historien er velkjent: Norge har eksportert tørrfisk og klippfisk til Sør-Europa og Latin-Amerika i århundrer. Der ble fisken til gryteretter med tomat, oliven og paprika. Retten kom så tilbake til Norge – og ble julemat på Sørvestlandet.</p>`,
+ k:'Råvaren reiste ut, oppskriften kom hjem. Tørrfisk-handelen er avtrykket i julematen.'},
+'Eggetoddy':{sub:'Drikke · julehygge i flere verdensdeler',
+ t:`<p>Eggetoddy er egg, sukker, melk, rom, vanilje og muskat. Hos amerikanerne heter den <b>eggnog (70 %)</b>, i Canada «eggnog rum punch» (69 %), i Mexico <i>rompope</i> (63 %) og i Den dominikanske republikk <i>ponche de crema</i> (59 %).</p><p>Alle er varianter av samme idé: egg, melk og sprit pisket sammen. Drikken har trolig sitt utspring i Europa og ble tatt med over Atlanteren, der rom ofte erstattet annen sprit.</p>`,
+ k:'Eggedrikken reiste vestover, og rommen tok over for konjakken.'},
+'Kålrotstappe':{sub:'Tilbehør · rotfrukten som forbinder øyene og fjordene',
+ t:`<p>Kålrotstappe er tett knyttet til skotsk <b>«neeps» (71 %)</b>. Der gjør kålroten (kalt <i>swede</i> på engelsk, <i>neep</i> i Skottland) tjeneste ved siden av haggis. Finland har lanttulaatikko (55 %) – kålrotgrateng. Canada har Newfoundland Jiggs Dinner (48 %), der kålrot er en del av middagsgryta.</p>`,
+ k:'Kålroten er en nordlig rotfrukt: der det er kaldt, finner man kålrot ved siden av jule-kjøttet.'},
+'Fårikål':{sub:'Hovedrett · norsk nasjonalrett uten tvilling',
+ t:`<p>Fårikål er en av de mest ensomme norske retter i samlingen. Den har seks ingredienser: lam, kål, pepper, salt, mel og vann. Den nærmeste slektningen er <b>New Zealands hāngī (48 %)</b>, et festmåltid som tilberedes i en jordovn med lam og kål blant mye annet. Så følger finsk kaalilaatikko (42 %) og islandsk hangikjöt (41 %).</p><p>Fårikål har altså ingen tvilling i denne samlingen. Den består av bare to hovedingredienser, og ingen andre har gjort akkurat lam og kål til hele retten.</p>`,
+ k:'En rett så enkel at den blir spesiell: bare lam, kål og pepper.'}
+};
+(function(){
+ const nav=$('#pnavin'),cards=$('#cards');
+ D.picks.forEach((pk,ix)=>{
+  const id='r'+ix;const a=document.createElement('a');a.href='#'+id;a.textContent=pk.navn;nav.appendChild(a);
+  const st=STORY[pk.navn];
+  const allNb=[...pk.nabo];const farInNb=allNb.some(n=>n.id===pk.fjern.id);
+  const nbH=allNb.map((n,k)=>`<div class="nb"><div class="l"><span>${k+1}. ${n.navn} <span style="font-weight:400;color:var(--mut)">· ${n.land}</span></span><span>${n.sim} %</span></div><div class="t"><i style="width:${n.sim}%"></i></div><div class="s">Felles: ${n.delt.join(', ')||'–'}</div></div>`).join('');
+  const farH=farInNb?'':`<div class="sub">Nærmeste slektning utenfor Europa</div><div class="nb far"><div class="l"><span>★ ${pk.fjern.navn} <span style="font-weight:400;color:var(--mut)">· ${pk.fjern.land}</span></span><span>${pk.fjern.sim} %</span></div><div class="t"><i style="width:${pk.fjern.sim}%"></i></div><div class="s">Felles: ${pk.fjern.delt.join(', ')||'–'}</div></div>`;
+  const shown=new Set(allNb.flatMap(n=>n.ings));
+  const c=document.createElement('article');c.className='card';c.id=id;
+  c.innerHTML=`<div class="top"><h3>${ix+1}. ${pk.navn}</h3><p>${st.sub}</p></div><div class="body"><div>
+   <div class="sub" style="margin-top:0">Ingredienser</div><div class="chips">${pk.ings.map(i=>`<span class="chip mine">${i}</span>`).join('')}</div>
+   <div class="sub">Slektninger i verden</div>${nbH}${farH}
+   <div class="sub">Hva forteller dette?</div>${st.t}<div class="callout">${st.k}</div></div>
+   <div><svg class="mini" viewBox="0 0 330 260" id="m${ix}"></svg><div class="cap"><span style="color:var(--red)">●</span> denne oppskriften<br><span style="color:var(--blue)">●</span> de nærmeste slektningene<br><span style="color:var(--gold)">●</span> nærmeste utenfor Europa<br>Tallene viser rekkefølgen i listen. Utsnitt av kartet over, forstørret; grå prikker er andre oppskrifter. <span class="farnote"></span></div></div></div>`;
+  cards.appendChild(c);
+  const m=c.querySelector('svg');
+  const me=D.pts[pk.id];
+  const targets=[...allNb.map(n=>[n,'#2f6f9f']),...(farInNb?[]:[[pk.fjern,'#c9973a']])];
+  const all=[me,...allNb.map(n=>D.pts[n.id])];
+  let x0=Math.min(...all.map(q=>q.x)),x1=Math.max(...all.map(q=>q.x)),y0=Math.min(...all.map(q=>q.y)),y1=Math.max(...all.map(q=>q.y));
+  // behold bildeforhold 330:260 i kartkoordinater (kartet er 900x640 ≈ 1.4)
+  const asp=(330/260)/(900/640);
+  let w=Math.max(x1-x0,.05)*1.5,h=Math.max(y1-y0,.05)*1.5;
+  if(w/h>asp)h=w/asp;else w=h*asp;
+  const cx0=(x0+x1)/2,cy0=(y0+y1)/2;
+  const sx=q=>(q.x-(cx0-w/2))/w*330, sy=q=>(q.y-(cy0-h/2))/h*260;
+  D.pts.forEach(p=>{const X=sx(p),Y=sy(p);if(X<-5||X>335||Y<-5||Y>265)return;m.appendChild(svg('circle',{cx:X.toFixed(1),cy:Y.toFixed(1),r:3,fill:'#c3bca8','fill-opacity':.7}))});
+  allNb.map(n=>[n,'#2f6f9f']).forEach(([n,col])=>{const q=D.pts[n.id];m.appendChild(svg('line',{x1:sx(me),y1:sy(me),x2:sx(q),y2:sy(q),stroke:col,'stroke-width':1.3,'stroke-opacity':.8,'stroke-dasharray':'3 3'}))});
+  const inView=q=>sx(q)>8&&sx(q)<322&&sy(q)>8&&sy(q)<252;
+  const nbT=allNb.map((n,k)=>[n,'#2f6f9f',k+1]);const farT=farInNb?[]:[[pk.fjern,'#c9973a','★']];
+  [...nbT,...farT].forEach(([n,col,lbl])=>{const q=D.pts[n.id];if(!inView(q))return;const X=sx(q),Y=sy(q);m.appendChild(svg('circle',{cx:X,cy:Y,r:10,fill:col,stroke:'#fff','stroke-width':1.6}));
+   const t=svg('text',{x:X,y:Y+4,'font-size':12,'font-family':'system-ui','font-weight':700,fill:'#fff','text-anchor':'middle'});t.textContent=lbl;m.appendChild(t)});
+  m.appendChild(svg('circle',{cx:sx(me),cy:sy(me),r:8,fill:'#b3261e',stroke:'#fff','stroke-width':2}));
+  const tm=svg('text',{x:sx(me),y:sy(me)-14,'font-size':12,'font-family':'system-ui','font-weight':700,fill:'#b3261e','text-anchor':'middle','paint-order':'stroke',stroke:'#f6f0e0','stroke-width':3.5});tm.textContent=pk.navn;m.appendChild(tm);
+  const farOut=!farInNb&&!inView(D.pts[pk.fjern.id]);
+  c.querySelector('.farnote').textContent=farOut?'Nærmeste slektning utenfor Europa ('+pk.fjern.navn+') ligger langt unna og er utenfor utsnittet.':(farInNb?'':'★ = nærmeste slektning utenfor Europa.');
+ });
+ const links=[...nav.querySelectorAll('a')];
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.hash==='#'+e.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
+ document.querySelectorAll('article.card').forEach(c=>io.observe(c));
+})();
+</script>
+</body>
+</html>
