@@ -1,0 +1,183 @@
+# ---------------- ITALIA ----------------
+Panettone | Italy | bread | farina; burro; uova; zucchero; lievito di birra; uvetta; canditi; arancia candita; cedro candito; vaniglia; latte; scorza d'arancia; sale; miele
+Pandoro | Italy | bread | farina; burro; uova; zucchero; lievito di birra; vaniglia; latte; zucchero a velo; sale; scorza di limone
+Panforte | Italy | cake | mandorle; nocciole; miele; zucchero; farina; cacao; cannella; chiodi di garofano; noce moscata; coriandolo; arancia candita; cedro candito; pepe nero; ostie
+Torrone | Italy | candy | miele; zucchero; albumi; mandorle; nocciole; pistacchi; vaniglia; ostie; scorza d'arancia
+Struffoli | Italy | cookie | farina; uova; zucchero; burro; miele; scorza d'arancia; canditi; olio di semi; anice; sale; confettini
+Cavallucci | Italy | cookie | farina; zucchero; miele; noci; canditi; anice; cannella; noce moscata; coriandolo; pepe; ammoniaca
+Panpepato | Italy | cake | mandorle; nocciole; noci; miele; cacao; cioccolato fondente; farina; cannella; noce moscata; chiodi di garofano; pepe nero; canditi; uvetta
+Ricciarelli | Italy | cookie | mandorle; zucchero; zucchero a velo; albumi; scorza d'arancia; amaretto; ostie; miele
+Cappelletti in brodo | Italy | soup | farina; uova; parmigiano; ricotta; carne di maiale; prosciutto; mortadella; noce moscata; brodo di cappone; sale; burro
+Tortellini in brodo | Italy | soup | farina; uova; prosciutto crudo; mortadella; lombo di maiale; parmigiano reggiano; noce moscata; brodo di manzo; sale
+Capitone fritto | Italy | main | capitone; farina; olio; sale; limone; alloro; aceto; pepe
+Baccalà fritto | Italy | main | baccalà; farina; olio; pastella; birra; sale; limone; uova; prezzemolo
+Spaghetti alle vongole | Italy | main | spaghetti; vongole; aglio; olio d'oliva; prezzemolo; vino bianco; peperoncino; pomodorini; sale
+Cappone ripieno | Italy | main | cappone; salsiccia; castagne; mele; pane; uova; parmigiano; burro; sale; pepe; rosmarino; salvia; vino bianco
+Zampone con lenticchie | Italy | main | zampone; lenticchie; cipolla; carota; sedano; alloro; sale; pepe; olio; salvia
+Lenticchie | Italy | side | lenticchie; cotechino; cipolla; carota; sedano; olio d'oliva; pomodoro; salvia; sale; pepe
+Insalata di rinforzo | Italy | side | cavolfiore; olive; acciughe; capperi; peperoni; cetriolini; olio d'oliva; aceto; sale; pepe
+Zuppa inglese | Italy | dessert | savoiardi; crema pasticcera; alchermes; cioccolato; latte; uova; zucchero; farina; vaniglia; scorza di limone; rum
+Pizzelle | Italy | cookie | farina; uova; zucchero; burro; lievito in polvere; anice; vaniglia; sale; olio
+Cartellate | Italy | cookie | farina; vino bianco; olio d'oliva; vincotto; miele; cannella; scorza d'arancia; zucchero; sale
+Frutta martorana | Italy | candy | mandorle; zucchero; acqua di rose; colorante; gomma arabica; vaniglia
+Mostaccioli | Italy | cookie | farina; zucchero; miele; cacao; cannella; chiodi di garofano; mandorle; cioccolato; vino cotto; ammoniaca
+Pasta al forno di Natale | Italy | main | pasta; ragù; besciamella; mozzarella; parmigiano; uova sode; polpettine; sale; pepe; burro
+Vin brulé | Italy | drink | vino rosso; cannella; chiodi di garofano; arancia; zucchero; limone; noce moscata; anice stellato
+Cenone Anguilla marinata | Italy | main | anguilla; aceto; alloro; olio; sale; pepe; farina; limone
+Castagnaccio | Italy | cake | farina di castagne; olio d'oliva; pinoli; uvetta; rosmarino; sale; acqua
+Chiacchiere | Italy | cookie | farina; uova; zucchero; burro; vino bianco; scorza di limone; sale; zucchero a velo; olio
+# ---------------- SPANIA ----------------
+Turrón de Jijona | Spain | candy | almendras; miel; azúcar; clara de huevo; obleas; vainilla; limón
+Turrón de Alicante | Spain | candy | almendras; miel; azúcar; clara de huevo; obleas; canela; limón
+Mazapán de Toledo | Spain | candy | almendras; azúcar; clara de huevo; yema de huevo; agua; limón; azúcar glas
+Polvorones | Spain | cookie | harina; manteca de cerdo; azúcar; almendras; canela; azúcar glas; limón; sal; ajonjolí
+Mantecados | Spain | cookie | harina; manteca de cerdo; azúcar; canela; ajonjolí; almendras; limón; huevo
+Roscón de Reyes | Spain | bread | harina; mantequilla; huevos; azúcar; levadura; leche; agua de azahar; ralladura de naranja; frutas confitadas; almendras; ron; sal
+Peladillas | Spain | candy | almendras; azúcar; agua; harina; limón; canela
+Cordero asado | Spain | main | cordero; ajo; vino blanco; laurel; romero; pimienta; sal; aceite de oliva; patatas; limón
+Cochinillo asado | Spain | main | cochinillo; sal; agua; manteca de cerdo; laurel; ajo; pimienta; vino blanco; tomillo
+Sopa de galets | Spain | soup | galets; pelota; gallina; ternera; zanahoria; apio; puerro; nabo; sal; hueso de jamón; garbanzos
+Escudella i carn d'olla | Spain | soup | garbanzos; ternera; gallina; butifarra; col; zanahoria; patata; arroz; fideos; sal; hueso de cerdo; nabo
+Besugo al horno | Spain | main | besugo; patatas; ajo; limón; pan rallado; vino blanco; perejil; aceite de oliva; sal; pimienta; cebolla
+Langostinos al ajillo | Spain | starter | langostinos; ajo; aceite de oliva; guindilla; perejil; brandy; sal; pimentón
+Jamón ibérico | Spain | starter | jamón ibérico; pan; tomate; aceite de oliva; picos; queso manchego; aceitunas
+Pavo trufado | Spain | main | pavo; trufa; panceta; castañas; ciruelas; manzanas; vino de Oporto; sal; pimienta; mantequilla; brandy
+Ensaladilla rusa | Spain | side | patatas; zanahorias; guisantes; huevos; atún; mayonesa; aceitunas; pimientos del piquillo; sal; vinagre
+Crema catalana | Spain | dessert | yema de huevo; azúcar; leche; maicena; canela; piel de limón; vainilla; azúcar moreno
+Buñuelos de viento | Spain | cookie | harina; huevos; leche; mantequilla; azúcar; agua; ralladura de limón; crema pastelera; sal; aceite de girasol
+Sangría de Navidad | Spain | drink | vino tinto; naranja; limón; manzana; azúcar; canela; brandy; clavo; agua con gas; melocotón
+Ponche | Spain | drink | vino; ron; azúcar; naranja; canela; clavo; limón; aguardiente; miel
+Cava con turrón | Spain | drink | cava; turrón; fresas; azúcar; menta
+Alfajores Andaluces | Spain | cookie | harina; manteca; almendras; miel; ajonjolí; pan rallado; canela; anís; clavo; cilantro; azúcar
+Pestiños | Spain | cookie | harina; aceite de oliva; vino blanco; anís; ajonjolí; miel; canela; ralladura de naranja; azúcar; sal
+Empanada gallega | Spain | main | harina; levadura; aceite; vino blanco; atún; cebolla; pimiento; tomate; pimentón; huevos; sal; aceitunas
+# ---------------- PORTUGAL ----------------
+Bolo Rei | Portugal | bread | farinha; manteiga; ovos; açúcar; fermento; leite; frutas cristalizadas; passas; nozes; pinhões; vinho do Porto; casca de laranja; sal
+Rabanadas | Portugal | dessert | pão; leite; ovos; açúcar; canela; óleo; vinho do Porto; casca de limão; mel
+Bacalhau com todos | Portugal | main | bacalhau; batatas; ovos; couves; grão-de-bico; azeite; alho; vinagre; sal; cebola
+Bacalhau à Gomes de Sá | Portugal | main | bacalhau; batatas; cebola; azeitonas; ovos; azeite; alho; salsa; louro; pimenta
+Polvo à lagareiro | Portugal | main | polvo; batatas; azeite; alho; coentros; sal; pimenta; louro; vinagre
+Aletria | Portugal | dessert | aletria; leite; açúcar; ovos; casca de limão; canela; manteiga; sal
+Filhós | Portugal | cookie | farinha; ovos; abóbora; açúcar; laranja; canela; óleo; sal; fermento; erva-doce; aguardente
+Sonhos | Portugal | cookie | farinha; ovos; água; manteiga; açúcar; sal; casca de limão; canela; óleo; abóbora
+Broa de mel | Portugal | cake | mel; farinha; açúcar; canela; erva-doce; noz-moscada; cravinho; azeite; fermento; amêndoas; café
+Pão de ló | Portugal | cake | ovos; açúcar; farinha; limão; sal; manteiga; canela
+Arroz doce | Portugal | dessert | arroz; leite; açúcar; casca de limão; gemas; canela; sal; manteiga
+Peru recheado | Portugal | main | peru; castanhas; presunto; chouriço; pão; ovos; vinho do Porto; salsa; sal; pimenta; manteiga; cebola
+Leitão assado | Portugal | main | leitão; alho; vinho branco; banha; louro; sal; pimenta; limão; pimentão
+Sopa de grão | Portugal | soup | grão-de-bico; cebola; alho; couves; chouriço; batata; azeite; louro; sal; cenoura; massa
+Vinho quente | Portugal | drink | vinho tinto; canela; cravinho; laranja; açúcar; limão; vinho do Porto; noz-moscada
+# ---------------- MALTA / HELLAS / CYPERN ----------------
+Imbuljuta | Malta | drink | chestnuts; cocoa; sugar; mandarin peel; cloves; water; milk; orange peel
+Qaghaq tal-Ghasel | Malta | cookie | flour; treacle; sugar; cloves; aniseed; orange zest; lemon zest; semolina; mixed spice; cocoa; water
+Kwareżimal | Malta | cookie | ground almonds; flour; sugar; orange blossom water; cinnamon; cloves; honey; orange zest; cocoa
+Figolli | Malta | cookie | flour; butter; sugar; egg; marzipan; ground almonds; orange zest; vanilla; icing sugar; chocolate
+Rabbit Stew Stuffat tal-Fenek | Malta | main | rabbit; red wine; tomato paste; garlic; onion; bay leaf; potato; peas; olive oil; salt; pepper; thyme
+Christopsomo | Greece | bread | flour; yeast; sugar; butter; orange zest; orange juice; walnuts; cinnamon; cloves; mastic; mahlepi; eggs; sesame; honey
+Vasilopita | Greece | cake | flour; butter; sugar; eggs; orange juice; orange zest; milk; baking powder; almonds; coin; vanilla; brandy
+Melomakarona | Greece | cookie | flour; semolina; olive oil; orange juice; sugar; cinnamon; cloves; brandy; honey; walnuts; baking soda; orange zest
+Kourabiedes | Greece | cookie | flour; butter; almonds; icing sugar; egg yolk; brandy; vanilla; rose water; baking powder; cloves
+Diples | Greece | cookie | flour; eggs; olive oil; orange juice; honey; walnuts; cinnamon; sugar; baking powder; sesame; salt
+Avgolemono Christmas Soup | Greece | soup | chicken; rice; eggs; lemon juice; celery; carrot; onion; salt; pepper; olive oil; dill
+Lamb Kleftiko | Greece | main | lamb; potatoes; garlic; lemon; oregano; olive oil; feta; bay leaf; tomatoes; salt; pepper; white wine
+Pork with Celery Hoirino | Greece | main | pork; celery; lemon juice; egg; onion; olive oil; flour; salt; pepper; dill; carrot
+Baklava | Greece | dessert | filo; walnuts; almonds; butter; honey; sugar; cinnamon; cloves; lemon juice; water; vanilla
+Loukoumades | Greece | cookie | flour; yeast; sugar; honey; cinnamon; walnuts; olive oil; salt; water; lemon juice
+Cypriot Pourekia | Cyprus | cookie | flour; butter; sugar; almonds; orange blossom water; cinnamon; eggs; baking powder; semolina; cloves
+# ---------------- POLEN / TSJEKKIA / SLOVAKIA ----------------
+Barszcz z uszkami | Poland | soup | buraki; grzyby suszone; cebula; marchew; seler; pietruszka; liść laurowy; ziele angielskie; sól; pieprz; czosnek; ocet; mąka; jajko
+Pierogi z kapustą i grzybami | Poland | main | mąka; woda; jajko; kapusta kiszona; grzyby suszone; cebula; masło; olej; sól; pieprz
+Karp smażony | Poland | main | karp; mąka; jajka; bułka tarta; masło; sól; pieprz; cytryna; olej; cebula
+Śledzie w oleju | Poland | starter | śledzie; cebula; olej; ocet; pieprz; liść laurowy; ziele angielskie; cukier; musztarda; sól
+Kutia | Poland | dessert | pszenica; mak; miód; orzechy włoskie; rodzynki; migdały; daktyle; figi; śmietana; cukier
+Makowiec | Poland | cake | mąka; drożdże; mleko; masło; cukier; jajka; mak; rodzynki; orzechy włoskie; skórka pomarańczowa; miód; sól
+Piernik | Poland | cake | mąka; miód; cukier; masło; jajka; przyprawa do piernika; cynamon; goździki; imbir; kakao; soda; śliwki; orzechy
+Piernik toruński | Poland | cookie | mąka żytnia; miód; cukier; jajka; masło; kakao; cynamon; goździki; anyż; kardamon; amoniak; orzechy włoskie
+Sernik | Poland | cake | twaróg; cukier; jajka; masło; budyń waniliowy; skórka cytrynowa; rodzynki; wanilia; śmietana; mąka
+Uszka | Poland | soup | mąka; woda; jajko; grzyby suszone; cebula; masło; pieprz; sól; pietruszka
+Kompot z suszu | Poland | drink | suszone jabłka; suszone gruszki; suszone śliwki; suszone morele; cukier; cynamon; goździki; woda; skórka pomarańczowa
+Bigos | Poland | main | kapusta kiszona; kapusta; kiełbasa; boczek; wieprzowina; grzyby suszone; cebula; śliwki suszone; wino; liść laurowy; kminek; pieprz; ziele angielskie
+Barszcz biały | Poland | soup | żurek; kiełbasa; jajka; ziemniaki; majeranek; czosnek; śmietana; mąka; sól; pieprz; chrzan
+Sałatka jarzynowa | Poland | side | ziemniaki; marchew; pietruszka; seler; jajka; ogórki kiszone; groszek; jabłko; majonez; musztarda; sól; pieprz
+Piernikowe serca | Poland | cookie | mąka; miód; cukier; masło; jajka; przyprawa korzenna; kakao; soda; lukier
+Chrusciki | Poland | cookie | mąka; żółtka; śmietana; cukier; masło; spirytus; sól; cukier puder; olej; wanilia
+Kluski z makiem | Poland | dessert | makaron; mak; miód; masło; rodzynki; orzechy; cukier; cynamon; skórka pomarańczowa; mleko; śmietana
+Śliwki w czekoladzie | Poland | candy | śliwki suszone; czekolada gorzka; orzechy włoskie; migdały; likier; masło
+Vánoční cukroví Linecké | Czechia | cookie | mouka; máslo; cukr; žloutky; mleté mandle; ořechy; rybízová marmeláda; citronová kůra; vanilka; moučkový cukr
+Vanilkové rohlíčky | Czechia | cookie | mouka; máslo; cukr; mleté ořechy; vanilkový cukr; žloutky; sůl; moučkový cukr
+Vánočka | Czechia | bread | mouka; droždí; mléko; máslo; cukr; vejce; rozinky; mandle; citronová kůra; vanilka; sůl; rum
+Kapr s bramborovým salátem | Czechia | main | kapr; mouka; vejce; strouhanka; máslo; sůl; pepř; citron; brambory; mrkev; okurky; majonéza; hrášek
+Bramborový salát | Czechia | side | brambory; mrkev; petržel; celer; okurky; vejce; majonéza; hořčice; cibule; sůl; pepř; jablko; hrášek
+Rybí polévka | Czechia | soup | kapří hlavy; kapří droby; cibule; mrkev; petržel; celer; pepř; sůl; máslo; mouka; mléko; bobkový list; kmín
+Kuba | Czechia | side | kroupy; sušené houby; česnek; majoránka; kmín; cibule; sůl; pepř; brambory; voda; máslo
+Perníčky | Czechia | cookie | mouka; med; cukr; vejce; máslo; perníkové koření; skořice; hřebíček; soda; kakao; moučkový cukr; zázvor
+Vosí hnízda | Czechia | cookie | ořechy; vejce; cukr; máslo; kakao; rum; čokoláda; piškoty; rozinky; mléko
+Ledové kaštany | Czechia | candy | kaštany; čokoláda; máslo; cukr; rum; vanilka; mléko; mák
+Svařák | Czechia | drink | červené víno; skořice; hřebíček; pomeranč; cukr; med; citron; anýz; badyán
+Kapustnica | Slovakia | soup | kyslá kapusta; klobása; sušené huby; cibuľa; slivky; smotana; údené mäso; paprika; cesnak; šošovica; soľ; čierne korenie; masť
+Opekance s makom | Slovakia | side | zemiaky; múka; vajce; mak; maslo; cukor; soľ; med; mlieko; škorica
+Bratislavské rožky | Slovakia | cookie | múka; maslo; droždie; mlieko; cukor; vajcia; mak; orechy; citrónová kôra; vanilka; sol; rum; rozinky
+Medovníky | Slovakia | cookie | múka; med; cukor; maslo; vajcia; medovníkové korenie; škorica; klinčeky; zázvor; sóda; kakao; mliečna čokoláda
+Vianočný kapor | Slovakia | main | kapor; múka; vajcia; strúhanka; olej; soľ; citrón; zemiaky; cesnak; čierne korenie; maslo; majonéza
+# ---------------- UNGARN / ROMANIA / BALKAN ----------------
+Beigli | Hungary | cake | flour; butter; yeast; sugar; milk; egg; walnuts; poppy seeds; raisins; honey; lemon zest; rum; vanilla; salt
+Fisherman's Soup Halászlé | Hungary | soup | carp; paprika; onion; tomato; green pepper; salt; hot paprika; water; sour cream; pasta
+Stuffed Cabbage Töltött Káposzta | Hungary | main | sauerkraut; ground pork; rice; smoked sausage; bacon; onion; paprika; sour cream; bay leaf; salt; pepper; garlic; marjoram; tomato
+Szaloncukor | Hungary | candy | sugar; glucose syrup; cocoa; marzipan; fondant; jelly; chocolate; rum; water; vanilla; walnuts
+Mézeskalács | Hungary | cookie | flour; honey; sugar; butter; eggs; gingerbread spice; baking soda; cocoa; lemon zest; cinnamon; cloves; icing sugar
+Kürtőskalács | Hungary | bread | flour; yeast; milk; butter; sugar; egg; walnuts; cinnamon; vanilla; salt; icing sugar
+Mákos Guba | Hungary | dessert | bread rolls; milk; poppy seeds; sugar; vanilla; raisins; walnuts; honey; rum; cinnamon; butter
+Sarmale | Romania | main | sauerkraut; ground pork; rice; onion; dill; smoked bacon; tomato paste; paprika; thyme; salt; pepper; smoked ribs; sour cream; polenta
+Cozonac | Romania | bread | flour; milk; eggs; sugar; butter; yeast; walnuts; cocoa; raisins; rum; vanilla; lemon zest; orange zest; salt; Turkish delight
+Piftie | Romania | starter | pork trotters; pig ears; garlic; onion; carrots; bay leaf; salt; peppercorns; paprika; water; parsley
+Salată de boeuf | Romania | side | potatoes; carrots; parsley root; peas; pickles; chicken; mayonnaise; mustard; eggs; salt; pepper; celery root
+Colaci | Romania | bread | flour; butter; eggs; sugar; milk; yeast; walnuts; honey; salt; vanilla; lemon zest; wheat; cinnamon
+Turte dulci | Romania | cookie | flour; honey; sugar; butter; eggs; gingerbread spice; cinnamon; cloves; ginger; baking soda; lemon zest; icing; cocoa
+Vin fiert | Romania | drink | red wine; sugar; cinnamon; cloves; orange; lemon; honey; star anise; nutmeg; ginger
+Sarma Serbian Christmas | Serbia | main | sauerkraut; pork; beef; rice; smoked ribs; onion; paprika; bay leaf; salt; pepper; flour; oil; garlic; dill; tomato
+Česnica | Serbia | bread | flour; yeast; milk; butter; eggs; sugar; coin; walnuts; water; salt; oil; honey
+Badnjak Fish | Serbia | main | carp; walnuts; onion; olive oil; lemon; garlic; bay leaf; potatoes; salt; pepper; parsley; red wine
+Banitsa Christmas | Bulgaria | bread | filo; eggs; feta; yogurt; butter; baking soda; salt; sparkling water; sunflower oil; coin; cheese; walnuts
+Bulgarian Christmas Stuffed Peppers | Bulgaria | main | peppers; rice; minced pork; onion; paprika; tomato; parsley; sunflower oil; salt; mint; pepper; egg; yogurt
+Pogača | Croatia | bread | flour; yeast; milk; butter; sugar; egg; salt; walnuts; raisins; oil; potato; cinnamon; lemon zest
+Poljički Soparnik | Croatia | bread | flour; olive oil; chard; garlic; salt; parsley; water; onion; pepper
+Fritule | Croatia | cookie | flour; eggs; sugar; raisins; lemon zest; orange zest; rakija; milk; yeast; vanilla; oil; salt; icing sugar
+Bakalar na bijelo | Croatia | main | salt cod; potatoes; garlic; parsley; olive oil; white wine; bay leaf; pepper; lemon; onion
+Orahnjača | Croatia | cake | flour; yeast; milk; butter; sugar; egg; walnuts; raisins; rum; cinnamon; lemon zest; vanilla; salt
+Potica | Slovenia | cake | flour; yeast; milk; butter; sugar; eggs; walnuts; honey; raisins; rum; cream; cinnamon; vanilla; salt; tarragon
+Kranjska Klobasa Christmas | Slovenia | main | kranjska sausage; sauerkraut; horseradish; mustard; potatoes; bread; salt; pepper; cumin; bacon; onion
+Prekmurska Gibanica | Slovenia | cake | filo; poppy seeds; walnuts; apples; cottage cheese; sour cream; sugar; butter; raisins; eggs; vanilla; cinnamon
+Mulled Wine Kuhano Vino | Slovenia | drink | red wine; sugar; cinnamon; cloves; orange; lemon; honey; star anise; ginger; vanilla
+# ---------------- ØST-EUROPA / BALTIKUM / KAUKASUS ----------------
+Kutya Ukrainian | Ukraine | dessert | wheat berries; poppy seeds; honey; walnuts; raisins; sugar; cream; dried apricots; almonds; water
+Holodets | Ukraine | starter | pork trotters; beef; garlic; carrot; onion; bay leaf; peppercorns; salt; horseradish; gelatin; water; dill
+Borscht 12 dishes | Ukraine | soup | beets; mushrooms; potatoes; onion; carrots; dill; garlic; vinegar; bay leaf; salt; pepper; sunflower oil; sour cream
+Varenyky with Cabbage | Ukraine | main | flour; water; egg; sauerkraut; onion; sunflower oil; salt; pepper; mushrooms; sour cream; dill
+Uzvar | Ukraine | drink | dried pears; dried apples; dried plums; dried apricots; honey; cinnamon; water; raisins; cloves; sugar
+Medivnyk | Ukraine | cake | honey; flour; sugar; eggs; sour cream; baking soda; cinnamon; cloves; ginger; walnuts; raisins; orange zest; oil
+Olivier Salad | Russia | side | potatoes; carrots; eggs; pickles; peas; mayonnaise; boiled sausage; apple; onion; salt; pepper; dill; mustard
+Herring Under a Fur Coat | Russia | starter | herring; beets; potatoes; carrots; eggs; mayonnaise; onion; salt; pepper; dill; sour cream
+Pelmeni | Russia | main | flour; egg; water; ground pork; ground beef; onion; salt; pepper; butter; sour cream; dill; vinegar
+Pryaniki | Russia | cookie | flour; honey; sugar; eggs; butter; cinnamon; cloves; ginger; cardamom; nutmeg; baking soda; icing sugar; lemon juice
+Kulich | Russia | bread | flour; milk; yeast; butter; sugar; eggs; raisins; candied fruit; almonds; vanilla; saffron; cardamom; rum; icing sugar
+Sbiten | Russia | drink | honey; water; cinnamon; cloves; ginger; cardamom; black pepper; bay leaf; mint; lemon; star anise
+Salat Mimosa | Russia | starter | canned fish; potatoes; carrots; eggs; onion; mayonnaise; cheese; butter; dill; salt; pepper
+Syrniki | Russia | breakfast | farmer cheese; eggs; flour; sugar; vanilla; salt; butter; raisins; sour cream; jam; oil
+Chicken Kiev | Russia | main | chicken breast; butter; garlic; parsley; dill; eggs; breadcrumbs; flour; lemon; salt; pepper; oil
+Estonian Verivorst | Estonia | main | pork blood; barley; pork fat; onion; marjoram; allspice; salt; pepper; sauerkraut; lingonberry jam; potatoes
+Mulgikapsad | Estonia | main | sauerkraut; pork; barley; onion; salt; pepper; bacon; potatoes; caraway; water; butter; marjoram
+Piparkoogid | Estonia | cookie | flour; honey; sugar; butter; egg; ginger; cinnamon; cloves; cardamom; baking soda; black pepper; molasses
+Kringel | Estonia | bread | flour; yeast; milk; butter; sugar; eggs; raisins; cardamom; cinnamon; salt; vanilla; almonds; sugar glaze
+Latvian Pīrāgi | Latvia | bread | flour; yeast; milk; butter; eggs; bacon; onion; salt; pepper; sugar; caraway
+Latvian Gray Peas with Bacon | Latvia | side | gray peas; bacon; onion; salt; pepper; butter; water; sour cream; kefir
+Piparkūkas | Latvia | cookie | flour; honey; sugar; butter; egg; ginger; cinnamon; cloves; cardamom; nutmeg; baking soda; black pepper; white pepper
+Kūčiukai | Lithuania | cookie | flour; poppy seeds; honey; yeast; water; sugar; vanilla; sunflower oil; salt; baking powder; milk
+Šližikai | Lithuania | cookie | flour; yeast; water; poppy seeds; sugar; honey; vanilla; baking powder; sunflower oil; salt
+Silkė su burokėliais | Lithuania | starter | herring; beets; onion; sunflower oil; vinegar; sugar; salt; pepper; potatoes; dill; apple
+Spanguolių Kisielius | Lithuania | dessert | cranberries; sugar; potato starch; water; lemon juice; cinnamon; cloves; honey; cream
+Šakotis | Lithuania | cake | butter; sugar; eggs; flour; sour cream; vanilla; lemon zest; rum; salt; cinnamon; baking powder; cream
+Georgian Gozinaki | Georgia | candy | walnuts; honey; sugar; lemon juice; water; cinnamon; salt; poppy seeds
+Georgian Churchkhela | Georgia | candy | walnuts; grape juice; flour; sugar; hazelnuts; cinnamon; raisins; water; cloves; salt
+Georgian Satsivi | Georgia | main | turkey; walnuts; garlic; coriander; fenugreek; saffron; vinegar; onion; cinnamon; cloves; paprika; salt; pepper
+Armenian Ghapama | Armenia | main | pumpkin; rice; walnuts; dried apricots; raisins; honey; butter; cinnamon; sugar; dried plums; almonds; cloves
+Armenian Anoushabour | Armenia | dessert | wheat; dried apricots; raisins; walnuts; almonds; sugar; rose water; cinnamon; water; pomegranate; cardamom; cloves

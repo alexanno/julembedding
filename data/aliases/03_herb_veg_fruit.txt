@@ -1,0 +1,110 @@
+# ============ BASIS ============
+salt | basic | salt; sal; sale; sel; sól; sůl; soľ; suola; zout; sea salt; seasoned salt; salz; flaky salt; kosher salt; havssalt
+water | basic | water; vann; vatten; vand; wasser; eau; agua; água; acqua; woda; voda; vesi; vatn; kokevann; boiling water; hot water; warm water; cold water; ice water; agua con gas; sparkling water; soda water; hielo; ice; snow; gelo; eis; kokende vann
+lye | basic | lut; lye; lye water; lauge; soude
+food_coloring | other | colorante; red food coloring; food coloring; food colouring; röd karamellfärg; gardenia pods; colorant; matfarge; lebensmittelfarbe
+ignore | other | coin; fève; muñeco; iron nails; bjørkenever; taðreykur; birki; charm; doll; corn husks; hojas de maíz; banana leaves; hojas de plátano; ti leaves; hoja de plátano
+# ============ URTER ============
+dill | herb | dill; tilli; aneth; kopr; koper; dille
+parsley | herb | parsley; persille; persilja; petersilie; perejil; salsinha; prezzemolo; persil; italian parsley; flat leaf parsley; peterselie
+parsley_root | veg | parsley root; pietruszka; petržel; wurzelpetersilie; petrushka root; parsnip; pastinakk; palsternacka; pastinak
+thyme | herb | thyme; timian; timjan; thymian; tomillo; tomilho; timo; thym; tymianek; tymián; tijm
+rosemary | herb | rosemary; rosmarin; romero; alecrim; rosmarino; romarin; rozmaryn; rozmarýn
+sage | herb | sage; salvie; salvia; salbei; sauge; szałwia; salie
+bay_leaf | herb | bay leaf; bay leaves; laurbærblad; laurbærblade; lagerblad; lorbeerblatt; laurel; hojas de laurel; louro; alloro; laurier; liść laurowy; bobkový list; laakerinlehti
+mint | herb | mint; mynte; mynta; minze; menta; hierbabuena; hortelã; mięta; máta; minttu; munt; spearmint; menthe
+peppermint | herb | peppermint extract; pepparmintolja; peppermint oil; peppermint; pfefferminz
+marjoram | herb | marjoram; majoran; majorana; majeranek; majoránka; oregano; orégano; origan
+savory | herb | savory; savoury; bohnenkraut; satureja; sarriette; cząber
+tarragon | herb | tarragon; estragon; dragon
+chives | herb | chives; ruohosipuli; schnittlauch; ciboulette; gräslök; gressløk; cebollino; szczypiorek; bieslook
+cilantro | herb | cilantro; coentros; coriander leaves; fresh coriander; coentro; kolendra; koriandr; coriandre
+coriander_seed | spice | coriander; koriander; coriandolo; coriander seed; coriander seeds; ground coriander; coriandre graines
+fenugreek | spice | fenugreek; bockshornklee; fenugrec
+lemongrass | herb | lemongrass; lemon grass; zitronengras
+exotic_herb | herb | galangal; kaffir lime leaves; curry leaves; pandan; scent leaves; utazi; uziza; calabash nutmeg; chadon beni; pitpit
+mahlab | spice | mahlab; mahlepi; mastic; sumac; gesho
+leafy_green | veg | greens; collard greens; chard; spinach; spinat; spenat; espinacas; épinards; spinaci; szpinak; špenát; pinaatti; molokhia; taro leaves; romeritos; kale leaves; endive; witlof; chicory; lettuce; salat; sallad; salade; lechuga; alface; lattuga; sałata; hlávkový salát; salaatti; sla; romaine; iceberg; sorrel; hibiscus; jamaica; flor de jamaica
+# ============ LØK ============
+onion | veg | onion; løk; lök; løg; zwiebel; zwiebeln; cebolla; cebola; cipolla; cibule; cibuľa; cebula; sipuli; ui; uien; oignon; oignons; onions; yellow onion; onion powder; cebollas
+red_onion>onion | veg | red onion; rødløk; rödlök; rødløg; punasipuli; cebolla morada; rote zwiebel
+spring_onion>onion | veg | spring onion; spring onions; scallion; scallions; green onion; green onions; cebolleta; vårløk; kevätsipuli; lente-ui; frühlingszwiebel; silberzwiebeln; fried onions
+shallot>onion | veg | shallot; shallots; échalote; échalotes; echalote; chalota; scalogno; szalotka; šalotka; sjalot
+garlic | veg | garlic; hvitløk; vitlök; hvidløg; knoblauch; ajo; alho; aglio; česnek; cesnak; czosnek; valkosipuli; knoflook; ail; garlic powder; hvitløksfedd
+leek | veg | leek; leeks; purjo; porro; puerro; poireau; prei; pór; lauch; porree
+carrot | veg | carrot; carrots; gulrot; gulrøtter; morot; gulerod; karotte; karotten; möhre; zanahoria; zanahorias; cenoura; carota; carotte; marchew; mrkev; mrkva; porkkana; wortel; wortelen; gulerødder
+celery | veg | celery; selleri; sellerie; apio; aipo; sedano; céleri; seler; celer; selderij; selderie
+celeriac>celery | veg | celeriac; celery root; sellerierot; knollselleri; céleri-rave; seler korzeniowy; celer hlíznatý; knolselderij
+potato | veg | potato; potatoes; potet; poteter; potatis; kartoffel; kartofler; kartoffeln; kartöflur; papa; papas; patata; patatas; batata; batatas; patate; pommes de terre; pomme de terre; ziemniaki; ziemniak; brambory; zemiaky; peruna; aardappel; aardappelen; krumpir; mashed potato; new potatoes; batata palha
+sweet_potato | veg | sweet potato; sweet potatoes; yam; yams; kumara; søtpotet; sötpotatis; batata doce; boniato; camote; kinton; sweet potato noodles?
+cassava | veg | cassava; yuca; mandioca; manioc; farinha de mandioca; cassava flour; farofa; tapioca; garri
+taro | veg | taro; yautía; yautia; ñame; malanga; dasheen; breadfruit
+plantain | veg | plantain; plantains; plátano verde; platano verde; plátano macho; matoke; green plantain
+cabbage | veg | cabbage; kål; hvitkål; vitkål; hvidkål; weißkohl; weisskohl; kohl; col; couve; couves; repolho; cavolo; chou; kapusta; zelí; kaali; valkokaali; kool; napa cabbage; chinese cabbage; savoy cabbage; wirsing; white cabbage; green cabbage; cavolo cappuccio; chou blanc; kålhode
+red_cabbage>cabbage | veg | red cabbage; rødkål; rödkål; rotkohl; rotkraut; blaukraut; chou rouge; col lombarda; repolho roxo; cavolo rosso; kapusta czerwona; červené zelí; punakaali; rode kool
+sauerkraut>cabbage | veg | sauerkraut; surkål; choucroute; kyslá kapusta; kysané zelí; kapusta kiszona; zuurkool; hapankaali; chucrut; savanyú káposzta
+kale | veg | kale; grønkål; grünkohl; grønlangkål; collard; grönkål; couve galega; col rizada; jarmuż; lehtikaali; boerenkool
+brussels_sprout | veg | brussels sprout; brussels sprouts; rosenkål; rosenkohl; choux de bruxelles; coles de bruselas
+beet | veg | beet; beets; beetroot; rødbeter; rödbetor; rødbeder; rote bete; rote beete; betterave; remolacha; betabel; beterraba; barbabietola; burak; buraki; červená řepa; cvikla; punajuuri; rode bieten
+swede | veg | swede; kålrot; kålrabi; rutabaga; neeps; turnip; turnips; nabo; navet; rapa; lanttu; koolraap; steckrübe; kohlrübe; kålrotstappe
+radish | veg | radish; radishes; rábanos; rábano; rabanete; ravanello; rzodkiewka; ředkvička; retiisi; radijs; rettich; daikon; mooli; jícama
+pumpkin | veg | pumpkin; gresskar; pumpa; græskar; kürbis; calabaza; abóbora; zucca; citrouille; potiron; dýně; tekvica; dynia; kurpitsa; ahuyama; zapallo; squash; butternut squash; pumpkin puree; pumpkin purée; canned pumpkin; pumpkin preserve; pumpkin pie filling
+mushroom | veg | mushroom; mushrooms; champignon; champignons; sopp; svamp; svampe; pilze; grzyby; houby; huby; sieni; setas; funghi; cogumelos; paddenstoelen; porcini
+dried_mushroom>mushroom | veg | dried mushrooms; grzyby suszone; sušené houby; sušené huby; funghi secchi; setas secas; getrocknete pilze; steinpilze; suszone grzyby
+cucumber | veg | cucumber; agurk; gurka; gurke; gurken; pepino; cetriolo; concombre; ogórek; okurka; uborka; kurkku; komkommer; salatgurke
+pickle | veg | pickle; pickles; gherkin; gherkins; cornichons; cornichon; cetriolini; suolakurkku; ogórki kiszone; okurky; sauregurken; essiggurken; pickle relish; relish; dill pickle; pepinillos; piccalilli; augurk; pickled cucumber; suolakurkut; saure gurken
+tomato | veg | tomato; tomatoes; tomat; tomater; tomaten; tomate; tomates; tomaatti; tomaat; pomodoro; pomodori; pomodorini; jitomate; rajče; paradajka; pomidor; paradicsom; peeled tomatoes; canned tomatoes; chopped tomatoes; cherry tomatoes; tomato sauce; salsa de tomate; sauce tomate; tomatsaus; passata; tomato puree; salsa; kachumbari; ragù; tomatoes (canned)
+tomato_paste>tomato | veg | tomato paste; tomatenmark; concentrado de tomate; concentrato di pomodoro; pasta de tomate; extrato de tomate; koncentrat pomidorowy; rajčatový protlak; tomaattipyree; tomatpuré
+bell_pepper | veg | bell pepper; bell peppers; red bell pepper; green bell pepper; red pepper; green pepper; capsicum; pimiento; pimientos; pimiento morrón; pimientos del piquillo; pimentão; peperoni; poivron; poivrons; papryka; paprička; peberfrugt; paprikaschote; recaíto; sofrito; pimiento morron; pimiento rojo; pimiento verde; pimentón de pimiento; pimentão verde; pimentão vermelho; pimientos morrones; peperoncino dolce; paprika fresh; ají dulce peppers
+eggplant | veg | eggplant; aubergine; auberginer; berenjena; berinjela; melanzana; bakłażan; lilek; padlizsán; munakoiso
+zucchini | veg | zucchini; courgette; zucchine; calabacín; abobrinha; cukinia; cuketa; kesäkurpitsa
+corn | veg | corn; sweet corn; maiz; mais; maíz; milho; choclo; mazorca; elote; kukurydza; kukuřice; kukurica; maissi; maïs; majs; corn kernels; canned corn
+peas | legume | peas; ärtor; erter; ærter; erbsen; guisantes; arvejas; ervilhas; ervilha; piselli; pois; groszek; hrášek; hrach; herneet; erwten; green peas; petits pois; gray peas; grey peas; gandules; pigeon peas; split peas; spliterwten; peas pudding; grønne erter; grænar baunir
+beans | legume | beans; kidney beans; black beans; frijoles; frijoles negros; feijão; fagioli; haricots; haricots rouges; fasole; fasolka; fazole; pavut; bønner; bönor; bohnen; brune bønner; brown beans; white beans; cannellini; broad beans; fava beans; habas; judías; green beans; haricots verts; ejotes; vagem; fagiolini; fasolka szparagowa; porotos; porotos verdes; mung beans; black soybeans; soybeans; red bean paste; weiße bohnen; kidneybohnen; sperziebonen; snijbonen
+chickpeas | legume | chickpeas; garbanzos; grão-de-bico; grao de bico; ceci; pois chiches; kikerter; kikärter; kichererbsen; cizrna; ciecierzyca; kikherneet; kikkererwten
+lentils | legume | lentils; lenticchie; lentejas; lentilhas; lentilles; linser; linsen; čočka; soczewica; šošovica; linssit; linzen; dal
+# ============ FRUKT ============
+apple | fruit | apple; apples; eple; epler; äpple; äpplen; æble; æbler; apfel; äpfel; manzana; manzanas; maçã; mela; mele; pomme; jabłko; jablko; omena; appel; eplemos; applesauce; apple sauce; äppelmos; apfelmus; manzanas; maca; cooking apples; apple slices
+apple_juice>apple | drink | apple juice; apple cider; apfelsaft; eplejuice; äppeljuice; eplemost; äppelmust; jugo de manzana; succo di mela; jus de pomme; sok jabłkowy; jablečný džus; omenamehu; appelsap
+cider | alcohol | cider; cidre; sidra; sidro; cydr; cider (alcoholic); hard cider; apple brandy; calvados; applejack; cidra; mosto de manzana; apfelwein; äppelcider
+pear | fruit | pear; pears; pære; pærer; päron; birne; birnen; pera; peras; poire; gruszka; hruška; päärynä; peer; dörrbirnen; getrocknete birnen; dried pears; suszone gruszki; kletzen; hrušky; birnen (getrocknet)
+orange | fruit | orange; oranges; appelsin; appelsiner; apelsin; orangen; apfelsine; naranja; naranjas; laranja; arancia; pomeranč; pomarańcza; appelsiini; sinaasappel; orangeat?; naranja agria; bitter orange; seville orange; sinaasappelen
+orange_juice>orange | drink | orange juice; orangensaft; appelsinjuice; appelsinjus; jugo de naranja; suco de laranja; succo d'arancia; jus d'orange; sok pomarańczowy; appelsiinimehu; sinaasappelsap; zumo de naranja; appelsinsaft
+orange_zest>orange | fruit | orange zest; orange peel; appelsinskall; apelsinskal; appelsinskal; orangenschale; skórka pomarańczowa; pomerančová kůra; appelsiininkuori; sinaasappelschil; ralladura de naranja; cáscara de naranja; casca de laranja; scorza d'arancia; zeste d'orange; pomerans; pomeransskal; pomeransskall; raspas de laranja; mandarin peel; pomelo peel; skal av appelsin; orange rind
+mandarin>orange | fruit | mandarin; mandarin oranges; mandarins; mandarine; mandarinen; mandarinas; tangerine; clementine; satsuma; calamansi; yuzu; kumquat; pomelo; grapefruit; mandarina; mandarino
+lemon | fruit | lemon; lemons; sitron; sitroner; citron; citroner; zitrone; zitronen; limón; limon; limão; limone; citrón; cytryna; sitruuna; citroen; limones; citrons
+lemon_juice>lemon | fruit | lemon juice; zitronensaft; sitronsaft; citronsaft; jugo de limón; zumo de limón; succo di limone; jus de citron; sok z cytryny; citronová šťáva; sitruunamehu; citroensap; suco de limão
+lemon_zest>lemon | fruit | lemon zest; sitronskall; citronskal; zitronenschale; zitronenabrieb; ralladura de limón; casca de limão; raspas de limão; scorza di limone; zeste de citron; skórka cytrynowa; citronová kůra; citrónová kôra; sitruunankuori; citroenschil; piel de limón; lemon peel; lemon rind; sitronskall; citronskal
+preserved_lemon>lemon | fruit | preserved lemon; preserved lemons; citron confit
+lime>lemon | fruit | lime; limes; limett; limette; lima; limas; lime juice; lime zest; key lime; key lime juice; jugo de lima; citron vert; limettensaft
+grape | fruit | grape; grapes; druer; druvor; trauben; weintrauben; uvas; uva; uve; raisin frais; winogrona; hrozny; viinirypäleet; druiven; grape juice; mosto; must; vincotto; vino cotto; pekmez
+raisin | driedfruit | raisin; raisins; rosiner; rosin; russin; rosinen; rozijnen; rozinky; rodzynki; rusinat; passas; pasas; uvas passas; uvas pasas; uva passa; uvetta; raisins secs; uvas passa; sultana; sultanas; sultaninen; krenten; currants; currant; korinter; korinthen; korint; rybíz sušený; dried currants; zante currants; golden raisins; uvas de corinto
+prune | driedfruit | prune; prunes; svesker; sviskon; sviskor; ciruelas pasa; ciruelas; ameixas; ameixa seca; prugne secche; pruneaux; suszone śliwki; śliwki suszone; sušené švestky; slivky; kuivatut luumut; gedroogde pruimen; backpflaumen; dörrpflaumen; dried plums; dried plum
+plum | fruit | plum; plums; plommer; plommon; blommer; pflaumen; zwetschgen; ciruela; ameixa; susino; prugna; prune (fruit); śliwki; śliwka; švestka; švestky; luumu; pruim; mirabelle; damson; zwetschgenröster; śliwki
+apricot | fruit | apricot; apricots; aprikos; aprikoser; aprikosen; aprikose; albaricoque; damasco; albicocca; abricot; abricots; morela; meruňka; kajsia; abrikoos; marille
+dried_apricot>apricot | driedfruit | dried apricots; dried apricot; suszone morele; sušené meruňky; aprikoser (tørkede); tørkede aprikoser; getrocknete aprikosen; orejones; damascos secos; albicocche secche; abricots secs; gedroogde abrikozen; kuivatut aprikoosit
+fig | driedfruit | fig; figs; fiken; fikon; figner; feigen; higos; figos; fichi; figues; figi; fíky; viikunat; vijgen; dried figs; getrocknete feigen; higos secos; fichi secchi
+date | driedfruit | dates; date; dadler; dadlar; datteln; dátiles; tâmaras; datteri; dattes; daktyle; datle; taatelit; dadels
+dried_fruit | driedfruit | dried fruit; dried fruits; frutas secas; fruits secs; frutta secca; getrocknete früchte; trockenfrüchte; sušené ovoce; suszone owoce; kuivatut hedelmät; gedroogd fruit; tørket frukt; torkad frukt; tørret frugt; dried apples; dried apple; suszone jabłka; dörräpfel; getrocknete äpfel; apfelringe; sušená jablka; fruit cocktail; tinned fruit; canned fruit; fruit salad; kaong; nata de coco; compote; kompot; fruit compote; fruit; fruta
+candied_fruit | driedfruit | candied fruit; candied peel; mixed peel; mixed candied peel; orangeat; zitronat; sukat; sukade; sukkat; succade; canditi; frutta candita; arancia candita; cedro candito; frutas confitadas; frutas cristalizadas; frutas abrillantadas; fruta confitada; fruits confits; kandierte früchte; cukat; kandované ovoce; kandyzowane owoce; glacé cherries; candied cherries; candied pineapple; glacé fruit; maraschino cherries; maraschino; cocktail cherries; glacé ginger; crystallised fruit; cherries (glacé); melon confit; cedro; sukat; frutas confitadas; ate de membrillo; frutas cristalizadas; quince paste; membrillo
+cherry | fruit | cherry; cherries; kirsebær; körsbär; kirschen; kirsche; cerezas; cereza; cerejas; ciliegie; cerises; wiśnie; třešně; višně; kirsikat; kersen; sour cherries; amarena; cherry sauce; kirsebærsaus; kirsebærsauce; kirsebærsovs; körsbärssås; kirsuberjasósa; kirschsoße; sauce aux cerises
+blackcurrant | fruit | blackcurrant; blackcurrants; solbær; svarta vinbär; schwarze johannisbeeren; cassis; mustaherukka; mustaherukkamehu; blackcurrant juice; blackcurrant cordial
+redcurrant | fruit | redcurrants; red currants; redcurrant; ribs; rips; röda vinbär; rote johannisbeeren; johannisbeeren; groseilles; grosellas; porzeczki czerwone; rybíz; viinimarjat; ribsgele; ribsgelé; ribsgelee; ripsgele; ripsgelé; johannisbeergelee; currant jelly; redcurrant jelly; red currant jelly; ribiselmarmelade; rybízová marmeláda; ribiselkonfitüre; ribssaft; ribsgelé
+strawberry | fruit | strawberries; strawberry; jordbær; jordgubbar; erdbeeren; erdbeere; fresas; fresa; morangos; morango; fragole; fraises; truskawki; jahody; mansikat; aardbeien; fresas
+raspberry | fruit | raspberries; raspberry; bringebær; hallon; hindbær; himbeeren; himbeere; frambuesas; framboesas; lamponi; framboises; maliny; vadelmat; frambozen; raspberry sauce; bringebærsaus; coulis; himbeersoße
+cranberry | fruit | cranberries; cranberry; tranebær; tranbär; moosbeeren; arándanos rojos; canneberges; mirtilli rossi; żurawina; karpalot; veenbessen; cranberry juice; cranberry sauce; dried cranberries; spanguolės; spanguolių
+lingonberry | fruit | lingon; lingonberry; lingonberries; lingonsylt; tyttebær; tyttebærsyltetøy; puolukka; preiselbeeren; brusinky; lingonberry jam; airelles; tyttebærsyltetøy
+cloudberry | fruit | cloudberry; cloudberries; molter; multer; multebær; hjortron; lakka; moltebær
+blueberry | fruit | blueberries; blåbær; blåbär; blaubeeren; arándanos; mirtilos; mirtilli; myrtilles; borůvky; mustikat; bosbessen; berries; mixed berries; blackberries; brombeeren; björnbär; moras; ostružiny
+banana | fruit | banana; bananas; banan; bananer; banane; plátano; platano; platanos
+pineapple | fruit | pineapple; ananas; ananász; piña; abacaxi; ananá; pineapple juice; ananasjuice; jugo de piña; jus d'ananas; sok ananasowy; ananasmehu; ananassap; ananassaft; jugo de ananá; suco de abacaxi; succo d'ananas
+mango | fruit | mango; mangoes; mangos; mangue; manga
+papaya | fruit | papaya; lechosa; mamão; fruta bomba; papaye; dulce de lechosa
+guava | fruit | guava; guayaba; goiaba; goiabada; guayabas
+pomegranate | fruit | pomegranate; granatæble; granatäpple; granatapfel; granada; romã; melograno; grenade; granat; granátové jablko; granaattiomena; granaatappel
+passionfruit | fruit | passionfruit; passion fruit; maracuyá; maracujá; fruta de la pasión
+kiwi | fruit | kiwi; kiwi fruit; kiwis
+tamarind | fruit | tamarind; tamarindo; tamarind paste; tamarinde
+tropical_fruit_other | fruit | tejocote; tejocotes; jujube; feijoa; feijoas; persimmon; avocado; aguacate; abacate; avocat; lychee; lechosa?; sorrel?; peach; peaches; durazno; melocotón; pesca; pêssego; pfirsich; fersken; persikor; pêche; pesche
+coconut | fruit | coconut; coconuts; kokos; kokosnøtt; kokosnöt; kokosnød; kokosnuss; coco; côco; cocco; kokosnoot; kookospähkinä; kokosraspeln; kokosflocken; kokosraspel; desiccated coconut; shredded coconut; coconut flakes; grated coconut; coco rallado; coco ralado; cocco grattugiato; noix de coco; wiórki kokosowe; kokos strouhaný; kookoshiutaleet; coconut water; água de coco; agua de coco; eau de coco; kokosvann; kokoswasser
+coconut_milk | fruit | coconut milk; coconut cream; cream of coconut; kokosmelk; kokosmjölk; kokosmælk; kokosmilch; leche de coco; leite de coco; lait de coco; latte di cocco; mleko kokosowe; kokosové mléko; kookosmaito; crema de coco; creme de coco; crème de coco

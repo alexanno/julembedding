@@ -1,0 +1,157 @@
+# Format: navn | land | type | ingredienser (semikolon-separert, originalspråk, rå skrivemåte)
+# type: bread cake cookie dessert candy main side soup starter drink sauce breakfast preserve
+# ---------------- NORGE ----------------
+Pepperkaker | Norway | cookie | hvetemel; smør; sukker; lys sirup; kanel; ingefær; nellik; natron; kremfløte; egg
+Sirupsnipper | Norway | cookie | siktet hvetemel; smør; sukker; sirup; kremfløte; hjortetakksalt; kardemomme
+Berlinerkranser | Norway | cookie | hvetemel; smør; melis; eggeplommer; hardkokte eggeplommer; sukker; egg til pensling; perlesukker
+Sandkaker | Norway | cookie | smør; sukker; egg; hvetemel; mandler; kardemomme; bakepulver
+Fattigmann | Norway | cookie | egg; sukker; kremfløte; smør; hvetemel; kardemomme; cognac; frityrolje
+Krumkaker | Norway | cookie | egg; sukker; smør; hvetemel; potetmel; kremfløte; kardemomme
+Goro | Norway | cookie | egg; sukker; smør; hvetemel; fløte; kardemomme; frityrfett
+Smultringer | Norway | cookie | hvetemel; sukker; egg; surmelk; smør; kardemomme; hjortetakksalt; frityrfett
+Kransekake | Norway | cake | mandler; bitre mandler; melis; eggehvite; sukker; sitron
+Julekake | Norway | bread | hvetemel; gjær; melk; smør; sukker; rosiner; sukat; kardemomme; egg; sitronskall
+Lussekatter | Norway | bread | hvetemel; melk; safran; gjær; sukker; smør; egg; rosiner
+Hjortetakk | Norway | cookie | hvetemel; sukker; smør; egg; hjortetakksalt; kardemomme; melk; frityrolje
+Serinakaker | Norway | cookie | smør; sukker; egg; hvetemel; hakkede mandler; perlesukker; vaniljesukker
+Brune pinner | Norway | cookie | smør; sukker; sirup; hvetemel; kanel; natron; kakao; hakket mandler
+Kokosmakroner | Norway | cookie | kokos; sukker; eggehviter; vaniljesukker; mørk sjokolade
+Riskrem | Norway | dessert | risengrynsgrøt; kremfløte; vaniljesukker; hakket mandel; sukker; bringebærsaus
+Ris à la Malta | Norway | dessert | risengrynsgrøt; kremfløte; ananas; vanilje; sukker; mandel
+Tilslørte bondepiker | Norway | dessert | brødsmuler; smør; sukker; kanel; eplemos; kremfløte; vaniljesukker
+Multekrem | Norway | dessert | kremfløte; molter; melis; vaniljesukker
+Karamellpudding | Norway | dessert | egg; melk; sukker; vaniljesukker; kremfløte
+Ostekake | Norway | cake | kremost; kremfløte; sukker; sitron; gelatin; kjeks; smør; vaniljesukker
+Ribbe | Norway | main | svineribbe; salt; pepper; nellik; vann
+Pinnekjøtt | Norway | main | saltet og tørket lammekjøtt; vann; bjørkenever; kålrot; potet
+Lutefisk | Norway | main | tørrfisk; lut; salt; smør; erter; bacon; sennepssaus
+Medisterkaker | Norway | main | medisterfarse; hvetemel; melk; salt; pepper; muskat; smør
+Medisterpølse | Norway | main | svinekjøtt; svinefett; salt; pepper; nellik; ingefær; potetmel; melk
+Rullepølse | Norway | main | svinekjøtt; lam; salt; pepper; allehånde; ingefær; salpeter
+Juleskinke | Norway | main | skinke; sennep; brunt sukker; nellik; egg; brødsmuler
+Sylte | Norway | main | svinehode; svinekjøtt; salt; pepper; allehånde; nellik; ingefær; gelatin
+Rødkål | Norway | side | rødkål; eddik; sukker; salt; epler; nellik; smør; vann
+Surkål | Norway | side | hvitkål; karve; salt; sukker; eddik; vann; kommen
+Kålrotstappe | Norway | side | kålrot; poteter; smør; salt; pepper; muskat; kokevann
+Brun saus | Norway | sauce | fond; hvetemel; smør; kremfløte; brunost; ribbefett; soyasaus; ripsgelé
+Potetmos | Norway | side | potet; smør; melk; salt; muskat; pepper
+Gløgg | Norway | drink | rødvin; rosiner; mandler; kanelstang; nellik; kardemomme; sukker; appelsinskall; ingefær; akevitt
+Eggetoddy | Norway | drink | egg; sukker; melk; rom; vaniljesukker; muskat
+Gravlaks | Norway | starter | laks; salt; sukker; dill; pepper; hvit pepper; akevitt; sennepssaus
+Julesild | Norway | starter | sild; eddik; sukker; rødløk; allehånde; laurbærblad; sennepsfrø; vann
+Rakfisk | Norway | starter | ørret; salt; sukker; vann; rømme; rødløk; lefse
+Smalahove | Norway | main | saltet fåre hode; kålrot; potet; salt; vann
+Lefse | Norway | bread | potet; hvetemel; smør; kremfløte; salt; sukker; kanel
+Julebrød | Norway | bread | rugmel; hvetemel; sirup; gjær; øl; anis; fennikel; appelsinskall; smør; melk
+Waldorfsalat | Norway | side | epler; selleri; valnøtter; majones; rømme; sitron; druer; sukker
+Tyttebærsyltetøy | Norway | preserve | tyttebær; sukker; vann; sitron
+Brente mandler | Norway | candy | mandler; sukker; vanilje; vann; kanel
+Sjokoladetrøfler | Norway | candy | mørk sjokolade; kremfløte; smør; kakao; konjakk
+Risengrynsgrøt | Norway | main | risengryn; melk; salt; smør; kanel; sukker; mandel
+Krydderkake | Norway | cake | hvetemel; sukker; smør; egg; melk; kanel; ingefær; nellik; natron; sirup
+Brune bønner | Norway | side | brune bønner; sirup; eddik; salt; sukker; vann; flesk
+Lammerull | Norway | main | lammebryst; salt; pepper; timian; allehånde; gelatin; løk
+Nøttekrans | Norway | cookie | hakkede nøtter; hvetemel; smør; sukker; egg; melis; kardemomme
+Ovnsbakt torsk | Norway | main | torsk; smør; salt; pepper; sitron; persille; poteter; bacon
+Bacalao | Norway | main | klippfisk; tomat; paprika; løk; olivenolje; hvitløk; poteter; oliven; chili
+Kålpudding | Norway | main | hvitkål; kjøttdeig; salt; pepper; melk; hvetemel; smør
+Fårikål | Norway | main | lammekjøtt; hvitkål; heil pepper; salt; hvetemel; vann
+Julepølse med surkål | Norway | main | julepølse; surkål; sennep; potet; salt; kommen
+Gulrotkake | Norway | cake | gulrøtter; hvetemel; sukker; egg; olje; kanel; natron; kremost; melis; valnøtter
+Krydderkjeks | Norway | cookie | hvetemel; smør; brunt sukker; kanel; kardemomme; ingefær; nellik; sirup; natron
+Fløtegrateng | Norway | side | potet; kremfløte; hvitløk; salt; pepper; muskat; smør
+Vaniljekranser | Norway | cookie | smør; sukker; hvetemel; egg; vaniljesukker; mandelmel; hjortetakksalt
+Pepperkakedeig til hus | Norway | cookie | hvetemel; smør; brunt sukker; mørk sirup; kanel; ingefær; nellik; natron; vann
+Eplekake | Norway | cake | epler; hvetemel; sukker; smør; egg; kanel; bakepulver; melk
+Mandelpotetmos | Norway | side | poteter; smør; melk; mandel; salt; pepper
+# ---------------- SVERIGE ----------------
+Lussebullar | Sweden | bread | vetemjöl; mjölk; saffran; jäst; socker; smör; ägg; russin; pärlsocker
+Pepparkakor | Sweden | cookie | vetemjöl; smör; socker; sirap; kanel; ingefära; kryddnejlika; bikarbonat; pomerans; vatten
+Saffranskaka | Sweden | cake | saffran; vetemjöl; smör; socker; ägg; mjölk; mandel; russin; vaniljsocker
+Lussekatter med mandel | Sweden | bread | vetemjöl; mjölk; saffran; jäst; socker; smör; ägg; russin; kvarg
+Julskinka | Sweden | main | skinka; senap; ströbröd; ägg; sirap; salt; kryddpeppar; lagerblad
+Janssons frestelse | Sweden | main | potatis; ansjovis; lök; grädde; smör; ströbröd; vitpeppar; salt
+Köttbullar | Sweden | main | nötfärs; fläskfärs; ströbröd; mjölk; lök; ägg; salt; kryddpeppar; smör; grädde
+Prinskorv | Sweden | main | prinskorv; senap; smör; salt; sirap
+Rödbetssallad | Sweden | side | rödbetor; majonnäs; äpple; gräddfil; ättika; salt; socker
+Inlagd sill | Sweden | starter | sill; ättika; socker; rödlök; lagerblad; kryddpeppar; vatten; dill; senapsfrön
+Senapssill | Sweden | starter | sill; senap; socker; dill; ättika; olja; vitpeppar
+Gravad lax | Sweden | starter | lax; salt; socker; dill; vitpeppar; senap; hovmästarsås
+Hovmästarsås | Sweden | sauce | senap; socker; vinäger; olja; dill; salt; vitpeppar
+Lutfisk | Sweden | main | torkad torsk; lut; salt; smör; vitsås; kryddpeppar; ärtor; potatis
+Risgrynsgröt | Sweden | dessert | risgryn; mjölk; salt; kanel; smör; socker; mandel; vatten
+Risalamande | Sweden | dessert | risgrynsgröt; grädde; mandel; vaniljsocker; socker; körsbärssås
+Glögg | Sweden | drink | rödvin; kanel; kardemumma; kryddnejlika; ingefära; russin; mandel; socker; apelsinskal; vodka
+Knäck | Sweden | candy | smör; socker; sirap; grädde; mandel; vaniljsocker; hasselnötter
+Ischoklad | Sweden | candy | mörk choklad; kokosfett; hackade mandlar; salt
+Polkagrisar | Sweden | candy | socker; vatten; ättika; pepparmintolja; röd karamellfärg
+Lingonsylt | Sweden | preserve | lingon; socker; vatten
+Dopp i grytan | Sweden | soup | skinkbuljong; vört; knäckebröd; vitt bröd; salt; kryddpeppar; lagerblad; vatten
+Julgröt | Sweden | dessert | risgryn; mjölk; kanel; socker; mandel; smör
+Skånsk äppelkaka | Sweden | cake | äpplen; ströbröd; smör; socker; kanel; vaniljsås; grädde
+Vörtbröd | Sweden | bread | rågmjöl; vetemjöl; vört; sirap; jäst; pomerans; fänkål; anis; salt; smör
+Mandelmusslor | Sweden | cookie | mandel; smör; socker; vetemjöl; ägg; vaniljsocker
+Brunkål | Sweden | side | vitkål; sirap; salt; kryddpeppar; lagerblad; smör; vatten
+Revbensspjäll | Sweden | main | revbensspjäll; salt; kryddpeppar; senap; nejlika; rödlök
+Sylta | Sweden | main | fläsk; svinfötter; salt; kryddpeppar; lagerblad; nejlika; vitpeppar; gelatin
+Sillsallad | Sweden | side | sill; rödbetor; gurka; äpple; lök; ättika; socker; potatis
+# ---------------- DANMARK ----------------
+Æbleskiver | Denmark | cookie | hvedemel; mælk; æg; sukker; kardemomme; smør; gær; bagepulver; flormelis; syltetøj
+Brunkager | Denmark | cookie | hvedemel; smør; brun farin; sirup; kanel; nelliker; ingefær; kardemomme; pomeransskal; hjortetaksalt; mandler
+Pebernødder | Denmark | cookie | hvedemel; smør; sukker; æg; kardemomme; kanel; nelliker; peber; ingefær; hjortetaksalt
+Klejner | Denmark | cookie | hvedemel; smør; sukker; æg; fløde; kardemomme; citronskal; cognac; frituresmør
+Vaniljekranse | Denmark | cookie | smør; sukker; hvedemel; mandelmel; vanillesukker; æg
+Risalamande | Denmark | dessert | mælk; ris; sukker; vanilje; flødeskum; mandel; kirsebærsauce
+Flæskesteg | Denmark | main | svinekam; svær; salt; peber; laurbærblade; vand; nelliker
+Medisterpølse | Denmark | main | svinekød; fedt; salt; peber; allehånde; muskat; mælk; løg
+Brunede kartofler | Denmark | side | kartofler; sukker; smør; salt
+Rødkål | Denmark | side | rødkål; ribsgelé; eddike; smør; sukker; salt; nelliker; kanelstang; æbler
+Andesteg | Denmark | main | and; æbler; svesker; salt; peber; timian; hvidløg; appelsin
+Gåsesteg | Denmark | main | gås; æbler; svesker; salt; peber; kanel; rosmarin; timian; løg
+Sylte | Denmark | main | svinekød; kalvekød; salt; peber; allehånde; laurbærblade; eddike; gelatine
+Grønlangkål | Denmark | side | grønkål; mælk; smør; mel; muskat; salt; sukker; grøntsagsbouillon; fløde
+Marcipankartofler | Denmark | candy | marcipan; kakao; flormelis; rom
+Brændte mandler | Denmark | candy | mandler; sukker; vand; vanilje; kanel
+Honninghjerter | Denmark | cookie | hvedemel; honning; sukker; smør; kanel; ingefær; nelliker; potaske; mælk
+Gløgg | Denmark | drink | rødvin; rosiner; mandler; kanelstang; nelliker; kardemomme; appelsinskal; sukker; ingefær; portvin
+Julefrokost sild | Denmark | starter | sild; eddike; sukker; rødløg; laurbærblade; peberkorn; sennepsfrø; karrysauce
+Leverpostej | Denmark | starter | svinelever; flæsk; mælk; mel; løg; ansjoser; salt; peber; allehånde; smør; æg
+Rødgrød med fløde | Denmark | dessert | jordbær; ribs; hindbær; kartoffelmel; sukker; vand; fløde; vanilje
+Æblekage | Denmark | dessert | æbler; rasp; smør; sukker; flødeskum; ribsgele; vanillesukker
+Kanelsnegle | Denmark | bread | hvedemel; mælk; gær; smør; sukker; kanel; kardemomme; æg; flormelis
+Julekage | Denmark | bread | hvedemel; gær; mælk; smør; sukker; kardemomme; rosiner; æg; citronskal; mandler
+Knækbrød med ost | Denmark | starter | rugbrød; havarti; smør; sennep; rødløg; peber
+Ris à l'amande | Denmark | dessert | hvide ris; mælk; vaniljestang; mandler; sukker; piskefløde; kirsebærsovs
+Hjemmelavet marcipan | Denmark | candy | mandler; flormelis; æggehvide; sukker; bittermandelolie
+# ---------------- FINLAND ----------------
+Joulutorttu | Finland | cookie | voitaikina; luumuhillo; kananmuna; sokeri; vesi; voi; jauho
+Piparkakut | Finland | cookie | vehnäjauho; voi; sokeri; siirappi; kaneli; inkivääri; neilikka; soodajauhe; kerma
+Joululimppu | Finland | bread | ruisjauho; vehnäjauho; siirappi; hiiva; appelsiininkuori; fenkoli; mallasjuoma; suola; voi
+Rosolli | Finland | side | punajuuri; peruna; porkkana; suolakurkku; sipuli; omena; etikka; kerma; sokeri; sillien kanssa
+Joulukinkku | Finland | main | kinkku; sinappi; korppujauho; kananmuna; siirappi; mustapippuri; laakerinlehti; neilikka
+Lanttulaatikko | Finland | side | lanttu; kerma; korppujauho; muskotti; voi; siirappi; suola; kananmuna; maito
+Porkkanalaatikko | Finland | side | porkkana; riisi; maito; kananmuna; voi; muskotti; suola; korppujauho; sokeri
+Perunalaatikko | Finland | side | peruna; maito; siirappi; ruisjauho; kananmuna; kaneli; inkivääri; voi; suola
+Karjalanpiirakka | Finland | bread | ruisjauho; riisi; maito; voi; suola; kananmuna; vesi
+Riisipuuro | Finland | dessert | puuroriisi; maito; suola; voi; kaneli; mantelit; sokeri; vesi
+Glögi | Finland | drink | mehu; mustaherukkamehu; kaneli; neilikka; kardemumma; rusinat; manteli; sokeri; appelsiini; inkivääri
+Torttu viipaleet | Finland | cookie | voitaikina; luumuhillo; muna; sokeri; vanilja
+Graavilohi | Finland | starter | lohi; suola; sokeri; tilli; valkopippuri; ruohosipuli; sinappi
+Lohilaatikko | Finland | main | lohi; peruna; sipuli; kerma; tilli; voi; suola; pippuri; kananmuna
+Imelletty perunalaatikko | Finland | side | peruna; maito; ruisjauho; mallas; siirappi; muskotti; suola; kananmuna; voi; kaneli
+Joulupöytä sillit | Finland | starter | silli; etikka; sokeri; punasipuli; laakerinlehti; maustepippuri; sinapinsiemen; vesi; tilli
+Kaalilaatikko | Finland | main | valkokaali; jauheliha; riisi; siirappi; maito; suola; mustapippuri; sipuli; voi
+Lanttukukko | Finland | bread | ruisjauho; lanttu; vehnäjauho; hiiva; suola; vesi; voi
+Piparkakkutalo | Finland | cookie | vehnäjauho; voi; ruokosokeri; siirappi; kaneli; neilikka; inkivääri; soodajauhe; vesi
+Suklaakonvehti | Finland | candy | tumma suklaa; kerma; voi; konjakki; kaakao; sokeri
+# ---------------- ISLAND ----------------
+Laufabrauð | Iceland | bread | hveiti; mjólk; smjör; salt; sykur; lyftiduft; feiti til steikingar; kúmen
+Hangikjöt | Iceland | main | lambalæri; salt; birki; taðreykur; vatn; kartöflur; uppstúf; grænar baunir
+Uppstúfur | Iceland | sauce | hveiti; smjör; mjólk; sykur; salt; múskat; vatn
+Rauðkál | Iceland | side | rauðkál; edik; sykur; epli; salt; negull; vatn; smjör
+Malt og appelsín | Iceland | drink | maltöl; appelsínugos
+Smákökur Sörur | Iceland | cookie | möndlumjöl; sykur; eggjahvítur; smjör; súkkulaði; egg; kaffi; vanilla
+Piparkökur | Iceland | cookie | hveiti; smjör; púðursykur; síróp; kanill; engifer; negull; matarsódi; egg
+Ris a la mande | Iceland | dessert | hrísgrjón; mjólk; vanilla; möndlur; sykur; rjómi; kirsuberjasósa
+Skata | Iceland | main | skata; salt; kartöflur; smjör; rúgbrauð; hamsatólg; hnoðmör
+Flatkökur | Iceland | bread | rúgmjöl; heilhveiti; vatn; salt; smjör; hangikjöt

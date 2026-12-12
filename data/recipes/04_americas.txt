@@ -1,0 +1,160 @@
+# ---------------- USA ----------------
+Sugar Cookies | United States | cookie | all-purpose flour; butter; granulated sugar; egg; vanilla extract; baking powder; salt; powdered sugar; milk; sprinkles
+Gingerbread Cookies | United States | cookie | all-purpose flour; butter; brown sugar; molasses; egg; ground ginger; cinnamon; cloves; baking soda; salt; powdered sugar
+Gingerbread House Dough | United States | cookie | flour; butter; dark brown sugar; molasses; ginger; cinnamon; nutmeg; allspice; baking soda; egg; royal icing; gumdrops
+Snickerdoodles | United States | cookie | flour; butter; sugar; eggs; cream of tartar; baking soda; cinnamon; salt; vanilla
+Peanut Butter Blossoms | United States | cookie | peanut butter; flour; butter; brown sugar; sugar; egg; baking soda; vanilla; Hershey's Kisses; milk; salt
+Thumbprint Cookies | United States | cookie | flour; butter; sugar; egg yolk; vanilla; pecans; raspberry jam; salt
+Pecan Pie | United States | dessert | pecans; corn syrup; brown sugar; eggs; butter; vanilla; salt; pie crust; bourbon; flour
+Pumpkin Pie | United States | dessert | pumpkin puree; evaporated milk; eggs; sugar; cinnamon; ginger; nutmeg; cloves; salt; pie crust; flour; butter
+Sweet Potato Casserole | United States | side | sweet potatoes; butter; brown sugar; eggs; milk; vanilla; pecans; marshmallows; cinnamon; salt
+Green Bean Casserole | United States | side | green beans; cream of mushroom soup; milk; fried onions; soy sauce; pepper; salt
+Mashed Potatoes | United States | side | potatoes; butter; heavy cream; milk; salt; pepper; garlic; sour cream; chives
+Cornbread Stuffing | United States | side | cornbread; celery; onion; butter; sage; thyme; chicken stock; eggs; salt; pepper; sausage; pecans; cranberries
+Roast Turkey American | United States | main | turkey; butter; salt; pepper; thyme; sage; rosemary; garlic; onion; lemon; chicken broth; celery; carrot
+Gravy | United States | sauce | turkey drippings; flour; chicken stock; butter; salt; pepper; sage; thyme; heavy cream
+Honey Glazed Ham | United States | main | smoked ham; honey; brown sugar; Dijon mustard; cloves; pineapple; apple cider; cinnamon; butter; orange juice
+Prime Rib | United States | main | beef rib roast; garlic; rosemary; thyme; butter; salt; pepper; horseradish; red wine; beef broth
+Eggnog | United States | drink | eggs; sugar; milk; heavy cream; nutmeg; vanilla; bourbon; rum; cinnamon; salt
+Hot Buttered Rum | United States | drink | dark rum; butter; brown sugar; cinnamon; nutmeg; cloves; allspice; boiling water; vanilla
+Hot Chocolate | United States | drink | milk; cocoa powder; sugar; dark chocolate; vanilla; marshmallows; salt; heavy cream; cinnamon
+Wassail American | United States | drink | apple cider; orange juice; pineapple juice; cinnamon sticks; cloves; allspice; ginger; brown sugar; lemon; cranberry juice
+Cranberry Orange Relish | United States | sauce | cranberries; orange; sugar; walnuts; ginger; lemon juice; cinnamon; salt
+Cranberry Sauce Homemade | United States | sauce | cranberries; sugar; orange zest; orange juice; water; cinnamon; salt
+Peppermint Bark | United States | candy | white chocolate; dark chocolate; peppermint extract; candy canes; coconut oil; vanilla
+Fudge | United States | candy | sugar; butter; evaporated milk; marshmallow creme; chocolate chips; vanilla; walnuts; salt
+Divinity | United States | candy | sugar; corn syrup; egg whites; water; vanilla; pecans; salt
+Pralines | United States | candy | pecans; brown sugar; sugar; butter; heavy cream; vanilla; salt; corn syrup
+Pecan Sandies | United States | cookie | flour; butter; powdered sugar; pecans; vanilla; salt; water
+Chocolate Peppermint Brownies | United States | cookie | butter; dark chocolate; sugar; eggs; flour; cocoa powder; peppermint extract; candy canes; salt; vanilla
+Red Velvet Cake | United States | cake | flour; buttermilk; sugar; butter; eggs; cocoa; red food coloring; vinegar; baking soda; vanilla; cream cheese; powdered sugar
+Hummingbird Cake | United States | cake | flour; sugar; bananas; pineapple; pecans; eggs; oil; cinnamon; vanilla; baking soda; cream cheese; butter; powdered sugar
+Fruitcake Southern | United States | cake | candied cherries; candied pineapple; dates; pecans; walnuts; raisins; flour; butter; brown sugar; eggs; bourbon; cinnamon; nutmeg; cloves; allspice
+Bourbon Balls | United States | candy | vanilla wafers; pecans; cocoa; powdered sugar; bourbon; corn syrup; chocolate
+Cinnamon Rolls | United States | breakfast | flour; milk; yeast; butter; sugar; eggs; cinnamon; brown sugar; cream cheese; powdered sugar; vanilla; salt
+Monkey Bread | United States | breakfast | refrigerated biscuit dough; cinnamon; sugar; brown sugar; butter; vanilla; pecans; salt
+Egg Casserole Breakfast Strata | United States | breakfast | bread; eggs; milk; sausage; cheddar; onion; mustard; salt; pepper; butter; green pepper
+Candied Yams | United States | side | yams; butter; brown sugar; cinnamon; nutmeg; vanilla; marshmallows; orange juice; salt; pecans
+Collard Greens | United States | side | collard greens; ham hock; onion; garlic; chicken broth; apple cider vinegar; red pepper flakes; salt; pepper; sugar; bacon
+Macaroni and Cheese | United States | side | macaroni; cheddar; milk; butter; flour; mustard powder; paprika; salt; pepper; breadcrumbs; cream
+Cheeseball | United States | starter | cream cheese; cheddar; pecans; green onions; Worcestershire sauce; garlic powder; paprika; pepper; dried beef
+Shrimp Cocktail | United States | starter | shrimp; ketchup; horseradish; lemon; Worcestershire sauce; hot sauce; celery; salt; pepper; old bay
+Deviled Eggs | United States | starter | eggs; mayonnaise; Dijon mustard; paprika; vinegar; salt; pepper; chives; pickle relish
+Spinach Artichoke Dip | United States | starter | spinach; artichoke hearts; cream cheese; sour cream; parmesan; mozzarella; garlic; mayonnaise; salt; pepper
+Gumbo Christmas | United States | soup | chicken; andouille sausage; shrimp; okra; onion; celery; green pepper; flour; oil; garlic; cayenne; thyme; bay leaf; chicken stock; rice
+Tamales Christmas Texas | United States | main | masa harina; pork; lard; chili powder; cumin; garlic; corn husks; chicken broth; salt; paprika; oregano
+Feast of Seven Fishes Baccalà | United States | main | salt cod; olive oil; garlic; tomatoes; olives; capers; parsley; potatoes; red pepper flakes; white wine; lemon
+Hanukkah Latkes | United States | main | potatoes; onion; eggs; flour; salt; pepper; oil; applesauce; sour cream; matzo meal
+Hanukkah Brisket | United States | main | beef brisket; onions; carrots; garlic; tomato paste; red wine; beef broth; bay leaf; thyme; salt; pepper; brown sugar
+Sufganiyot | United States | cookie | flour; yeast; milk; butter; sugar; eggs; jam; oil; salt; powdered sugar; vanilla
+Candy Cane Cookies | United States | cookie | flour; butter; powdered sugar; egg; vanilla; peppermint extract; red food coloring; salt; almond extract
+Christmas Cranberry Bread | United States | bread | flour; cranberries; orange zest; orange juice; sugar; butter; eggs; baking powder; walnuts; salt; milk
+Pumpkin Bread | United States | bread | pumpkin puree; flour; sugar; oil; eggs; cinnamon; nutmeg; cloves; ginger; baking soda; salt; walnuts; vanilla
+Apple Cider Donuts | United States | cookie | flour; apple cider; sugar; butter; eggs; cinnamon; nutmeg; baking powder; buttermilk; oil; salt; vanilla
+Chex Mix | United States | starter | Chex cereal; pretzels; mixed nuts; butter; Worcestershire sauce; garlic powder; onion powder; seasoned salt; bagel chips
+Ambrosia Salad | United States | dessert | pineapple; mandarin oranges; coconut; marshmallows; sour cream; maraschino cherries; pecans; whipped cream; sugar
+Cranberry Jello Salad | United States | side | cranberries; gelatin; orange; celery; walnuts; sugar; pineapple; apples; water
+Hot Toddy | United States | drink | whiskey; honey; lemon juice; cinnamon stick; cloves; hot water; star anise; orange
+Christmas Punch | United States | drink | cranberry juice; ginger ale; orange juice; pineapple juice; vodka; lime; sherbet; cranberries; mint
+Cornbread Dressing Southern | United States | side | cornbread; biscuits; chicken broth; celery; onion; eggs; sage; butter; salt; pepper; poultry seasoning
+Key Lime Pie Christmas | United States | dessert | key lime juice; condensed milk; egg yolks; graham crackers; butter; sugar; whipped cream; lime zest
+Ginger Snaps | United States | cookie | flour; butter; molasses; brown sugar; egg; ground ginger; cinnamon; cloves; baking soda; salt; sugar
+Rum Balls | United States | candy | vanilla wafers; pecans; cocoa; powdered sugar; rum; corn syrup; sprinkles
+Candied Pecans | United States | candy | pecans; sugar; cinnamon; egg whites; salt; vanilla; brown sugar; water
+Pennsylvania Dutch Springerle | United States | cookie | flour; sugar; eggs; anise; baking powder; lemon zest; hartshorn; butter; vanilla
+Moravian Spice Cookies | United States | cookie | flour; molasses; brown sugar; butter; lard; ginger; cinnamon; cloves; allspice; nutmeg; baking soda; vinegar; salt
+Snowball Cookies | United States | cookie | flour; butter; powdered sugar; pecans; vanilla; salt; walnuts
+# ---------------- CANADA ----------------
+Tourtière | Canada | main | ground pork; ground beef; onion; garlic; potatoes; cloves; cinnamon; allspice; savory; salt; pepper; pie crust; flour; butter; broth
+Butter Tarts | Canada | cookie | butter; brown sugar; eggs; corn syrup; vanilla; raisins; pecans; flour; salt; vinegar; pastry
+Nanaimo Bars | Canada | cookie | butter; sugar; cocoa; egg; graham cracker crumbs; coconut; walnuts; custard powder; milk; icing sugar; dark chocolate
+Pâté chinois | Canada | main | ground beef; corn; potatoes; butter; milk; onion; salt; pepper; paprika; cream
+Ragoût de pattes de cochon | Canada | main | pork hocks; meatballs; flour; onion; cloves; cinnamon; allspice; nutmeg; salt; pepper; water; ground pork; garlic
+Sugar Pie Tarte au sucre | Canada | dessert | maple syrup; brown sugar; heavy cream; flour; butter; pie crust; eggs; vanilla; salt
+Maple Taffy | Canada | candy | maple syrup; snow
+Pouding chômeur | Canada | dessert | flour; sugar; butter; milk; baking powder; maple syrup; brown sugar; cream; vanilla; salt; water
+Bûche de Noël Québec | Canada | cake | eggs; sugar; flour; butter; cocoa; maple syrup; heavy cream; chocolate; vanilla; coffee
+Canadian Eggnog Rum Punch | Canada | drink | eggs; milk; cream; sugar; rum; maple syrup; nutmeg; cinnamon; vanilla
+Maple Glazed Ham | Canada | main | ham; maple syrup; Dijon mustard; brown sugar; cloves; apple cider; pineapple; garlic; pepper
+Figgy Duff | Canada | dessert | flour; molasses; raisins; bread crumbs; butter; baking powder; cinnamon; cloves; nutmeg; salt; allspice; sugar; milk
+Newfoundland Jiggs Dinner | Canada | main | salt beef; cabbage; potatoes; carrots; turnip; peas pudding; salt; pepper; butter; savory
+Bannock Christmas | Canada | bread | flour; baking powder; salt; lard; water; sugar; raisins; butter; milk
+Maple Pecan Pie | Canada | dessert | pecans; maple syrup; eggs; butter; brown sugar; vanilla; salt; pie crust; heavy cream; flour
+# ---------------- MEXICO ----------------
+Tamales de rajas | Mexico | main | masa harina; manteca de cerdo; caldo de pollo; chile poblano; queso Oaxaca; hojas de maíz; sal; polvo para hornear; cebolla; ajo; tomate
+Tamales de puerco en salsa roja | Mexico | main | masa harina; manteca; chile guajillo; chile ancho; carne de puerco; ajo; comino; hojas de maíz; caldo; sal; orégano; cebolla
+Ponche Navideño | Mexico | drink | tejocotes; caña de azúcar; guayaba; manzana; ciruelas pasa; canela; jamaica; tamarindo; piloncillo; pasas; clavo; ron; agua
+Bacalao a la vizcaína | Mexico | main | bacalao; jitomate; cebolla; ajo; aceitunas; alcaparras; chiles güeros; papas; aceite de oliva; perejil; pimiento morrón; vino blanco
+Romeritos | Mexico | main | romeritos; mole; camarones secos; nopales; papas; chile ancho; chile mulato; ajonjolí; cacahuates; chocolate; canela; ajo
+Pavo en mole | Mexico | main | pavo; chile ancho; chile pasilla; chile mulato; chocolate; ajonjolí; almendras; cacahuates; plátano; canela; clavo; pimienta; tomate; cebolla; ajo; pan; pasas
+Buñuelos | Mexico | cookie | harina; huevos; mantequilla; azúcar; anís; sal; polvo para hornear; piloncillo; canela; agua; aceite; leche
+Rosca de Reyes | Mexico | bread | harina; mantequilla; huevos; azúcar; levadura; leche; naranja; ate de membrillo; higos; cerezas; agua de azahar; muñeco; sal; vainilla
+Champurrado | Mexico | drink | masa harina; chocolate de mesa; piloncillo; canela; leche; agua; anís; vainilla
+Atole de Canela | Mexico | drink | maicena; leche; canela; piloncillo; vainilla; agua; clavo
+Ensalada de Noche Buena | Mexico | side | betabel; jícama; naranja; lechuga; cacahuates; granada; manzana; plátano; lima; azúcar; aceite; vinagre; sal; pimienta
+Pierna de cerdo al horno | Mexico | main | pierna de cerdo; chile guajillo; chile ancho; ajo; naranja; vinagre; comino; clavo; pimienta; orégano; sal; laurel; jugo de piña
+Capirotada | Mexico | dessert | bolillo; piloncillo; canela; clavo; queso; pasas; cacahuates; nueces; plátano; mantequilla; agua; cebolla; tomate
+Sopa de lima | Mexico | soup | pollo; lima; tortillas; cebolla; ajo; chile habanero; jitomate; cilantro; caldo; aceite; sal; pimienta; aguacate
+Ensalada de manzana | Mexico | side | manzana; crema; nuez; piña; leche condensada; pasas; azúcar; limón; mayonesa; apio
+Polvorones mexicanos | Mexico | cookie | harina; mantequilla; azúcar glass; nueces; canela; vainilla; sal; huevo
+Bizcochitos | Mexico | cookie | harina; manteca; azúcar; anís; canela; vino; polvo para hornear; sal; huevo
+Rompope | Mexico | drink | leche; azúcar; yemas; vainilla; canela; ron; almendras; bicarbonato; nuez moscada
+Pozole Rojo | Mexico | soup | maíz pozolero; carne de cerdo; chile guajillo; chile ancho; ajo; cebolla; orégano; lechuga; rábanos; limón; tostadas; sal; comino
+Calabaza en tacha | Mexico | dessert | calabaza; piloncillo; canela; clavo; naranja; agua; tejocotes; guayaba; azúcar; anís
+# ---------------- SØR-AMERIKA / KARIBIEN ----------------
+Pavita Navideña | Peru | main | pavo; ají panca; ajo; comino; vinagre; cerveza; pimienta; sal; aceite; orégano; papas; limón; cebolla; apio
+Panetón Peruano | Peru | bread | harina; mantequilla; huevos; azúcar; levadura; leche; frutas confitadas; pasas; vainilla; ralladura de naranja; ron; sal
+Chocolatada | Peru | drink | chocolate; leche; azúcar; canela; clavo; vainilla; agua; panetón
+Tamales Peruanos | Peru | main | maíz; manteca; ají amarillo; cerdo; aceitunas; huevo duro; maní; cebolla; ajo; comino; hojas de plátano; sal
+Pavo relleno peruano | Peru | main | pavo; pan; pasas; aceitunas; huevo; leche; manzana; durazno; ajo; pimienta; vino; cebolla; sal
+Chancho al horno | Peru | main | cerdo; ají panca; ajo; comino; vinagre; cerveja; sal; pimienta; orégano; cebolla; limón; aceite
+Pernil al horno | Puerto Rico | main | pernil de cerdo; ajo; orégano; adobo; sofrito; aceite de oliva; vinagre; sal; pimienta; naranja agria; achiote
+Arroz con gandules | Puerto Rico | side | arroz; gandules; sofrito; tocino; jamón; aceitunas; alcaparras; pimiento; salsa de tomate; achiote; cilantro; sal; ajo; recaíto
+Coquito | Puerto Rico | drink | ron; leche de coco; crema de coco; leche evaporada; leche condensada; canela; vainilla; nuez moscada; clavo; yemas
+Pasteles Puerto Rican | Puerto Rico | main | plátano verde; yautía; calabaza; cerdo; aceitunas; alcaparras; pasas; garbanzos; achiote; sofrito; hojas de plátano; sal; aceite
+Tembleque | Puerto Rico | dessert | leche de coco; maicena; azúcar; sal; canela; vainilla; agua; nuez moscada
+Pan de Pascua Chile | Chile | bread | harina; mantequilla; huevos; azúcar; miel; pasas; frutas confitadas; nueces; jengibre; canela; clavo; nuez moscada; ron; bicarbonato; leche
+Cola de Mono | Chile | drink | leche; aguardiente; café; azúcar; canela; clavo; vainilla; nuez moscada; cáscara de naranja
+Cazuela de Pavo | Chile | soup | pavo; papas; zapallo; choclo; arroz; zanahoria; cebolla; ajo; cilantro; orégano; sal; pimienta; porotos verdes; ají
+Ensalada Chilena | Chile | side | tomate; cebolla; cilantro; aceite; limón; sal; ají; pimienta; vinagre
+Hallacas | Venezuela | main | masa de maíz; hojas de plátano; carne de res; cerdo; gallina; aceitunas; alcaparras; pasas; pimentón; cebolla; ajo; ají dulce; vino; papelón; achiote; huevo duro
+Pan de Jamón | Venezuela | bread | harina; levadura; leche; mantequilla; azúcar; jamón; aceitunas; pasas; tocineta; huevo; sal; papelón
+Ensalada de Gallina | Venezuela | side | gallina; papas; zanahoria; remolacha; arvejas; mayonesa; manzana; cebolla; sal; mostaza; limón; huevos
+Dulce de lechosa | Venezuela | dessert | lechosa; papelón; clavos de olor; canela; agua; azúcar; limón
+Natilla Colombiana | Colombia | dessert | leche; panela; maicena; canela; clavos; coco rallado; pasas; vainilla; sal; anís
+Buñuelos Colombianos | Colombia | cookie | queso costeño; harina de maíz; yuca; huevos; azúcar; sal; aceite; leche; almidón
+Manjar Blanco | Colombia | dessert | leche; azúcar; arroz; canela; vainilla; sal; leche condensada; coco
+Sancocho Navideño | Colombia | soup | gallina; yuca; plátano; papa; mazorca; cilantro; ajo; cebolla; comino; sal; pimienta; ahuyama; ñame
+Lechón asado | Colombia | main | cerdo; arroz; arvejas; cebolla; ajo; cilantro; comino; ají; sal; pimienta; panela; achiote; cerveza; hierbabuena
+Panettone Brasileiro | Brazil | bread | farinha de trigo; manteiga; ovos; açúcar; fermento; leite; frutas cristalizadas; passas; chocolate; baunilha; casca de laranja; sal
+Rabanada Brasileira | Brazil | dessert | pão; leite; leite condensado; ovos; açúcar; canela; óleo; vinho; baunilha; mel
+Farofa de Natal | Brazil | side | farinha de mandioca; bacon; cebola; passas; castanhas; ameixas; manteiga; ovos; sal; pimenta; salsinha; alho; banana
+Peru de Natal Brasileiro | Brazil | main | peru; manteiga; alho; cebola; vinho branco; sal; pimenta; limão; farofa; frutas secas; louro; alecrim; cerveja; laranja
+Salpicão | Brazil | side | frango; maionese; cenoura; batata palha; uvas passas; maçã; milho; ervilha; creme de leite; sal; pimenta; salsinha; abacaxi
+Bolo de Rolo | Brazil | cake | farinha; ovos; açúcar; manteiga; goiabada; leite; baunilha; sal; fermento; raspas de limão
+Pernil Natal Brasileiro | Brazil | main | pernil; alho; cerveja; abacaxi; mostarda; mel; sal; pimenta; cravo; laranja; limão; alecrim; cebola
+Arroz de Natal | Brazil | side | arroz; passas; castanhas; cenoura; uvas passas; alho; cebola; caldo; sal; óleo; ameixas; amêndoas; salsinha
+Rabanadas de Natal Brasil | Brazil | dessert | pão francês; leite; ovos; açúcar; canela; óleo; vinho do Porto; leite condensado; casca de limão
+Pionono | Argentina | dessert | huevos; azúcar; harina; dulce de leche; crema; vainilla; ron; leche condensada; sal; limón
+Vitel Toné | Argentina | main | peceto; atún; mayonesa; alcaparras; anchoas; crema de leche; limón; zanahoria; cebolla; apio; vino blanco; laurel; sal; pimienta
+Pan Dulce Argentino | Argentina | bread | harina; mantequilla; huevos; azúcar; levadura; leche; frutas abrillantadas; pasas; almendras; nueces; vainilla; ralladura de limón; ron; sal
+Garrapiñada | Argentina | candy | maní; azúcar; agua; vainilla; almendras; nueces; canela; sal
+Lechón Argentina | Argentina | main | cochinillo; ajo; limón; sal; pimienta; orégano; manteca; vino blanco; cebolla; laurel; romero; pimentón; naranja
+Mantecol Dulce | Argentina | candy | maní; azúcar; glucosa; miel; esencia de vainilla; sal; agua
+Sidra Cocktail | Argentina | drink | sidra; durazno; naranja; azúcar; menta; limón; ananá; fresas; hielo; ron
+Ron Ponche Cubano | Cuba | drink | ron; piña; naranja; canela; azúcar; clavo; limón; jengibre; agua; menta
+Lechón Asado Cubano | Cuba | main | cerdo; naranja agria; ajo; orégano; comino; sal; cebolla; hojas de laurel; aceite de oliva; pimienta; limón
+Moros y Cristianos | Cuba | side | arroz; frijoles negros; ajo; cebolla; pimiento verde; comino; laurel; aceite de oliva; sal; vinagre; orégano; tocino
+Turrón de Maní | Cuba | candy | maní; azúcar; miel; limón; vainilla; sal; agua
+Sorrel Drink | Jamaica | drink | sorrel; ginger; sugar; cloves; cinnamon; allspice; orange peel; white rum; water; lime; nutmeg
+Jamaican Black Cake | Jamaica | cake | prunes; raisins; currants; cherries; mixed peel; rum; red wine; butter; brown sugar; eggs; flour; cinnamon; nutmeg; allspice; molasses; vanilla; almond essence; burnt sugar; baking powder
+Jamaican Christmas Ham | Jamaica | main | ham; brown sugar; pineapple; cloves; pimento; mustard; molasses; ginger; thyme; scotch bonnet; rum; allspice; orange juice
+Rice and Peas Jamaican | Jamaica | side | rice; kidney beans; coconut milk; scallion; thyme; garlic; allspice; scotch bonnet; salt; pepper; butter; ginger
+Curry Goat Christmas | Jamaica | main | goat; curry powder; scotch bonnet; thyme; garlic; ginger; onion; potatoes; allspice; scallion; oil; salt; pepper; coconut milk
+Trinidad Pastelles | Trinidad and Tobago | main | cornmeal; ground beef; olives; raisins; capers; sofrito; banana leaves; pimento; tomato paste; butter; garlic; thyme; chadon beni; pepper; salt
+Trinidad Ponche de Crème | Trinidad and Tobago | drink | eggs; condensed milk; evaporated milk; rum; nutmeg; vanilla; angostura bitters; lime zest; sugar
+Trinidad Black Cake | Trinidad and Tobago | cake | prunes; raisins; currants; cherries; mixed peel; rum; red wine; butter; brown sugar; eggs; flour; cinnamon; nutmeg; allspice; cloves; vanilla; baking powder; burnt sugar
+Trinidad Garlic Pork | Trinidad and Tobago | main | pork; garlic; vinegar; thyme; pepper; scallion; oil; salt; pimento; lime; scotch bonnet
+Pastelitos Dominicana | Dominican Republic | main | harina; carne molida; cebolla; ajo; aceitunas; alcaparras; pasas; pimentón; orégano; aceite; huevo; sal; tomate; achiote
+Moro de Guandules | Dominican Republic | side | arroz; gandules; coco; ajo; cebolla; pimiento; cilantro; aceite; sal; ajo; tomate; orégano
+Ponche de Crema | Dominican Republic | drink | leche; huevos; azúcar; ron; canela; vainilla; nuez moscada; clavo; limón; leche evaporada; leche condensada

@@ -1,0 +1,47 @@
+# ============ SYLTETØY (sammensatt: frukt + syltetøy) ============
+jam | sweet | jam; marmalade; confiture; syltetøj; syltetøy; syltetøy; sylte tøy; mermelada; geleia; marmellata; marmelade; konfitüre; dżem; džem; hillo; syltetøj; jelly (fruit); fruit preserves; preserves; jam (any); mermelada de naranja; orange marmalade; ribiselmarmelade?
+= apricot_jam | sweet | apricot + jam | apricot jam; aprikosenmarmelade; aprikosmarmelad; abrikosmarmelade; marillenmarmelade; confiture d'abricot; mermelada de albaricoque; geleia de damasco; marmellata di albicocche; džem z meruněk; dżem morelowy; aprikoosihillo; abrikozenjam; marillenkonfitüre
+= raspberry_jam | sweet | raspberry + jam | raspberry jam; bringebærsyltetøy; hallonsylt; himbeerkonfitüre; himbeermarmelade; hindbærsyltetøj; confiture de framboises; mermelada de frambuesa; marmellata di lamponi; dżem malinowy; malinový džem; vadelmahillo; frambozenjam; himbeergelee
+= strawberry_jam | sweet | strawberry + jam | strawberry jam; jordbærsyltetøy; erdbeermarmelade; erdbeerkonfitüre; strawberry preserves; jordgubbssylt; confiture de fraises; mermelada de fresa; dżem truskawkowy; mansikkahillo
+= plum_jam | sweet | plum + jam | plum jam; plommesyltetøy; luumuhillo; plommonsylt; pflaumenmus; powidła; povidla; lekvár; švestková povidla; zwetschgenmus; plum preserves; plum butter
+= cherry_jam | sweet | cherry + jam | cherry jam; confiture de cerises; kirsikkahillo; cherry preserves
+= pineapple_jam | sweet | pineapple + jam | pineapple jam; piña confitura
+# ============ SAMMENSATTE / TILLAGEDE ============
+= bechamel | dairy | milk + butter + flour | besciamella; béchamel; bechamel; uppstúf; uppstúfur; vitsås; vit sås; white sauce; hvit saus; hvid sovs; weiße soße; sauce blanche; salsa bechamel; salsa bechamel; roux
+= mincemeat | sweet | raisin + apple + candied_fruit + suet + sugar + mixed_spice + brandy | mincemeat; mince meat; fruit mince; mincemeat (vegetarian)
+= pastry_batter | grain | flour + egg + water | pastella; batter; pancake batter; frying batter; tempura batter; pastella (birra); crêpe batter; wafer batter
+= mignonette | condiment | vinegar + shallot + black_pepper | mignonette; mignonette sauce; sauce mignonette
+= five_spice | spice | cinnamon + clove + star_anise + fennel_seed + black_pepper | five spice; five-spice; chinese five spice; five spice powder; 5 spice; five-spice powder; wuxianfen
+= poultry_seasoning | spice | sage + thyme + marjoram + black_pepper | poultry seasoning; stuffing seasoning
+= seafood_seasoning | spice | paprika + black_pepper + clove + bay_leaf + chili | old bay; old bay seasoning; seafood seasoning; crab boil; shrimp boil
+= pepper_soup_spice | spice | chili + black_pepper + clove + cumin | pepper soup spice; pepper soup spices; calabash spice; nigerian pepper soup spice
+= mustard_sauce | condiment | mustard + sugar + vinegar | sennepssaus; hovmästarsås; senapssås; sennepsdressing; mustard sauce; mustard dressing; hovmästar sauce; gravlaxsås; honningsennepssaus
+= curry_sauce | spice | curry + cream | karrysauce; karrysås; currysauce; currysås; curry sauce; sauce au curry; curry-sauce
+= remoulade | condiment | mayonnaise + pickle + mustard | remoulade; remouladesauce; remouladesås
+= potato_salad | veg | potato + mayonnaise + pickle + onion | kartoffelsalat; potato salad; kartoffelsalat (mayo); bramborový salát; sałatka ziemniaczana; salade de pommes de terre; kartoffelsalate
+olive | veg | olive; olives; oliven; aceitunas; aceituna; azeitonas; azeitona; olive nere; olive verdi; olivy; olivy zelené; olivy černé; oliivit; olijven; olives noires; olives vertes; black olives; green olives; kalamata olives; oliwki
+caper | veg | capers; caper; capperi; alcaparras; alcaparra; câpres; kapary; kapern; kapris; kapris; kapers; kaprisit; kapari
+artichoke | veg | artichoke; artichokes; artichoke hearts; carciofi; alcachofas; alcachofa; alcachofra; artichauts; articiok; artisjok; kronärtskocka; artiskokk; artischocke; artischocken
+cauliflower | veg | cauliflower; blomkål; blomkaal; blumenkohl; coliflor; couve-flor; cavolfiore; chou-fleur; kalafior; květák; kukkakaali; bloemkool; broccoli; brokkoli
+okra | veg | okra; okra; bhindi; gombo
+nopal | veg | nopales; nopal; cactus; prickly pear; tuna (cactus); nopalitos
+truffle | veg | truffe; truffle; trufa; trufas; tartufo; trøffel; tryffel; trüffel; truffles; truffe noire; black truffle; white truffle; trufa negra; truffle oil
+juniper | spice | juniper; juniper berries; juniper berry; jeneverbessen; genièvre; genévrier; enebær; enbär; wacholder; wacholderbeeren; enebaer; ginepro; bayas de enebro; enebro; zimbro; jałowiec; jalovec; kataja; katajanmarja; bagas de zimbro; jenever
+saltpetre | spice | saltpetre; salpeter; saltpeter; potassium nitrate; curing salt; pökelsalz; nitritpökelsalz; nitrite; pink salt; prague powder; curing salt (nitrite); salpetre; salitre
+smoke_flavor | other | liquid smoke; smoke flavouring; smoke flavoring; smoked flavouring; smoke; rök; rokesmak
+bitters | alcohol | angostura bitters; angostura; bitters; orange bitters; peychaud's; peychauds; aromatic bitters
+fruit_juice | drink | mehu; juice; fruit juice; juice (fruit); fruktjuice; fruchtsaft; jus de fruits; zumo; zumo de frutas; suco; suco de frutas; succo di frutta; sok; sok owocowy; džus; džus ovocný; mehu (hedelmä); vruchtensap; fruktsaft; saft; cordial; squash; sirup (juice); syrup (juice); saft (hjemmelaget); hyldeblomstsaft; elderflower cordial; fläderblomssaft; elderflower; hyldeblomst
+lotus_seed | veg | lotus seeds; lotus seed paste; lotus seed; lotus root; lotus
+mugwort | herb | beifuss; beifuß; mugwort; artemisia; bylica; pelyněk; pelynek; maruna; armoise; artemisa
+glucose | sweet | glucosa; glucose; glukose; glucosio; glucose syrup; liquid glucose; dextrose; druesukker; druivesukker; traubenzucker; glukossirap; glykos; maltose; maltose syrup; rice syrup; barley malt syrup
+sourdough | grain | żurek; zurek; zakwas; żur; sourdough starter; sour rye soup; surdeig; surdeg; sauerteig; levain; masa madre; lievito madre; zakvasky; kvásek; hapanjuuri; zuurdesem; ruiszuurdeigs
+ugali | grain | ugali; sadza; nsima; pap; mealie pap; fufu; foufou; fufu flour; pounded yam; eba; kenkey; banku; polenta
+mochi | grain | mochi; mochi rice; mochiko; glutinous rice cake; rice cake; tteok; tteokbokki; dango; baozi?; rice dumplings; zongzi; rice balls; tangyuan; tang yuan; yuanxiao
+cornbread | grain | cornbread; corn bread; corn muffins; corn muffin; corn tortillas; tostadas; tostada; tortilla chips; nachos; taco shells; arepa; arepas; stuffing; dressing mix; stuffing mix; bread stuffing; herb stuffing; sage stuffing; picos; grissini; breadsticks; breadstick; cheese straws
+bread_other | grain | pain d'épices; peppercake; ontbijtkoek; peperkoek; pain d'epices; pan de especias; gingerbread cake
+dried_beef | meat | dried beef; chipped beef; beef jerky; jerky; biltong; bresaola; carne seca; cecina; charqui; tasajo; pastirma; basturma; bündnerfleisch; viande séchée; údené mäso; uzené maso; wędzone mięso; smoked meat; smoked pork; smoked pork shoulder; smoked beef; kassler; kasseler; rookvlees; hangikjöt; hangikjot; bacalhau?; hnoðmör; hnodmor
+pork_other | meat | varkenshaas; varkensvlees; varkensschouder; varkenswang; svinekam; svineribbe; hueso de cerdo; manteca de cerdo?; cerdo; carne de cerdo; carne de puerco; porco; wieprzowina; vepřové
+glue | other | gomma arabica; gum arabic; gum tragacanth; edible glue; edible glitter; luster dust; shichimi?; osmanthus; osmanthus flowers; kamaboko?; bonito flakes?
+fish_other | fish | skata; skate; skate wing; ray; rays; raie; raya; razza; rokke; rokke (gjæret); kæstur skata; fermented skate; shark; hákarl; fermented shark; haakjerring; eelpout; burbot; lota; kvabbe; kvabbe; ål (røkt); eel (smoked)
+koji | alcohol | koji; kōji; rice koji; koji rice; mold-ripened rice; aspergillus oryzae; sake lees; kashk?; kashk
+yogurt_other | dairy | kashk; kashk (dried whey); kurut; whey; mysa; myse; molke; lactoserum; zserum; serum; whey (dried); skyr?; cheese whey; ricotta whey; dried yogurt; labneh; labna; strained yogurt; tzatziki; raita

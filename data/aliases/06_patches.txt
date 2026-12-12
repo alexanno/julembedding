@@ -1,0 +1,17 @@
+# Små tillegg til eksisterende kanoniske ingredienser (oppdaget via umatchet-rapporten)
+baking_powder | leaven | fermento
+anise | spice | anice
+egg | egg | vajcia
+nutmeg | spice | muscade
+cornstarch | grain | almidón
+egg_white | egg | eggjahvítur
+apple | fruit | epli
+lard | fat | hamsatólg
+caraway | spice | kminek; kúmen
+flour | grain | matzo meal
+almond_flour | grain | möndlumjöl
+red_cabbage | veg | rauðkál
+bread | grain | rúgbrauð
+chili | spice | shichimi
+vinegar | condiment | vinäger
+glucose | sweet | glucosa

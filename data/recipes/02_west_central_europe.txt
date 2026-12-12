@@ -1,0 +1,161 @@
+# ---------------- TYSKLAND ----------------
+Christstollen | Germany | bread | Weizenmehl; Butter; Zucker; Hefe; Milch; Rosinen; Korinthen; Orangeat; Zitronat; Mandeln; Marzipan; Rum; Zimt; Kardamom; Puderzucker
+Lebkuchen | Germany | cookie | Mehl; Honig; Zucker; Eier; gemahlene Mandeln; Haselnüsse; Orangeat; Zitronat; Zimt; Nelken; Piment; Muskat; Hirschhornsalz; Oblaten
+Elisenlebkuchen | Germany | cookie | gemahlene Mandeln; Haselnüsse; Zucker; Eiweiß; Orangeat; Zitronat; Zimt; Nelken; Lebkuchengewürz; Oblaten; Schokolade
+Spekulatius | Germany | cookie | Mehl; Butter; brauner Zucker; Zimt; Nelken; Kardamom; Muskat; Ingwer; Backpulver; Milch; Salz
+Vanillekipferl | Germany | cookie | Mehl; Butter; Zucker; gemahlene Mandeln; Eigelb; Vanillezucker; Puderzucker; Salz
+Zimtsterne | Germany | cookie | gemahlene Mandeln; Puderzucker; Eiweiß; Zimt; Zitronensaft; Kirschwasser
+Pfeffernüsse | Germany | cookie | Mehl; Honig; Zucker; Butter; Eier; Zimt; Nelken; Kardamom; Muskat; schwarzer Pfeffer; Anis; Pottasche
+Printen | Germany | cookie | Mehl; Honig; Rübensirup; Zucker; Zimt; Nelken; Koriander; Anis; Pottasche; Zitronat
+Dresdner Stollen mit Mohn | Germany | bread | Weizenmehl; Quark; Butter; Zucker; Mohn; Rosinen; Mandeln; Backpulver; Zitronenschale; Rum; Eier
+Baumkuchen | Germany | cake | Butter; Zucker; Eier; Mehl; Marzipan; Rum; Vanille; Salz; Aprikosenmarmelade; Zartbitterschokolade
+Bethmännchen | Germany | cookie | Marzipanrohmasse; Puderzucker; Mehl; Rosenwasser; Mandeln; Eigelb
+Aachener Printen | Germany | cookie | Mehl; Zuckerrübensirup; Honig; Zimt; Nelken; Piment; Kardamom; Ingwer; Natron; Mandeln
+Lebkuchenhaus Teig | Germany | cookie | Mehl; Honig; Butter; brauner Zucker; Ei; Lebkuchengewürz; Natron; Kakao; Wasser
+Kartoffelklöße | Germany | side | Kartoffeln; Kartoffelstärke; Eier; Salz; Muskat; Semmelbrösel; Butter
+Rotkohl | Germany | side | Rotkohl; Äpfel; Zwiebeln; Apfelessig; Zucker; Lorbeerblatt; Nelken; Johannisbeergelee; Gänseschmalz; Rotwein; Salz
+Weihnachtsgans | Germany | main | Gans; Äpfel; Zwiebeln; Beifuss; Majoran; Salz; Pfeffer; Maronen; Orange; Rotwein
+Karpfen blau | Germany | main | Karpfen; Essig; Zwiebeln; Lorbeerblatt; Pfefferkörner; Salz; Butter; Petersilie; Meerrettich
+Würstchen mit Kartoffelsalat | Germany | main | Wiener Würstchen; Kartoffeln; Zwiebeln; Essig; Brühe; Senf; Öl; Gurken; Salz; Pfeffer; Schnittlauch
+Glühwein | Germany | drink | Rotwein; Zimtstange; Nelken; Sternanis; Orange; Zucker; Zitrone; Kardamom; Vanilleschote
+Feuerzangenbowle | Germany | drink | Rotwein; Rum 54%; Zuckerhut; Orangen; Zitrone; Zimt; Nelken; Sternanis
+Eierpunsch | Germany | drink | Eier; Zucker; Weißwein; Orangensaft; Zitronensaft; Vanillezucker; Rum
+Marzipankartoffeln | Germany | candy | Marzipanrohmasse; Kakao; Puderzucker; Rum
+Dominosteine | Germany | candy | Lebkuchen; Marzipan; Aprikosenmarmelade; Zartbitterschokolade; Rum; Orangenlikör
+Gebrannte Mandeln | Germany | candy | Mandeln; Zucker; Vanillezucker; Zimt; Wasser
+Bratäpfel | Germany | dessert | Äpfel; Marzipan; Rosinen; Haselnüsse; Zimt; Butter; Honig; Vanillesoße; Mandeln
+Rote Grütze | Germany | dessert | Johannisbeeren; Himbeeren; Kirschen; Erdbeeren; Zucker; Speisestärke; Vanillesoße; Wasser
+Quarkstollen | Germany | bread | Mehl; Magerquark; Butter; Zucker; Rosinen; Mandeln; Zitronenschale; Backpulver; Ei; Vanille; Rum
+Hefezopf | Germany | bread | Mehl; Hefe; Milch; Butter; Zucker; Ei; Rosinen; Zitronenschale; Mandeln; Salz
+Dampfnudeln | Germany | bread | Mehl; Hefe; Milch; Butter; Zucker; Ei; Salz; Vanillesoße
+Lebkuchenherzen | Germany | cookie | Mehl; Honig; Zucker; Butter; Ei; Zimt; Nelken; Kardamom; Hirschhornsalz; Schokolade; Zuckerguss
+Butterplätzchen | Germany | cookie | Mehl; Butter; Zucker; Ei; Vanillezucker; Salz; Eigelb; Zitronenschale
+Kokosmakronen | Germany | cookie | Kokosraspeln; Zucker; Eiweiß; Vanillezucker; Salz; Oblaten
+Spritzgebäck | Germany | cookie | Mehl; Butter; Puderzucker; Eier; Vanillezucker; Salz; Schokolade
+Lebkuchen Gewürz | Germany | cookie | Zimt; Nelken; Piment; Koriander; Kardamom; Ingwer; Muskat; Sternanis; Fenchel
+Stollenkonfekt | Germany | cookie | Mehl; Butter; Zucker; Marzipan; Rosinen; Orangeat; Zitronat; Mandeln; Rum; Puderzucker
+Schwarzbrot Gänsefüllung | Germany | side | Weißbrot; Äpfel; Zwiebeln; Maronen; Majoran; Butter; Ei; Petersilie; Salz; Pfeffer
+Grünkohl mit Pinkel | Germany | main | Grünkohl; Pinkelwurst; Kassler; Schweinebauch; Zwiebeln; Haferflocken; Gänseschmalz; Senf; Salz; Pfeffer
+Weihnachtsbraten Rinderbraten | Germany | main | Rindfleisch; Zwiebeln; Karotten; Sellerie; Rotwein; Tomatenmark; Lorbeerblatt; Thymian; Salz; Pfeffer; Mehl
+# ---------------- ÖSTERREICH ----------------
+Vanillekipferl Wien | Austria | cookie | Mehl; Butter; Zucker; gemahlene Walnüsse; Vanillezucker; Puderzucker; Salz
+Linzer Augen | Austria | cookie | Mehl; Butter; Zucker; Eigelb; gemahlene Haselnüsse; Ribiselmarmelade; Zimt; Zitronenschale; Puderzucker
+Kletzenbrot | Austria | bread | Kletzen; Feigen; Rosinen; Haselnüsse; Walnüsse; Roggenmehl; Zimt; Nelken; Anis; Orangeat; Zitronat; Rum; Gewürze
+Früchtebrot | Austria | bread | getrocknete Birnen; Datteln; Feigen; Rosinen; Haselnüsse; Walnüsse; Mandeln; Zimt; Nelken; Roggenmehl; Schnaps
+Weihnachtskarpfen | Austria | main | Karpfen; Mehl; Eier; Semmelbrösel; Butterschmalz; Zitrone; Petersilie; Salz; Kartoffelsalat
+Punsch | Austria | drink | Schwarztee; Zucker; Rum; Orangensaft; Zitronensaft; Zimt; Nelken; Orange
+Kiachl | Austria | cookie | Mehl; Milch; Hefe; Ei; Butter; Zucker; Salz; Preiselbeeren; Schmalz
+Zelten | Austria | bread | Roggenmehl; Weizenmehl; Feigen; Birnen; Datteln; Rosinen; Haselnüsse; Pinienkerne; Zimt; Nelken; Anis; Orangeat; Kirschwasser
+Honigkuchen | Austria | cake | Mehl; Honig; Zucker; Eier; Butter; Zimt; Nelken; Lebkuchengewürz; Backpulver; Milch
+Sachertorte | Austria | cake | Zartbitterschokolade; Butter; Zucker; Eier; Mehl; Aprikosenmarmelade; Vanillezucker; Schlagobers
+Kaiserschmarrn | Austria | dessert | Mehl; Milch; Eier; Zucker; Rosinen; Butter; Salz; Puderzucker; Vanillezucker; Zwetschgenröster; Rum
+Maroni | Austria | candy | Maronen; Salz; Zucker; Wasser; Butter; Vanillezucker; Schlagobers
+# ---------------- SCHWEIZ ----------------
+Mailänderli | Switzerland | cookie | Mehl; Butter; Zucker; Eier; Zitronenschale; Salz; Eigelb; Milch
+Basler Läckerli | Switzerland | cookie | Mehl; Honig; Zucker; Mandeln; Haselnüsse; Orangeat; Zitronat; Kirsch; Zimt; Nelken; Muskat; Puderzucker
+Brunsli | Switzerland | cookie | Mandeln; Zucker; Eiweiss; Zartbitterschokolade; Kakao; Zimt; Nelken; Kirsch; Salz
+Zimtsterne Schweiz | Switzerland | cookie | gemahlene Mandeln; Puderzucker; Eiweiss; Zimt; Kirsch; Zitronensaft
+Birnenbrot | Switzerland | bread | Dörrbirnen; Feigen; Rosinen; Nüsse; Mehl; Kirsch; Zimt; Nelken; Anis; Zucker; Hefe
+Fondue Chinoise | Switzerland | main | Rindfleisch; Kalbfleisch; Rinderbouillon; Cornichons; Mayonnaise; Cocktailsauce; Knoblauch; Curry; Baguette
+Raclette | Switzerland | main | Raclettekäse; Kartoffeln; Cornichons; Silberzwiebeln; Pfeffer; Paprika; Trockenfleisch
+Käsefondue | Switzerland | main | Gruyère; Vacherin; Weisswein; Kirsch; Knoblauch; Speisestärke; Muskat; Pfeffer; Brot
+Spitzbuben | Switzerland | cookie | Mehl; Butter; Puderzucker; Eier; Zitronenschale; Himbeerkonfitüre; Salz; Vanille
+Totenbeinli | Switzerland | cookie | Mandeln; Zucker; Eiweiss; Zitronenschale; Zimt; Mehl; Salz; Butter
+Anisbrötli | Switzerland | cookie | Eier; Zucker; Mehl; Anis; Zitronenschale; Salz; Hirschhornsalz
+Lebkuchen Basel | Switzerland | cookie | Honig; Mehl; Zucker; Nelken; Zimt; Muskat; Mandeln; Zitronat; Kirsch; Hirschhornsalz
+Zürcher Geschnetzeltes | Switzerland | main | Kalbfleisch; Champignons; Rahm; Weisswein; Zwiebeln; Butter; Bratensauce; Mehl; Salz; Pfeffer; Petersilie
+# ---------------- NEDERLAND / BELGIË ----------------
+Speculaas | Netherlands | cookie | bloem; boter; bruine suiker; kaneel; kruidnagel; nootmuskaat; gember; kardemom; witte peper; baksoda; melk; zout
+Kruidnoten | Netherlands | cookie | bloem; boter; bruine suiker; speculaaskruiden; kaneel; kruidnagel; gember; bakpoeder; melk; honing
+Pepernoten | Netherlands | cookie | tarwebloem; honing; bruine suiker; kaneel; anijs; kruidnagel; baksoda; melk; zout
+Oliebollen | Netherlands | cookie | bloem; melk; gist; ei; suiker; krenten; rozijnen; appel; zout; poedersuiker; frituurolie; sinaasappelschil
+Banketstaaf | Netherlands | cake | bladerdeeg; amandelspijs; ei; suiker; amandelen; citroenschil; poedersuiker; kaneel
+Kerststol | Netherlands | bread | bloem; gist; melk; boter; suiker; rozijnen; krenten; sukade; amandelspijs; citroenschil; kaneel; rum
+Gevulde speculaas | Netherlands | cookie | speculaasdeeg; amandelspijs; bloem; boter; bruine suiker; kaneel; kruidnagel; ei; amandelen
+Gourmetten | Netherlands | main | rundvlees; kipfilet; varkenshaas; champignons; ui; paprika; knoflooksaus; kruidenboter; stokbrood; ananas
+Hutspot | Netherlands | main | aardappelen; wortelen; uien; rookworst; boter; melk; zout; peper; jus
+Stamppot Zuurkool | Netherlands | main | aardappelen; zuurkool; spekjes; rookworst; boter; melk; mosterd; nootmuskaat; peper
+Erwtensoep | Netherlands | soup | spliterwten; rookworst; spek; prei; selderij; ui; aardappel; zout; peper; wortel; laurier
+Bisschopswijn | Netherlands | drink | rode wijn; kaneel; kruidnagel; sinaasappel; suiker; nootmuskaat; vanille; sterrenanijs
+Chocoladeletter | Netherlands | candy | melkchocolade; pure chocolade; cacaoboter; suiker; vanille
+Taai taai | Netherlands | cookie | roggebloem; honing; kaneel; kruidnagel; anijs; gember; kardemom; potas; sinaasappelschil
+Kerstbrood | Netherlands | bread | bloem; boter; suiker; rozijnen; krenten; sukade; amandel; kaneel; gist; melk; ei
+Speculoos taart | Belgium | cake | speculoos koekjes; boter; room; speculoospasta; suiker; roomkaas; gelatine; vanille
+Cougnou | Belgium | bread | bloem; boter; melk; gist; suiker; rozijnen; ei; vanille; parelsuiker; zout
+Boterkoek | Netherlands | cake | boter; bloem; suiker; ei; amandelen; citroenschil; zout; vanille
+Jodenkoek | Netherlands | cookie | boter; bloem; poedersuiker; ei; zout; kristalsuiker; kaneel
+Stoofvlees | Belgium | main | rundvlees; bier; ui; bruine suiker; mosterd; laurier; tijm; peper; zout; boter; peperkoek
+Witloof met ham | Belgium | side | witlof; hesp; kaas; boter; bloem; melk; nootmuskaat; zout; peper; gruyère
+Kerstbier stoofpotje | Belgium | main | wildzwijn; kerstbier; ui; wortelen; laurier; tijm; jeneverbessen; peper; zout; bloem
+# ---------------- FRANKRIKE ----------------
+Bûche de Noël | France | cake | œufs; sucre; farine; beurre; chocolat noir; crème fraîche; marrons; vanille; cacao; rhum
+Bûche aux marrons | France | cake | crème de marrons; marrons glacés; beurre; sucre glace; œufs; farine; crème fraîche; rhum
+Pain d'épices | France | bread | farine de seigle; miel; sucre; cannelle; clou de girofle; anis étoilé; gingembre; noix de muscade; bicarbonate; lait; zeste d'orange
+Galette des Rois | France | cake | pâte feuilletée; poudre d'amande; beurre; sucre; œufs; rhum; fève; extrait d'amande amère
+Pompe à l'huile | France | bread | farine; huile d'olive; eau de fleur d'oranger; sucre; levure; zeste d'orange; sel; graines d'anis
+Treize desserts Nougat | France | candy | miel; amandes; sucre; pistaches; blanc d'œuf; vanille; sucre glace; eau
+Calissons | France | candy | amandes; melon confit; sucre; sirop de glucose; eau de fleur d'oranger; glace royale; sucre glace; abricots
+Dinde aux marrons | France | main | dinde; marrons; foie gras; oignons; beurre; vin blanc; thym; sel; poivre; persil; saucisse
+Chapon rôti | France | main | chapon; beurre; truffe; foie gras; vin blanc; thym; ail; sel; poivre; pommes de terre
+Foie gras | France | starter | foie gras de canard; sel; poivre; sucre; armagnac; porto; pain d'épices; figues
+Huîtres | France | starter | huîtres; citron; échalote; vinaigre de vin rouge; poivre; pain de seigle; beurre salé
+Saumon fumé blinis | France | starter | saumon fumé; farine; lait; œufs; levure; crème fraîche; aneth; citron; ciboulette; poivre
+Coquilles Saint-Jacques | France | starter | noix de Saint-Jacques; beurre; vin blanc; échalotes; crème fraîche; persil; citron; sel; poivre; chapelure
+Chou rouge aux pommes | France | side | chou rouge; pommes; oignons; vinaigre; sucre; beurre; sel; poivre; clou de girofle; laurier
+Gratin dauphinois | France | side | pommes de terre; crème fraîche; lait; ail; beurre; noix de muscade; sel; poivre; gruyère
+Marrons glacés | France | candy | marrons; sucre; vanille; sirop de glucose; eau; sucre glace
+Vin chaud | France | drink | vin rouge; cannelle; clou de girofle; anis étoilé; orange; sucre; citron; muscade; miel
+Soupe de potiron | France | soup | potiron; oignon; crème fraîche; beurre; bouillon de légumes; muscade; sel; poivre; châtaignes
+Tourte alsacienne | France | main | porc; veau; vin blanc; oignons; pâte brisée; persil; œufs; noix de muscade; thym; sel; poivre
+Bredele | France | cookie | farine; beurre; sucre; œufs; cannelle; amandes; anis; zeste de citron; confiture; vanille
+Mannele | France | bread | farine; lait; levure; beurre; sucre; œuf; sel; pépites de chocolat; raisins secs
+Kougelhopf | France | cake | farine; levure; lait; beurre; sucre; œufs; raisins secs; amandes; kirsch; zeste de citron
+Choucroute garnie | France | main | choucroute; saucisses de Strasbourg; lard fumé; pommes de terre; genièvre; vin blanc; saindoux; clou de girofle; laurier; poivre; oignon
+Navettes | France | cookie | farine; sucre; œufs; huile d'olive; eau de fleur d'oranger; zeste de citron; sel
+Orangettes | France | candy | oranges; sucre; chocolat noir; eau
+Crêpes Suzette | France | dessert | farine; lait; œufs; beurre; sucre; orange; Grand Marnier; cognac; sel
+# ---------------- STORBRITANNIA / IRLAND ----------------
+Christmas Pudding | United Kingdom | dessert | suet; raisins; currants; sultanas; mixed peel; breadcrumbs; brown sugar; eggs; brandy; Guinness; mixed spice; nutmeg; cinnamon; almonds; flour; apple; orange zest
+Christmas Cake | United Kingdom | cake | currants; sultanas; raisins; glacé cherries; mixed peel; butter; dark brown sugar; eggs; plain flour; brandy; mixed spice; almonds; treacle; lemon zest
+Mince Pies | United Kingdom | cookie | plain flour; butter; caster sugar; egg; mincemeat; icing sugar; orange zest; salt
+Mincemeat | United Kingdom | preserve | suet; apples; raisins; sultanas; currants; mixed peel; brown sugar; brandy; mixed spice; nutmeg; orange; lemon
+Brandy Butter | United Kingdom | sauce | unsalted butter; icing sugar; brandy; vanilla
+Roast Turkey | United Kingdom | main | turkey; butter; bacon; lemon; thyme; sage; salt; pepper; onion; chestnuts
+Pigs in Blankets | United Kingdom | main | chipolata sausages; streaky bacon; sage; honey; mustard
+Sage and Onion Stuffing | United Kingdom | side | breadcrumbs; onion; sage; butter; sausage meat; egg; salt; pepper; chestnut
+Bread Sauce | United Kingdom | sauce | milk; onion; cloves; bay leaf; white breadcrumbs; butter; double cream; nutmeg; salt; pepper
+Cranberry Sauce | United Kingdom | sauce | cranberries; caster sugar; orange juice; orange zest; cinnamon; port; water
+Roast Potatoes | United Kingdom | side | potatoes; goose fat; rosemary; sea salt; garlic; flour; pepper
+Brussels Sprouts with Chestnuts | United Kingdom | side | brussels sprouts; chestnuts; butter; bacon; salt; pepper; nutmeg
+Yorkshire Pudding | United Kingdom | side | plain flour; eggs; milk; beef dripping; salt; water
+Shortbread | United Kingdom | cookie | plain flour; butter; caster sugar; cornflour; salt; rice flour
+Stollen Bites Yule Log | United Kingdom | cake | eggs; caster sugar; self-raising flour; cocoa powder; double cream; dark chocolate; butter; icing sugar; vanilla
+Trifle | United Kingdom | dessert | sponge fingers; sherry; custard; double cream; raspberries; strawberry jelly; flaked almonds; vanilla; sugar; egg yolks
+Eggnog Posset | United Kingdom | dessert | double cream; sugar; lemon juice; brandy; nutmeg; vanilla
+Wassail | United Kingdom | drink | cider; apples; brown sugar; cinnamon; cloves; nutmeg; ginger; orange; brandy; allspice; sherry
+Mulled Wine | United Kingdom | drink | red wine; orange; cinnamon sticks; star anise; cloves; sugar; brandy; lemon; nutmeg
+Cullen Skink | United Kingdom | soup | smoked haddock; potatoes; onion; milk; butter; leek; parsley; salt; pepper; cream
+Haggis with Neeps and Tatties | United Kingdom | main | haggis; swede; potatoes; butter; whisky; salt; pepper; nutmeg; cream
+Black Bun | United Kingdom | cake | plain flour; raisins; currants; almonds; mixed peel; sugar; cinnamon; ginger; allspice; black pepper; whisky; cloves; buttermilk
+Clootie Dumpling | United Kingdom | dessert | plain flour; suet; currants; sultanas; sugar; treacle; cinnamon; ginger; mixed spice; milk; egg; breadcrumbs
+Scottish Tablet | United Kingdom | candy | sugar; condensed milk; butter; milk; vanilla
+Parkin | United Kingdom | cake | oatmeal; self-raising flour; black treacle; golden syrup; butter; brown sugar; ginger; mixed spice; egg; milk
+Gingerbread Men | United Kingdom | cookie | plain flour; butter; light brown sugar; golden syrup; ground ginger; cinnamon; bicarbonate of soda; egg yolk; currants; icing sugar
+Twelfth Night Cake | United Kingdom | cake | butter; sugar; eggs; plain flour; ground almonds; currants; candied peel; brandy; nutmeg; mace; bean charm
+Spiced Beef | Ireland | main | silverside; salt; brown sugar; allspice; juniper; cloves; black pepper; nutmeg; saltpetre; Guinness
+Irish Christmas Cake | Ireland | cake | sultanas; raisins; currants; glacé cherries; mixed peel; butter; brown sugar; eggs; flour; Irish whiskey; mixed spice; almonds; treacle
+Irish Coffee | Ireland | drink | hot coffee; Irish whiskey; brown sugar; double cream
+Baileys Truffles | Ireland | candy | dark chocolate; double cream; Baileys; cocoa; butter; icing sugar
+Boxty | Ireland | side | potatoes; plain flour; buttermilk; bicarbonate of soda; butter; salt; mashed potato
+Colcannon | Ireland | side | potatoes; kale; butter; milk; spring onions; salt; pepper; cream
+Plum Pudding Irish | Ireland | dessert | breadcrumbs; suet; raisins; currants; mixed peel; apple; sugar; eggs; Irish whiskey; mixed spice; nutmeg; stout
+Roast Goose | United Kingdom | main | goose; apples; prunes; onion; sage; salt; pepper; orange; potatoes; red wine
+Roast Beef Wellington | United Kingdom | main | beef fillet; mushrooms; puff pastry; Parma ham; English mustard; egg yolk; thyme; butter; shallots; salt; pepper
+Smoked Salmon Pâté | United Kingdom | starter | smoked salmon; cream cheese; lemon juice; dill; double cream; horseradish; pepper; butter
+Prawn Cocktail | United Kingdom | starter | prawns; mayonnaise; tomato ketchup; lemon juice; Worcestershire sauce; lettuce; paprika; brandy; cayenne
+Chestnut Soup | United Kingdom | soup | chestnuts; onion; celery; carrot; vegetable stock; double cream; butter; thyme; salt; pepper; sherry
+Christmas Cranberry Chutney | United Kingdom | preserve | cranberries; onion; brown sugar; cider vinegar; orange; ginger; cinnamon; raisins; mustard seeds; salt
+Sticky Toffee Pudding | United Kingdom | dessert | dates; plain flour; butter; dark brown sugar; eggs; bicarbonate of soda; double cream; treacle; vanilla; black tea
+Figgy Pudding | United Kingdom | dessert | dried figs; breadcrumbs; suet; brown sugar; eggs; brandy; nutmeg; cinnamon; milk; flour; lemon zest
+Cheese and Port Straws | United Kingdom | starter | puff pastry; cheddar; mustard; paprika; egg; cayenne; parmesan
+Stilton and Walnut Cheeseboard | United Kingdom | starter | Stilton; walnuts; celery; port; oatcakes; grapes; pears; butter; chutney

@@ -1,0 +1,79 @@
+# Normaliseringsrapport
+
+- oppskrifter: 761, rå ingredienslinjer: 7527, kanoniske ingredienser: 321, alias: 6338
+- treff-metoder: {'exact': 7501, 'ngram': 16, 'fuzzy': 10}
+- umatchede: 0
+- alias-konflikter (første definisjon vant): 59
+
+## Fuzzy-treff (bør kontrolleres)
+- `saffran` -> ('saffron',) (saffran ~ saffraan (93))
+- `saffran` -> ('saffron',) (saffran ~ saffraan (93))
+- `saffran` -> ('saffron',) (saffran ~ saffraan (93))
+- `sillien kanssa` -> ('herring',) (sillien kanssa ~ sillen (92))
+- `Rinderbouillon` -> ('stock',) (rinderbouillon ~ runderbouillon (93))
+- `amandel` -> ('almond',) (amandel ~ mandel (92))
+- `aguardiente` -> ('brandy',) (aguardiente ~ aguardente (95))
+- `makaron` -> ('pasta',) (makaron ~ makaroni (93))
+- `panetón` -> ('christmas_cake_base',) (paneton ~ panettone (88))
+- `aguardiente` -> ('brandy',) (aguardiente ~ aguardente (95))
+
+## Alias-konflikter
+- `mel`: honey (valgt) vs flour
+- `gesho`: ginger (valgt) vs mahlab
+- `tapioca`: cornstarch (valgt) vs cassava
+- `papryka`: paprika (valgt) vs bell_pepper
+- `pekmez`: molasses (valgt) vs grape
+- `ciruela`: prune (valgt) vs plum
+- `ameixa`: prune (valgt) vs plum
+- `spekk`: lard (valgt) vs bacon
+- `duck fat`: goose_fat (valgt) vs duck
+- `andefett`: goose_fat (valgt) vs duck
+- `sambal`: chili (valgt) vs soy_sauce
+- `salsa`: tomato (valgt) vs soy_sauce
+- `hot sauce`: chili (valgt) vs ketchup
+- `tabasco`: chili (valgt) vs ketchup
+- `salsa`: tomato (valgt) vs stock
+- `agar`: gelatin (valgt) vs stock
+- `berbere`: chili (valgt) vs curry
+- `crema`: cream (valgt) vs custard
+- `crème`: cream (valgt) vs custard
+- `eggnog`: liqueur (valgt) vs custard
+- `sponge cake`: biscuit (valgt) vs sponge
+- `savoiardi`: biscuit (valgt) vs sponge
+- `sponge fingers`: biscuit (valgt) vs sponge
+- `ladyfingers`: biscuit (valgt) vs sponge
+- `piškoty`: biscuit (valgt) vs sponge
+- `piskoty`: biscuit (valgt) vs sponge
+- `cake crumbs`: biscuit (valgt) vs sponge
+- `lebkuchen`: biscuit (valgt) vs christmas_cake_base
+- `honey cake`: biscuit (valgt) vs christmas_cake_base
+- `speculoos`: biscuit (valgt) vs christmas_cake_base
+- `chinese five spice`: curry (valgt) vs five_spice
+- `squash`: pumpkin (valgt) vs fruit_juice
+- `masa madre`: yeast (valgt) vs sourdough
+- `lievito madre`: yeast (valgt) vs sourdough
+- `polenta`: cornmeal (valgt) vs ugali
+- `ontbijtkoek`: christmas_cake_base (valgt) vs bread_other
+- `peperkoek`: christmas_cake_base (valgt) vs bread_other
+- `dried beef`: beef (valgt) vs dried_beef
+- `beef jerky`: beef (valgt) vs dried_beef
+- `bündnerfleisch`: ham (valgt) vs dried_beef
+- `kassler`: ham (valgt) vs dried_beef
+- `kasseler`: ham (valgt) vs dried_beef
+- `hangikjöt`: ham (valgt) vs dried_beef
+- `hangikjot`: ham (valgt) vs dried_beef
+- `hnoðmör`: organ (valgt) vs dried_beef
+- `hnodmor`: organ (valgt) vs dried_beef
+- `dried beef`: beef (valgt) vs dried_beef
+- `varkensvlees`: pork (valgt) vs pork_other
+- `svinekam`: pork (valgt) vs pork_other
+- `svineribbe`: pork (valgt) vs pork_other
+- `cerdo`: pork (valgt) vs pork_other
+- `carne de cerdo`: pork (valgt) vs pork_other
+- `carne de puerco`: pork (valgt) vs pork_other
+- `porco`: pork (valgt) vs pork_other
+- `wieprzowina`: pork (valgt) vs pork_other
+- `vepřové`: pork (valgt) vs pork_other
+- `edible glitter`: candy_decoration (valgt) vs glue
+- `sake lees`: rice_wine (valgt) vs koji
+- `kashk`: koji (valgt) vs yogurt_other

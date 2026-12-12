@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julembedding – utforsk oppskriftsrommet</title>
+<style>
+:root{--bg:#fbf8f3;--ink:#222;--mut:#777;--line:#e4ddd0;--acc:#b3261e}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+#app{display:grid;grid-template-columns:1fr 360px;height:100%}
+@media(max-width:800px){#app{grid-template-columns:1fr;grid-template-rows:55% 45%}}
+#stage{position:relative;overflow:hidden;min-height:0}
+canvas{width:100%;height:100%;display:block;cursor:grab}
+canvas.drag{cursor:grabbing}
+#bar{position:absolute;left:10px;top:10px;right:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;pointer-events:none}
+#bar>*{pointer-events:auto}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 10px;box-shadow:0 1px 2px #0001}
+select,input{font:inherit;border:0;background:transparent;outline:0;color:inherit}
+input[type=text]{width:170px}
+#legend{position:absolute;left:10px;bottom:10px;max-width:70%;display:flex;flex-wrap:wrap;gap:4px 10px;background:#fffd;border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:12px}
+#legend span{display:inline-flex;align-items:center;gap:4px;cursor:pointer}
+#legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+#tip{position:absolute;pointer-events:none;background:#222;color:#fff;padding:4px 8px;border-radius:6px;font-size:12px;display:none;white-space:nowrap;z-index:5}
+#side{border-left:1px solid var(--line);background:#fff;overflow:auto;padding:14px;min-height:0}
+h1{font-size:16px;margin:0 0 4px}h2{font-size:14px;margin:14px 0 6px}
+.mut{color:var(--mut)}.sm{font-size:12px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:#f1ebe0;border-radius:999px;padding:2px 8px;margin:2px;font-size:12px;cursor:pointer}
+.chip.sel{background:#ffe3a3}.chip.miss{background:#fde0dc}.chip.share{background:#d8f0d2}
+.chip b{font-weight:500}
+.row{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px solid #f0ebe2;cursor:pointer}
+.row:hover{background:#faf5ea}
+.sim{font-variant-numeric:tabular-nums;color:var(--mut)}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
+button:hover{background:#f6f1e7}
+.tag{display:inline-block;padding:1px 7px;border-radius:999px;color:#fff;font-size:11px;margin-right:4px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="cv"></canvas>
+    <div id="bar">
+      <span class="pill"><select id="view"><option value="r">Oppskrifter</option><option value="i">Ingredienser (transponert rom)</option></select></span>
+      <span class="pill">Farge: <select id="colorBy"><option value="t">rett-type</option><option value="r">region</option><option value="a">smaks-arketype</option></select></span>
+      <span class="pill"><input type="text" id="q" placeholder="🔎 søk navn / land …"></span>
+      <span class="pill"><button id="reset">Nullstill</button></span>
+    </div>
+    <div id="legend"></div>
+    <div id="tip"></div>
+  </div>
+  <div id="side">
+    <h1>🎄 Julembedding</h1>
+    <div class="mut sm">761 juleoppskrifter fra ~60 land som punkter i et rom der <b>hver ingrediens er en dimensjon</b> (TF-IDF, cosinus-likhet, vist med UMAP). Nære punkter = like ingredienser, uansett navn og land. Dra for å panorere, scroll for å zoome, klikk en prikk.</div>
+    <h2>Ingredienser</h2>
+    <div class="sm"><label><input type="radio" name="mode" value="filter" checked> Filter: må inneholde alle</label>
+      &nbsp;<label><input type="radio" name="mode" value="pantry"> Spiskammer: rangér etter likhet</label></div>
+    <div class="pill" style="display:inline-block;margin:6px 0"><input type="text" id="ing" list="ingl" placeholder="legg til ingrediens …"></div>
+    <datalist id="ingl"></datalist>
+    <div id="chips"></div>
+    <div id="out"></div>
+    <div id="detail"></div>
+  </div>
+</div>
+<script>
+const D = /*DATA*/null;
+const R = D.recipes, I = D.ings, N = R.length, V = I.length;
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const $ = id => document.getElementById(id);
+const cmapA = i => `hsl(${(i*137.5)%360},62%,48%)`;
+let view='r', colorBy='t', sel=-1, cmp=-1, hover=-1, query='', chips=[], mode='filter', ingSel=-1;
+let tf={k:1,x:0,y:0}, W=0, H=0, dpr=1;
+const fmt = s => s.replace(/_/g,' ');
+// ---- idf-vektorer for spiskammer
+const rv = R.map(r=>{const o=new Map();let n2=0;r.g.forEach(j=>{o.set(j,D.idf[j]);n2+=D.idf[j]**2});return {o,n:Math.sqrt(n2)||1}});
+function pantryScore(set){let n2=0;set.forEach(j=>n2+=D.idf[j]**2);n2=Math.sqrt(n2)||1;
+  return rv.map(r=>{let d=0;set.forEach(j=>{if(r.o.has(j))d+=D.idf[j]**2});return d/(n2*r.n)})}
+function colorOf(i){const r=R[i];return colorBy==='t'?D.col.t[r.t]:colorBy==='r'?D.col.r[r.r]:cmapA(r.a)}
+function colorIng(j){return D.col.f[I[j].f]||'#999'}
+function resize(){dpr=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;draw()}
+addEventListener('resize',resize);
+const pad=40;
+const sx=x=>pad+(W-2*pad)*x*tf.k+tf.x, sy=y=>pad+(H-2*pad)*y*tf.k+tf.y;
+function pts(){return view==='r'?R:I}
+function active(){ // hvilke oppskrifter er "på"
+  const on=new Array(N).fill(true), q=query.toLowerCase();
+  for(let i=0;i<N;i++){
+    const r=R[i];
+    if(q && !(r.n.toLowerCase().includes(q)||r.c.toLowerCase().includes(q)||r.t.includes(q)||r.r.toLowerCase().includes(q))) on[i]=false;
+    if(mode==='filter' && chips.length && !chips.every(j=>r.g.includes(j))) on[i]=false;
+  }return on;}
+let pscore=null, ptop=new Set();
+function draw(){
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  const P=pts();
+  if(view==='r'){
+    const on=active();
+    pscore = (mode==='pantry'&&chips.length)?pantryScore(chips):null;
+    ptop=new Set(); if(pscore){[...pscore.keys()].sort((a,b)=>pscore[b]-pscore[a]).slice(0,12).forEach(i=>ptop.add(i))}
+    // linjer til naboer
+    if(sel>=0){ctx.lineWidth=1;R[sel].nb.slice(0,8).forEach(([j,s])=>{ctx.strokeStyle=`rgba(179,38,30,${0.15+s*0.6})`;ctx.beginPath();ctx.moveTo(sx(R[sel].x),sy(R[sel].y));ctx.lineTo(sx(R[j].x),sy(R[j].y));ctx.stroke()})}
+    for(let pass=0;pass<2;pass++)for(let i=0;i<N;i++){
+      const r=R[i], isOn=on[i]&&(!pscore||ptop.has(i)||true);
+      if((pass===0)===(isOn&&(!pscore||ptop.has(i))))continue; // pass0 = dempede, pass1 = fremhevede
+      let a=isOn?0.9:0.08, rad=4.2;
+      if(pscore){ if(ptop.has(i)){a=1;rad=7}else{a=0.12+0.5*pscore[i]} }
+      ctx.globalAlpha=a;ctx.fillStyle=colorOf(i);ctx.beginPath();ctx.arc(sx(r.x),sy(r.y),i===sel?8:rad,0,7);ctx.fill();
+      if(i===sel||i===cmp||ptop.has(i)){ctx.globalAlpha=1;ctx.lineWidth=2;ctx.strokeStyle=i===cmp?'#1b6':'#000';ctx.stroke()}
+    }
+    ctx.globalAlpha=1;ctx.font='11px system-ui';ctx.textBaseline='middle';
+    const lab=new Set();if(sel>=0){lab.add(sel);R[sel].nb.slice(0,8).forEach(([j])=>lab.add(j))}if(cmp>=0)lab.add(cmp);if(hover>=0)lab.add(hover);ptop.forEach(i=>lab.add(i));
+    let nOn=0;on.forEach((v,i)=>{if(v)nOn++});if(nOn<=22&&nOn>0)on.forEach((v,i)=>{if(v)lab.add(i)});
+    lab.forEach(i=>{const t=R[i].n;const x=sx(R[i].x)+8,y=sy(R[i].y);ctx.lineWidth=3;ctx.strokeStyle='#fffd';ctx.strokeText(t,x,y);ctx.fillStyle='#111';ctx.fillText(t,x,y)});
+  }else{
+    for(let j=0;j<V;j++){const p=I[j];const inChip=chips.includes(j);ctx.globalAlpha=0.85;ctx.fillStyle=colorIng(j);ctx.beginPath();ctx.arc(sx(p.x),sy(p.y),2.5+Math.sqrt(p.k)*0.55,0,7);ctx.fill();if(inChip||j===ingSel){ctx.lineWidth=2;ctx.strokeStyle='#000';ctx.stroke()}}
+    ctx.globalAlpha=1;ctx.font='11px system-ui';ctx.textBaseline='middle';
+    const show=new Set([...I.keys()].sort((a,b)=>I[b].k-I[a].k).slice(0,Math.round(30*tf.k*tf.k+10)));
+    if(ingSel>=0){show.add(ingSel);D.ingNb[ingSel].forEach(j=>show.add(j))}chips.forEach(j=>show.add(j));if(hover>=0)show.add(hover);
+    show.forEach(j=>{const x=sx(I[j].x)+7,y=sy(I[j].y);ctx.lineWidth=3;ctx.strokeStyle='#fffd';ctx.strokeText(fmt(I[j].n),x,y);ctx.fillStyle='#111';ctx.fillText(fmt(I[j].n),x,y)});
+  }
+}
+function legend(){
+  const el=$('legend');el.innerHTML='';
+  let items;
+  if(view==='i')items=Object.entries(D.col.f);
+  else if(colorBy==='t')items=Object.entries(D.col.t);else if(colorBy==='r')items=Object.entries(D.col.r);else items=D.topics.map((t,i)=>[t,cmapA(i)]);
+  items.forEach(([k,c])=>{const s=document.createElement('span');s.innerHTML=`<i style="background:${c}"></i>${k}`;
+    if(view==='r'&&colorBy!=='a')s.onclick=()=>{query=k;$('q').value=k;draw()};el.appendChild(s)})
+}
+function pick(mx,my){let best=-1,bd=14*14;const P=pts();for(let i=0;i<P.length;i++){const dx=sx(P[i].x)-mx,dy=sy(P[i].y)-my,d=dx*dx+dy*dy;if(d<bd){bd=d;best=i}}return best}
+// ---- interaksjon
+let drag=null;
+cv.addEventListener('mousedown',e=>{drag={x:e.offsetX,y:e.offsetY,tx:tf.x,ty:tf.y,moved:false};cv.classList.add('drag')});
+addEventListener('mouseup',e=>{cv.classList.remove('drag');if(drag&&!drag.moved){const i=pick(drag.x,drag.y);click(i,e.shiftKey)}drag=null});
+cv.addEventListener('mousemove',e=>{
+  if(drag){const dx=e.offsetX-drag.x,dy=e.offsetY-drag.y;if(Math.abs(dx)+Math.abs(dy)>3)drag.moved=true;tf.x=drag.tx+dx;tf.y=drag.ty+dy;draw();return}
+  const i=pick(e.offsetX,e.offsetY);if(i!==hover){hover=i;draw()}
+  const tip=$('tip');if(i>=0){const p=pts()[i];tip.style.display='block';tip.style.left=(e.offsetX+14)+'px';tip.style.top=(e.offsetY+14)+'px';tip.textContent=view==='r'?`${p.n} · ${p.c} · ${p.t}`:`${fmt(p.n)} · ${p.k} oppskrifter`}else tip.style.display='none'});
+cv.addEventListener('wheel',e=>{e.preventDefault();const f=Math.exp(-e.deltaY*0.0015),k2=Math.min(12,Math.max(0.6,tf.k*f)),r=k2/tf.k;
+  tf.x=(e.offsetX-pad)-(e.offsetX-pad-tf.x)*r;tf.y=(e.offsetY-pad)-(e.offsetY-pad-tf.y)*r;tf.k=k2;draw()},{passive:false});
+cv.addEventListener('touchstart',e=>{const t=e.touches[0],r=cv.getBoundingClientRect();drag={x:t.clientX-r.left,y:t.clientY-r.top,tx:tf.x,ty:tf.y,moved:false}},{passive:true});
+cv.addEventListener('touchmove',e=>{if(!drag)return;const t=e.touches[0],r=cv.getBoundingClientRect(),x=t.clientX-r.left,y=t.clientY-r.top;if(Math.abs(x-drag.x)+Math.abs(y-drag.y)>5)drag.moved=true;tf.x=drag.tx+x-drag.x;tf.y=drag.ty+y-drag.y;draw()},{passive:true});
+cv.addEventListener('touchend',()=>{if(drag&&!drag.moved){click(pick(drag.x,drag.y),false)}drag=null});
+function click(i,shift){
+  if(i<0){return}
+  if(view==='i'){ingSel=i;ingDetail(i);draw();return}
+  if(shift&&sel>=0&&i!==sel){cmp=i}else{sel=i;cmp=-1}
+  recipeDetail();draw()}
+// ---- sidepanel
+function chipsUI(){
+  const c=$('chips');c.innerHTML='';
+  chips.forEach(j=>{const s=document.createElement('span');s.className='chip sel';s.innerHTML=`${fmt(I[j].n)} ✕`;s.onclick=()=>{chips=chips.filter(x=>x!==j);chipsUI();update()};c.appendChild(s)});
+  if(chips.length){const b=document.createElement('button');b.textContent='fjern alle';b.onclick=()=>{chips=[];chipsUI();update()};c.appendChild(b)}}
+function update(){draw();outUI()}
+function outUI(){
+  const o=$('out');o.innerHTML='';
+  if(view==='r'&&mode==='filter'&&chips.length){const on=active().filter(Boolean).length;o.innerHTML=`<div class="sm mut">${on} oppskrifter inneholder ${chips.map(j=>fmt(I[j].n)).join(' + ')}</div>`}
+  if(view==='r'&&mode==='pantry'&&chips.length){
+    o.innerHTML='<h2>Best match for det du har</h2>';
+    [...ptop].sort((a,b)=>pscore[b]-pscore[a]).forEach(i=>{const miss=R[i].g.filter(j=>!chips.includes(j));
+      const d=document.createElement('div');d.className='row';d.innerHTML=`<span><b>${R[i].n}</b> <span class="mut sm">${R[i].c}</span><br><span class="sm mut">mangler: ${miss.slice(0,6).map(j=>fmt(I[j].n)).join(', ')||'–'}</span></span><span class="sim">${pscore[i].toFixed(2)}</span>`;
+      d.onclick=()=>{sel=i;cmp=-1;recipeDetail();draw()};o.appendChild(d)})}}
+function recipeDetail(){
+  const r=R[sel],el=$('detail');
+  let h=`<h2>${r.n}</h2><div><span class="tag" style="background:${D.col.t[r.t]}">${r.t}</span><span class="tag" style="background:${D.col.r[r.r]}">${r.c}</span><span class="tag" style="background:${cmapA(r.a)}">${D.topics[r.a]}</span></div>`;
+  if(cmp>=0){const c=R[cmp],A=new Set(r.g),B=new Set(c.g);const both=r.g.filter(j=>B.has(j)),onlyA=r.g.filter(j=>!B.has(j)),onlyB=c.g.filter(j=>!A.has(j));
+    const sim=(()=>{let d=0;both.forEach(j=>d+=D.idf[j]**2);return d/(rv[sel].n*rv[cmp].n)})();
+    h+=`<h2>Sammenlignet med ${c.n} <span class="sim">(cos ${sim.toFixed(2)})</span></h2><div class="sm mut">${c.c}, ${c.t} – shift+klikk en annen prikk for å bytte</div>
+    <div class="sm"><b>Felles (${both.length})</b></div>${both.map(j=>`<span class="chip share">${fmt(I[j].n)}</span>`).join('')}
+    <div class="sm"><b>Bare ${r.n} (${onlyA.length})</b></div>${onlyA.map(j=>`<span class="chip">${fmt(I[j].n)}</span>`).join('')}
+    <div class="sm"><b>Bare ${c.n} (${onlyB.length})</b></div>${onlyB.map(j=>`<span class="chip">${fmt(I[j].n)}</span>`).join('')}`}
+  else{
+    h+=`<div class="sm" style="margin:6px 0">${r.g.map(j=>`<span class="chip ${chips.includes(j)?'sel':''}" data-j="${j}">${fmt(I[j].n)}</span>`).join('')}</div>
+    <div class="sm mut">Originalskrivemåte: ${r.raw}</div>
+    <h2>Nærmeste naboer <span class="sm mut">(shift+klikk for å sammenligne)</span></h2>`+
+    r.nb.map(([j,s])=>{const sh=r.g.filter(g=>R[j].g.includes(g)).slice(0,4).map(g=>fmt(I[g].n)).join(', ');return `<div class="row" data-n="${j}"><span><b>${R[j].n}</b> <span class="mut sm">${R[j].c} · ${R[j].t}</span><br><span class="sm mut">${sh}</span></span><span class="sim">${s.toFixed(2)}</span></div>`}).join('')}
+  el.innerHTML=h;
+  el.querySelectorAll('[data-n]').forEach(e=>e.onclick=()=>{sel=+e.dataset.n;cmp=-1;recipeDetail();draw()});
+  el.querySelectorAll('[data-j]').forEach(e=>e.onclick=()=>{addChip(+e.dataset.j)})}
+function ingDetail(j){
+  const p=I[j],el=$('detail');
+  el.innerHTML=`<h2>${fmt(p.n)}</h2><div class="sm mut">${p.f} · brukes i ${p.k} oppskrifter</div>
+   <div class="sm" style="margin:6px 0"><button id="addIng">+ bruk som filter/spiskammer</button></div>
+   <div class="sm"><b>Nærmeste ingredienser (mulige erstatninger / følgesvenner):</b></div>`+D.ingNb[j].map(k=>`<span class="chip" data-k="${k}">${fmt(I[k].n)}</span>`).join('');
+  $('addIng').onclick=()=>addChip(j);el.querySelectorAll('[data-k]').forEach(e=>e.onclick=()=>{ingSel=+e.dataset.k;ingDetail(ingSel);draw()})}
+function addChip(j){if(!chips.includes(j))chips.push(j);chipsUI();update()}
+// ---- kontroller
+const dl=$('ingl');[...I.keys()].sort((a,b)=>I[b].k-I[a].k).forEach(j=>{const o=document.createElement('option');o.value=fmt(I[j].n);dl.appendChild(o)});
+$('ing').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase();const j=I.findIndex(p=>fmt(p.n)===v||p.n===v);if(j>=0){addChip(j)}e.target.value=''});
+$('q').oninput=e=>{query=e.target.value;draw()};
+$('colorBy').onchange=e=>{colorBy=e.target.value;legend();draw()};
+$('view').onchange=e=>{view=e.target.value;tf={k:1,x:0,y:0};legend();if(view==='i'){$('detail').innerHTML='';ingSel=-1}else if(sel>=0)recipeDetail();draw()};
+document.querySelectorAll('input[name=mode]').forEach(r=>r.onchange=e=>{mode=e.target.value;update()});
+$('reset').onclick=()=>{chips=[];sel=-1;cmp=-1;query='';$('q').value='';tf={k:1,x:0,y:0};ingSel=-1;$('detail').innerHTML='';chipsUI();update()};
+legend();resize();
+</script>
+</body>
+</html>
