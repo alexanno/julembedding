@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julembedding – et vektorrom for juleoppskrifter</title>
+<meta name="description" content="Et eksperiment: 761 juleoppskrifter fra 82 land plassert i et vektorrom der ingrediensene er dimensjonene.">
+<style>:root{--bg:#faf5ea;--ink:#24231f;--mut:#6d675b;--green:#14382f;--red:#b3261e;--gold:#c9973a;--line:#e5dcc8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,serif}
+h1,h2,h3,a.card,nav,footer,figcaption{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+header{background:var(--green);color:#f6efdc;padding:76px 0 64px}header h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:0 0 16px;letter-spacing:-.02em}
+header p{font-size:clamp(18px,2.4vw,22px);max-width:660px;margin:0;color:#dfd6bd}.kick{font:600 13px system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:36px 0}
+a.card{display:block;background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0001}a.card .t{font:700 12px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+a.card h2{margin:6px 0 8px;font-size:22px;color:var(--green)}a.card p{margin:0;font-size:15px;color:var(--mut)}
+a.card.main{grid-column:1/-1;background:var(--green);color:#f6efdc;border-color:var(--green)}a.card.main h2{color:#fff;font-size:28px}a.card.main p{color:#cfc6ab;font-size:17px}a.card.main .t{color:var(--gold)}
+.how{background:#f3ead2;border-radius:14px;padding:20px 24px;margin:10px 0 30px}.how b{color:var(--green)}
+footer{border-top:1px solid var(--line);padding:26px 0 50px;font-size:14px;color:var(--mut)}footer a{color:var(--green)}</style></head>
+<body><header><div class="wrap"><div class="kick">Et dataeksperiment om mat</div><h1>Julembedding</h1>
+<p>Hva om ingrediensene er dimensjonene? 761 juleoppskrifter fra 82 land i ett vektorrom, og alt de avslører om likheter mellom tilsynelatende ulike retter.</p></div></header>
+<div class="wrap">
+<div class="grid">
+<a class="card main" href="norge/"><div class="t">Start her · populærvitenskap</div><h2>Norsk jul på verdenskartet</h2><p>Hvem er norsk julemat i slekt med? Kart, infografikk, ti oppskrifter og en forklaring uten fagspråk.</p></a>
+<a class="card" href="utforsker/"><div class="t">Interaktivt</div><h2>Utforsker</h2><p>Zoom rundt i hele oppskriftsrommet, søk, filtrer på ingredienser du har i skapet og se naboer.</p></a>
+<a class="card" href="artikkel/artikkel.pdf"><div class="t">PDF · 3 sider</div><h2>Vitenskapelig artikkel</h2><p>Metode og resultater i <i>Acta Gastronomica Vectorialis</i> (en journal som kun finnes her).</p></a>
+<a class="card" href="figurer/"><div class="t">Galleri</div><h2>13 figurer</h2><p>Kart, varmekart, arketyper, nettverk og tvillinger fra den tekniske analysen.</p></a>
+<a class="card" href="https://github.com/alexanno/julembedding/blob/main/out/usecases.md"><div class="t">Rapport</div><h2>Bruksområder</h2><p>Tvillinger, oppskriftsaritmetikk, pantrysøk, ingrediensalternativer og regionale signaturer.</p></a>
+<a class="card" href="https://github.com/alexanno/julembedding"><div class="t">Kode og data</div><h2>GitHub</h2><p>Alt kan reproduseres med <code>uv</code>: oppskrifter, ingrediensordbok, modell og skript.</p></a>
+</div>
+<p style="font:14px system-ui;color:var(--mut)">Artikkelens <a href="artikkel/artikkel.tex">LaTeX-kilde</a> ligger også i repoet.</p>
+<div class="how"><b>Ideen i én setning:</b> hver oppskrift blir en pil i et rom med én akse per ingrediens, og to oppskrifter er like hvis pilene peker omtrent samme vei.</div>
+</div>
+<footer><div class="wrap">Oppskriftssamlingen er laget av en KI ut fra generell kunnskap, ikke hentet fra kilder, og er ikke et representativt utvalg. Tallene viser likhet i ingredienslister, ikke historisk opphav. Se begrensninger i <a href="https://github.com/alexanno/julembedding#readme">README</a>.</div></footer></body></html>

@@ -1,0 +1,87 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=2.1cm,top=2.2cm,bottom=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xcolor,hyperref,fancyhdr,titlesec,caption,enumitem}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black}
+\captionsetup{font=small,labelfont=bf}
+\titleformat{\section}{\large\scshape}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\setlist{nosep}
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Acta Gastronomica Vectorialis}
+\fancyhead[R]{\small Vol.~XII, Fasc.~Decembris MMXXVI}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+{\Large\bfseries Spatium Vectoriale Pulmentorum Natalicium:\\[2pt] similarity of Christmas recipes in a space whose axes are ingredients}\\[6pt]
+{\small\textit{De similitudine ciborum natalium in spatio vectoriali, quorum dimensiones sunt ingredientia}}\\[8pt]
+{\normalsize Julembedding Project}\\
+{\footnotesize Source code, data and interactive explorer: \url{https://github.com/alexanno/julembedding}}
+\end{center}
+\vspace{2pt}
+\noindent\textbf{Abstract.} We represent 761 Christmas recipes from 82 countries as vectors in a space with one dimension per normalised ingredient (290 dimensions in use) and study which seemingly different dishes are in fact close. A rule-based ontology of 321 canonical ingredients and about 6\,300 aliases in some 14 languages maps free-text ingredient lines onto these dimensions with 100\,\% coverage. Among six candidate representations, TF--IDF with cosine similarity gives the best region recovery in a leave-one-out nearest-neighbour test (52.7\,\% vs.\ 19.7\,\% baseline) while binary vectors are best for dish type (68.2\,\% vs.\ 23.3\,\%). The space reproduces known culinary kinships (gingerbread, marzipan, rice porridge, salted cod) and suggests less obvious ones, e.g.\ Norwegian \emph{bacalao} and Mexican \emph{bacalao a la vizca\'ina} (cosine 0.83). A case study of 63 Norwegian recipes shows a kitchen that is strongly tied to its Nordic neighbours (60\,\% of the five nearest neighbours are Nordic) yet internally diverse: it splits into seven groups, with only 2.5\,\% of recipe pairs sharing more than half of their ingredient profile. The recipe corpus was authored by the investigators from general knowledge and is not a representative sample; results illustrate a method, not culinary history.
+
+\noindent\textbf{Summarium.} \textit{Recepta natalicia sescenta sexaginta et unum ex duobus et octoginta terris in spatium vectoriale ponimus, ubi quodque ingrediens dimensio est. Cosinus angulorum similitudinem monstrat: pepperkaker et piparkakut paene gemelli sunt, lutefisk autem solus et tristis manet.}
+
+\section{Introduction}
+Recipes with different names, languages and countries of origin often share the same ingredients. Food-pairing and ingredient-network studies \cite{ahn2011,teng2012} have treated ingredients as nodes; here we invert the view and treat \emph{ingredients as dimensions} and \emph{recipes as points}, so that similarity becomes geometry. We choose Christmas food because it is culturally dense, widely documented, and strongly tied to local tradition, which makes surprising kinships easy to recognise. A secondary aim was a popular-science presentation from a Norwegian perspective.
+
+\section{Data and ingredient normalisation}
+\textbf{Corpus.} The corpus contains 761 recipes (one line per recipe: name, country, dish type, ingredient list; no quantities or methods), covering 82 countries in 12 regions with emphasis on the Nordic countries (150), Western and Central Europe (155), Southern and Eastern Europe (176) and the Americas (156); Asia, Africa and Oceania are represented by 124 recipes. Public datasets could not be reached from the working environment, so the recipes were written by the investigators from general knowledge. The sample is therefore neither random nor verified against sources, and some Nordic dishes appear in several language variants, which inflates intra-Nordic similarity.
+
+\textbf{Normalisation.} Each ingredient line is folded (accents, case, plural), then matched in three stages: (i) exact alias lookup; (ii) longest non-overlapping $n$-gram span match, allowing several ingredients per line; (iii) fuzzy matching (edit-distance ratio $\ge 87$). The ontology maps 6\,338 aliases to 321 canonical ingredients organised in a parent hierarchy (family $\to$ ingredient), with composite ingredients (e.g.\ mixed spice, b\'echamel) expanded recursively and country-specific overrides (\emph{paprika} is a vegetable in Norway but a spice in Hungary). Of 7\,527 lines, 7\,501 matched exactly, 16 by $n$-gram and 10 fuzzily; none were left unmatched. In a perturbation test the resulting ingredient sets were unchanged for 100\,\% of lines under upper-casing or quantity prefixes, 90.7\,\% under single-character typos, and 85.4\,\% when all perturbations were combined.
+
+\section{Vector space}
+A recipe $r$ is a vector $\mathbf{x}_r\in\mathbb{R}^{d}$, $d=290$, with one coordinate per canonical ingredient (water and salt omitted). We compared binary, TF--IDF \cite{salton1988}, rank-weighted TF--IDF (earlier in the list = heavier), ``smoothed'' (mixing in ingredient similarity) and truncated-SVD (LSA) variants, all $L_2$-normalised so that similarity is the cosine $s(r,q)=\mathbf{x}_r\!\cdot\!\mathbf{x}_q$. Representations were scored by leave-one-out $k$NN ($k{=}5$) accuracy on dish type and region (Table~\ref{tab:eval}). Rank weighting hurts, indicating that list order carries no quantity information. We adopted TF--IDF because the aim is cross-cultural comparison, and rare spices carry the regional signature. Two-dimensional maps use UMAP \cite{mcinnes2018} (cosine, $n_{\text{neighbours}}{=}15$), and 16 interpretable ``flavour archetypes'' (e.g.\ yeast bread, gingerbread spice, rice porridge, vinegar--dill--herring) come from non-negative matrix factorisation \cite{lee1999}.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lrr}\toprule
+Representation (fine level, water+salt dropped) & Type & Region\\\midrule
+Majority-class baseline & 23.3 & 19.7\\
+Binary & \textbf{68.2} & 45.9\\
+TF--IDF (chosen) & 65.6 & \textbf{52.7}\\
+LSA, 50 components & 66.8 & 49.0\\
+Rank-weighted TF--IDF & 64.7 & 43.5\\
+Smoothed & 62.9 & 46.8\\\bottomrule
+\end{tabular}
+\caption{Leave-one-out 5-NN accuracy (\%) for recovering dish type and region.}\label{tab:eval}
+\end{table}
+
+\section{Results}
+\textbf{Structure of the space.} The first nearest neighbour of a recipe has the same dish type in 66\,\%, the same region in 51\,\% and the same country in 22\,\% of cases (chance: 23, 11 and 3\,\%). A $k$NN graph has 19 Louvain communities \cite{blondel2008}. Figure~\ref{fig:umap} shows the map.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig_umap.png}
+\caption{UMAP projection of the 761 recipes, coloured by dish type (left) and region (right).}\label{fig:umap}
+\end{figure}
+
+\textbf{Surprising kinships.} Among pairs differing in country, region and dish type, the closest include Hefezopf--Kougelhopf (0.90), Honigkuchen--Kruidnoten (0.90) and Kransekake--Maz\-ap\'an de Toledo (0.86). Vector arithmetic behaves sensibly: \textit{Ribbe} $-$ pork $+$ lamb yields F\aa rik\aa l, Smalahove and Pinnekj\o tt.
+
+\textbf{Norway in the world.} For each of 63 Norwegian recipes we took the best match in each other country and averaged (countries with $\ge4$ recipes). Denmark (51\,\%), Sweden (49\,\%) and Finland (41\,\%) are closest, followed by Germany, the United Kingdom and the United States (39\,\%); the lowest values are Ghana, South Korea and China (12--13\,\%). Per region the order is Nordic (65), Central Europe (46), North America (43) \dots Middle East and North Africa (23). Individual dishes illustrate the range: pepperkaker--piparkakut 0.97, bacalao--Mexican bacalao 0.83, kransekake--marzipan sweets 0.86, but F\aa rik\aa l has no neighbour above 0.48. Norwegian recipes use fewer ingredients (7.2 vs.\ 10.1) and more cream, cardamom, golden syrup and lamb, and less cinnamon, onion and garlic, than the rest of the corpus.
+
+\textbf{Within Norway.} Mean pairwise similarity among Norwegian recipes is 0.11 (0.08 for random pairs worldwide), 0.22 within the same dish type and 0.09 across types; only 2.5\,\% of pairs exceed 0.5. Ward clustering on the Norwegian sub-space gives seven groups: potato and root vegetables (8), pork and cold cuts (5), cabbage dishes (4), gingerbread family (5), butter--flour--cardamom baking (14), cream--vanilla--almond desserts (8) and a heterogeneous remainder (19) of fish, pickled foods, sauces and some sweets. Norwegian Christmas food thus resembles several adjacent kitchens more than one.
+
+\section{Limitations}
+(i) The corpus is author-generated, unverified and unbalanced; every quantitative statement is conditional on it. (ii) No quantities or techniques are modelled, so dishes differing mainly in preparation (pinnekj\o tt vs.\ smalahove) are indistinguishable. (iii) Ontology granularity is a judgement call: golden syrup and molasses are distinct dimensions, which lowers the similarity of otherwise near-identical gingerbreads. (iv) Language variants of the same recipe inflate intra-Nordic similarity. (v) Cluster names are interpretative; the number of clusters (seven) was chosen for readability. Cosine similarities are descriptive and are not evidence of common historical origin.
+
+\section{Conclusion}
+A simple vector space with normalised ingredients as dimensions is enough to recover dish type and region well above chance and to expose cross-cultural kinships, while its failures (indistinguishable preparations, ontology artefacts) are informative in themselves. Natural next steps are a sourced corpus with quantities, per-ingredient embeddings, and an evaluation against expert-labelled culinary lineages.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{ahn2011} Y.-Y.\ Ahn, S.\ E.\ Ahnert, J.\ P.\ Bagrow, A.-L.\ Barab\'asi. Flavor network and the principles of food pairing. \textit{Sci.\ Rep.}\ 1:196, 2011.
+\bibitem{teng2012} C.-Y.\ Teng, Y.-R.\ Lin, L.\ A.\ Adamic. Recipe recommendation using ingredient networks. \textit{Proc.\ ACM WebSci}, 2012.
+\bibitem{salton1988} G.\ Salton, C.\ Buckley. Term-weighting approaches in automatic text retrieval. \textit{Inf.\ Process.\ Manage.}\ 24(5):513--523, 1988.
+\bibitem{mcinnes2018} L.\ McInnes, J.\ Healy, J.\ Melville. UMAP: Uniform manifold approximation and projection for dimension reduction. arXiv:1802.03426, 2018.
+\bibitem{lee1999} D.\ D.\ Lee, H.\ S.\ Seung. Learning the parts of objects by non-negative matrix factorization. \textit{Nature} 401:788--791, 1999.
+\bibitem{blondel2008} V.\ D.\ Blondel et al. Fast unfolding of communities in large networks. \textit{J.\ Stat.\ Mech.}\ P10008, 2008.
+\end{thebibliography}
+\end{document}

@@ -108,3 +108,12 @@ Mengder → gram; ekte korpus (Wikibooks/Cookpad-lignende åpne kilder) for å v
 `site/norge.html` er en selvstendig nettside (norsk, for ikke-tekniske lesere) som ser på 63 norske oppskrifter i verdensperspektiv:
 en 2D-forklaring av metoden (pilene), kart, slektskap til land og verdensdeler, en seksjon om likhet internt i Norge (7 grupper, varmekart, tvillinger), hva som skiller norske ingredienser, og ti utvalgte oppskrifter med nærmeste slektninger.
 Bygges med `uv run python scripts/50_norge_data.py && uv run python scripts/51_norge_build.py`.
+
+## Nettsted (GitHub Pages) og artikkel
+
+`docs/` er et ferdig nettsted for GitHub Pages: forside, populærvitenskapelig side (`norge/`), utforsker (`utforsker/`),
+artikkel-PDF (`artikkel/`) og figurgalleri (`figurer/`). Slå på Pages under *Settings → Pages → Deploy from a branch → `/docs`*;
+adressen blir `https://alexanno.github.io/julembedding/`. Bygges med `uv run python scripts/60_build_docs.py`
+(kopierer fra `site/`, `out/` og `paper/`).
+
+`paper/artikkel.tex` er en kort (3 sider) vitenskapelig artikkel i LaTeX, `cd paper && pdflatex artikkel.tex` (to ganger).
